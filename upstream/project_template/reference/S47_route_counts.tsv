@@ -1,0 +1,16 @@
+domain	metric	n	denominator
+Target route	Raw ASCII ORAL	15	3047
+Target route	Raw ASCII TOPICAL	961	3047
+Target route	Raw ASCII missing	2071	3047
+Target route	Unambiguous target suspect drug-node match	2334	3047
+Target route	Comparable nonmissing source values agreeing	770	770
+Target route	Both sources missing within comparable matches	1564	2334
+Target route	Ambiguous or unmatched drug node	713	3047
+Semaglutide route all indications	confirmed_injection_from_fields	17978	23257
+Semaglutide route all indications	confirmed_oral_from_fields	3465	23257
+Semaglutide route all indications	conflicting_route_form_evidence	101	23257
+Semaglutide route all indications	unspecified_or_other_unconfirmed	1713	23257
+Semaglutide route weight management	confirmed_injection_from_fields	5885	7680
+Semaglutide route weight management	confirmed_oral_from_fields	1419	7680
+Semaglutide route weight management	conflicting_route_form_evidence	50	7680
+Semaglutide route weight management	unspecified_or_other_unconfirmed	326	7680

@@ -1,0 +1,13 @@
+molecule	alias	id_type	source
+orforglipron	ORFORGLIPRON	generic	https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934Orig1s000lbl.pdf
+orforglipron	ORFORGLIPRON CALCIUM	approved_salt	https://precision.fda.gov/uniisearch/srs/unii/VI5M9OZV2X
+orforglipron	FOUNDAYO	brand	https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934Orig1s000lbl.pdf
+orforglipron	LY3502970	research_code	https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220934Orig1s000MultidisciplineR.pdf
+orforglipron	LY 3502970	research_code_variant	https://precision.fda.gov/uniisearch/srs/unii/VI5M9OZV2X
+semaglutide	SEMAGLUTIDE	generic	https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s030lbl.pdf
+semaglutide	OZEMPIC	brand_oral_and_injectable	https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s030lbl.pdf
+semaglutide	RYBELSUS	brand_oral	https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s030lbl.pdf
+semaglutide	WEGOVY	brand_oral_and_injectable	https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b
+tirzepatide	TIRZEPATIDE	generic	https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0
+tirzepatide	MOUNJARO	brand	https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0
+tirzepatide	ZEPBOUND	brand	https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b

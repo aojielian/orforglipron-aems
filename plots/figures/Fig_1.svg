@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174mm" height="124.129mm" viewBox="0 0 1270 906">
+<title>Report selection, reporter composition and month of first FDA receipt</title>
+<desc>Selection of orforglipron reports and a target-free reporting background in April to September 2026. Stacked bars and lines describe the distribution of reports within each cohort.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g id="a_selection">
+<text x="16" y="39" font-size="27" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#006C70" text-anchor="start">a</text>
+<text x="50" y="39" font-size="23" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="start">Report selection</text>
+<line x1="16.000" y1="57.000" x2="500.000" y2="57.000" stroke="#162F44" stroke-width="2"/>
+<g id="demo_rows">
+<rect x="50.000" y="83" width="416.000" height="80" fill="white" stroke="#9DB1BD" stroke-width="1.6"/>
+<text x="258" y="115" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">Quarterly report versions</text>
+<text x="258" y="145" font-size="24" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">843,863</text>
+<line x1="258.000" y1="164.000" x2="258.000" y2="189.000" stroke="#466073" stroke-width="2"/>
+<path d="M258,197 l-6,-10 h12 Z" fill="#466073"/>
+</g>
+<g id="latest_caseids">
+<rect x="50.000" y="199" width="416.000" height="80" fill="white" stroke="#9DB1BD" stroke-width="1.6"/>
+<text x="258" y="231" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">Latest version per case</text>
+<text x="258" y="261" font-size="24" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">810,346</text>
+<line x1="258.000" y1="280.000" x2="258.000" y2="305.000" stroke="#466073" stroke-width="2"/>
+<path d="M258,313 l-6,-10 h12 Z" fill="#466073"/>
+</g>
+<g id="after_deletion">
+<rect x="50.000" y="315" width="416.000" height="80" fill="white" stroke="#9DB1BD" stroke-width="1.6"/>
+<text x="258" y="347" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">After FDA deletions</text>
+<text x="258" y="377" font-size="24" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">809,442</text>
+<line x1="258.000" y1="396.000" x2="258.000" y2="421.000" stroke="#466073" stroke-width="2"/>
+<path d="M258,429 l-6,-10 h12 Z" fill="#466073"/>
+</g>
+<g id="eligible_initial_window">
+<rect x="50.000" y="431" width="416.000" height="80" fill="white" stroke="#9DB1BD" stroke-width="1.6"/>
+<text x="258" y="463" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">First FDA receipt, Apr–Sep 2026</text>
+<text x="258" y="493" font-size="24" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">713,466</text>
+<line x1="258.000" y1="512.000" x2="258.000" y2="537.000" stroke="#466073" stroke-width="2"/>
+<path d="M258,545 l-6,-10 h12 Z" fill="#466073"/>
+</g>
+<g id="spontaneous_reports">
+<rect x="50.000" y="547" width="416.000" height="80" fill="#EFF4F6" stroke="#9DB1BD" stroke-width="1.6"/>
+<text x="258" y="579" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">Spontaneous reports</text>
+<text x="258" y="609" font-size="24" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">582,797</text>
+</g>
+<line x1="258.000" y1="628.000" x2="258.000" y2="646.000" stroke="#466073" stroke-width="2"/>
+<line x1="133.000" y1="646.000" x2="383.000" y2="646.000" stroke="#466073" stroke-width="2"/>
+<line x1="133.000" y1="645.000" x2="133.000" y2="663.000" stroke="#466073" stroke-width="2"/>
+<path d="M133,671 l-6,-10 h12 Z" fill="#466073"/>
+<line x1="383.000" y1="645.000" x2="383.000" y2="663.000" stroke="#466073" stroke-width="2"/>
+<path d="M383,671 l-6,-10 h12 Z" fill="#466073"/>
+<rect x="16.000" y="673" width="234.000" height="117" fill="#EBF6F5" stroke="#006C70" stroke-width="1.8"/>
+<text x="133" y="705" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">Orforglipron as</text>
+<text x="133" y="730" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">primary suspect</text>
+<text x="133" y="768" font-size="25" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#006C70" text-anchor="middle">3,047</text>
+<rect x="266.000" y="673" width="234.000" height="117" fill="#F4F7F8" stroke="#9DB1BD" stroke-width="1.8"/>
+<text x="383" y="705" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">No orforglipron</text>
+<text x="383" y="730" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">mention</text>
+<text x="383" y="768" font-size="25" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">579,742</text>
+<text x="16" y="837" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="start">8 reports mentioned orforglipron without a</text>
+<text x="16" y="865" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="start">qualifying primary-suspect role.</text>
+</g>
+<g id="b_reporter">
+<text x="554" y="39" font-size="27" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#006C70" text-anchor="start">b</text>
+<text x="588" y="39" font-size="23" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="start">Reporter composition</text>
+<line x1="554.000" y1="57.000" x2="1254.000" y2="57.000" stroke="#162F44" stroke-width="2"/>
+<rect x="557.000" y="87" width="22.000" height="18" fill="#254860" stroke="none" stroke-width="1.5"/>
+<text x="590" y="104" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="start">Consumer</text>
+<rect x="750.000" y="87" width="22.000" height="18" fill="#81ACBB" stroke="none" stroke-width="1.5"/>
+<text x="783" y="104" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="start">HCP</text>
+<rect x="896.000" y="87" width="22.000" height="18" fill="#E1E9ED" stroke="none" stroke-width="1.5"/>
+<text x="929" y="104" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="start">Other or unknown</text>
+<g id="reporter_orforglipron">
+<text x="555" y="159" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="start">Orforglipron</text>
+<text x="555" y="184" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="start">n = 3,047</text>
+<rect x="721.000" y="142" width="330.094" height="44" fill="#254860" stroke="none" stroke-width="1.5"/>
+<text x="886.0467673121103" y="171" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="white" text-anchor="middle">64.1</text>
+<rect x="1051.094" y="142" width="75.382" height="44" fill="#81ACBB" stroke="none" stroke-width="1.5"/>
+<line x1="1051.094" y1="142.000" x2="1051.094" y2="186.000" stroke="white" stroke-width="2"/>
+<text x="1088.784706268461" y="171" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">14.6</text>
+<rect x="1126.476" y="142" width="109.524" height="44" fill="#E1E9ED" stroke="none" stroke-width="1.5"/>
+<line x1="1126.476" y1="142.000" x2="1126.476" y2="186.000" stroke="white" stroke-width="2"/>
+<text x="1181.2379389563507" y="171" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">21.3</text>
+</g>
+<g id="reporter_semaglutide">
+<text x="555" y="236" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="start">Semaglutide</text>
+<text x="555" y="261" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="start">n = 23,257</text>
+<rect x="721.000" y="219" width="159.436" height="44" fill="#254860" stroke="none" stroke-width="1.5"/>
+<text x="800.7179343853463" y="248" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="white" text-anchor="middle">31.0</text>
+<rect x="880.436" y="219" width="75.776" height="44" fill="#81ACBB" stroke="none" stroke-width="1.5"/>
+<line x1="880.436" y1="219.000" x2="880.436" y2="263.000" stroke="white" stroke-width="2"/>
+<text x="918.3240314743948" y="248" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">14.7</text>
+<rect x="956.212" y="219" width="279.788" height="44" fill="#E1E9ED" stroke="none" stroke-width="1.5"/>
+<line x1="956.212" y1="219.000" x2="956.212" y2="263.000" stroke="white" stroke-width="2"/>
+<text x="1096.1060970890485" y="248" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">54.3</text>
+</g>
+<g id="reporter_tirzepatide">
+<text x="555" y="313" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="start">Tirzepatide</text>
+<text x="555" y="338" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="start">n = 36,798</text>
+<rect x="721.000" y="296" width="237.053" height="44" fill="#254860" stroke="none" stroke-width="1.5"/>
+<text x="839.5264144790477" y="325" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="white" text-anchor="middle">46.0</text>
+<rect x="958.053" y="296" width="50.159" height="44" fill="#81ACBB" stroke="none" stroke-width="1.5"/>
+<line x1="958.053" y1="296.000" x2="958.053" y2="340.000" stroke="white" stroke-width="2"/>
+<text x="983.1324528506983" y="325" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">9.7</text>
+<rect x="1008.212" y="296" width="227.788" height="44" fill="#E1E9ED" stroke="none" stroke-width="1.5"/>
+<line x1="1008.212" y1="296.000" x2="1008.212" y2="340.000" stroke="white" stroke-width="2"/>
+<text x="1122.1060383716506" y="325" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">44.2</text>
+</g>
+<line x1="721.000" y1="363.000" x2="1236.000" y2="363.000" stroke="#466073" stroke-width="1.7"/>
+<line x1="721.000" y1="363.000" x2="721.000" y2="370.000" stroke="#466073" stroke-width="1.7"/>
+<text x="721.0" y="393" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="middle">0</text>
+<line x1="824.000" y1="363.000" x2="824.000" y2="370.000" stroke="#466073" stroke-width="1.7"/>
+<text x="824.0" y="393" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="middle">20</text>
+<line x1="927.000" y1="363.000" x2="927.000" y2="370.000" stroke="#466073" stroke-width="1.7"/>
+<text x="927.0" y="393" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="middle">40</text>
+<line x1="1030.000" y1="363.000" x2="1030.000" y2="370.000" stroke="#466073" stroke-width="1.7"/>
+<text x="1030.0" y="393" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="middle">60</text>
+<line x1="1133.000" y1="363.000" x2="1133.000" y2="370.000" stroke="#466073" stroke-width="1.7"/>
+<text x="1133.0" y="393" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="middle">80</text>
+<line x1="1236.000" y1="363.000" x2="1236.000" y2="370.000" stroke="#466073" stroke-width="1.7"/>
+<text x="1236.0" y="393" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="middle">100</text>
+<text x="978.5" y="425" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">Reports within each group (%)</text>
+</g>
+<g id="c_monthly">
+<text x="554" y="478" font-size="27" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#006C70" text-anchor="start">c</text>
+<text x="588" y="478" font-size="23" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="start">Month of first FDA receipt</text>
+<line x1="554.000" y1="496.000" x2="1254.000" y2="496.000" stroke="#162F44" stroke-width="2"/>
+<line x1="558.000" y1="538.000" x2="607.000" y2="538.000" stroke="#006C70" stroke-width="3.5"/>
+<circle cx="582.5" cy="538" r="7" fill="#006C70" stroke="white" stroke-width="1.4"/>
+<text x="618" y="545" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="start">Orforglipron</text>
+<line x1="781.000" y1="538.000" x2="830.000" y2="538.000" stroke="#5D488A" stroke-width="3.5" stroke-dasharray="12 6"/>
+<rect x="798.800" y="531.3" width="13.400" height="13.4" fill="#5D488A" stroke="white" stroke-width="1.4"/>
+<text x="841" y="545" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="start">Semaglutide</text>
+<line x1="1021.000" y1="538.000" x2="1070.000" y2="538.000" stroke="#BA581F" stroke-width="3.5" stroke-dasharray="4 5"/>
+<path d="M1045.5,529 l9,9 -9,9 -9,-9 Z" fill="#BA581F" stroke="white" stroke-width="1.4"/>
+<text x="1081" y="545" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="start">Tirzepatide</text>
+<line x1="643.000" y1="839.000" x2="1235.000" y2="839.000" stroke="#466073" stroke-width="1.7"/>
+<text x="628" y="846.0" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="end">0</text>
+<line x1="643.000" y1="787.000" x2="1235.000" y2="787.000" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="628" y="794.0" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="end">10</text>
+<line x1="643.000" y1="735.000" x2="1235.000" y2="735.000" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="628" y="742.0" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="end">20</text>
+<line x1="643.000" y1="683.000" x2="1235.000" y2="683.000" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="628" y="690.0" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="end">30</text>
+<line x1="643.000" y1="631.000" x2="1235.000" y2="631.000" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="628" y="638.0" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="end">40</text>
+<line x1="643.000" y1="579.000" x2="1235.000" y2="579.000" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="628" y="586.0" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#466073" text-anchor="end">50</text>
+<text x="664.0" y="872" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">Apr</text>
+<text x="774.0" y="872" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">May</text>
+<text x="884.0" y="872" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">Jun</text>
+<text x="994.0" y="872" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">Jul</text>
+<text x="1104.0" y="872" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">Aug</text>
+<text x="1214.0" y="872" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle">Sep</text>
+<text x="574" y="709" font-size="21" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" fill="#162F44" text-anchor="middle" transform="rotate(-90 574 709)">Reports within group (%)</text>
+<g id="monthly_lines_orforglipron">
+<line x1="649.000" y1="833.198" x2="759.000" y2="802.991" stroke="#006C70" stroke-width="3.5"/>
+<line x1="759.000" y1="802.991" x2="869.000" y2="753.841" stroke="#006C70" stroke-width="3.5"/>
+<line x1="869.000" y1="753.841" x2="979.000" y2="720.562" stroke="#006C70" stroke-width="3.5"/>
+<line x1="979.000" y1="720.562" x2="1089.000" y2="705.373" stroke="#006C70" stroke-width="3.5"/>
+<line x1="1089.000" y1="705.373" x2="1199.000" y2="698.035" stroke="#006C70" stroke-width="3.5"/>
+</g>
+<g id="monthly_lines_semaglutide">
+<line x1="664.000" y1="603.919" x2="774.000" y2="814.405" stroke="#5D488A" stroke-width="3.5" stroke-dasharray="12 6"/>
+<line x1="774.000" y1="814.405" x2="884.000" y2="764.321" stroke="#5D488A" stroke-width="3.5" stroke-dasharray="12 6"/>
+<line x1="884.000" y1="764.321" x2="994.000" y2="771.677" stroke="#5D488A" stroke-width="3.5" stroke-dasharray="12 6"/>
+<line x1="994.000" y1="771.677" x2="1104.000" y2="779.906" stroke="#5D488A" stroke-width="3.5" stroke-dasharray="12 6"/>
+<line x1="1104.000" y1="779.906" x2="1214.000" y2="779.771" stroke="#5D488A" stroke-width="3.5" stroke-dasharray="12 6"/>
+</g>
+<g id="monthly_lines_tirzepatide">
+<line x1="679.000" y1="742.795" x2="789.000" y2="755.357" stroke="#BA581F" stroke-width="3.5" stroke-dasharray="4 5"/>
+<line x1="789.000" y1="755.357" x2="899.000" y2="759.498" stroke="#BA581F" stroke-width="3.5" stroke-dasharray="4 5"/>
+<line x1="899.000" y1="759.498" x2="1009.000" y2="772.668" stroke="#BA581F" stroke-width="3.5" stroke-dasharray="4 5"/>
+<line x1="1009.000" y1="772.668" x2="1119.000" y2="723.633" stroke="#BA581F" stroke-width="3.5" stroke-dasharray="4 5"/>
+<line x1="1119.000" y1="723.633" x2="1229.000" y2="760.049" stroke="#BA581F" stroke-width="3.5" stroke-dasharray="4 5"/>
+</g>
+<g id="monthly_orforglipron">
+<circle cx="649.0" cy="833.1975713816869" r="7" fill="#006C70" stroke="white" stroke-width="1.4"/>
+<circle cx="759.0" cy="802.9908106334099" r="7" fill="#006C70" stroke="white" stroke-width="1.4"/>
+<circle cx="869.0" cy="753.840827042993" r="7" fill="#006C70" stroke="white" stroke-width="1.4"/>
+<circle cx="979.0" cy="720.562192320315" r="7" fill="#006C70" stroke="white" stroke-width="1.4"/>
+<circle cx="1089.0" cy="705.3734821135542" r="7" fill="#006C70" stroke="white" stroke-width="1.4"/>
+<circle cx="1199.0" cy="698.0351165080407" r="7" fill="#006C70" stroke="white" stroke-width="1.4"/>
+</g>
+<g id="monthly_semaglutide">
+<rect x="657.300" y="597.2189491335942" width="13.400" height="13.4" fill="#5D488A" stroke="white" stroke-width="1.4"/>
+<rect x="767.300" y="807.705254332029" width="13.400" height="13.4" fill="#5D488A" stroke="white" stroke-width="1.4"/>
+<rect x="877.300" y="757.6214086081609" width="13.400" height="13.4" fill="#5D488A" stroke="white" stroke-width="1.4"/>
+<rect x="987.300" y="764.9774734488541" width="13.400" height="13.4" fill="#5D488A" stroke="white" stroke-width="1.4"/>
+<rect x="1097.300" y="773.2055338177753" width="13.400" height="13.4" fill="#5D488A" stroke="white" stroke-width="1.4"/>
+<rect x="1207.300" y="773.0713806595863" width="13.400" height="13.4" fill="#5D488A" stroke="white" stroke-width="1.4"/>
+</g>
+<g id="monthly_tirzepatide">
+<path d="M679.0,733.7947714549704 l9,9 -9,9 -9,-9 Z" fill="#BA581F" stroke="white" stroke-width="1.4"/>
+<path d="M789.0,746.3574107288439 l9,9 -9,9 -9,-9 Z" fill="#BA581F" stroke="white" stroke-width="1.4"/>
+<path d="M899.0,750.4978531441926 l9,9 -9,9 -9,-9 Z" fill="#BA581F" stroke="white" stroke-width="1.4"/>
+<path d="M1009.0,763.6681341377249 l9,9 -9,9 -9,-9 Z" fill="#BA581F" stroke="white" stroke-width="1.4"/>
+<path d="M1119.0,714.6328604815479 l9,9 -9,9 -9,-9 Z" fill="#BA581F" stroke="white" stroke-width="1.4"/>
+<path d="M1229.0,751.0489700527203 l9,9 -9,9 -9,-9 Z" fill="#BA581F" stroke="white" stroke-width="1.4"/>
+</g>
+</g></svg>

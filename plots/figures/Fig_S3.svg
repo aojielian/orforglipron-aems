@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174mm" height="85.6299mm" viewBox="0 0 1270 625">
+<title>Bayesian reporting profiles of six targeted preferred terms</title><desc>Each cell shows the observed report count and the posterior fifth percentile. Shading shows log base 2 of EBGM05.</desc>
+<defs><linearGradient id="S3_scale" color-interpolation="sRGB"><stop offset="0" stop-color="#215887"/><stop offset="0.5" stop-color="#F8F9F6"/><stop offset="1" stop-color="#A33C13"/></linearGradient></defs>
+<rect width="1270" height="625" fill="#FFFFFF"/>
+<g id="S3_headers">
+<text x="16" y="101" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">MedDRA preferred term</text>
+<text x="454" y="34" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">Orforglipron</text>
+<text x="454" y="64" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">N = 3,040</text>
+<line x1="297" y1="78" x2="611" y2="78" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="400" y="104" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">n</text>
+<text x="559" y="104" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">EBGM05</text>
+<text x="774" y="34" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">Semaglutide</text>
+<text x="774" y="64" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">N = 22,997</text>
+<line x1="617" y1="78" x2="931" y2="78" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="720" y="104" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">n</text>
+<text x="879" y="104" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">EBGM05</text>
+<text x="1094" y="34" font-family="Arial, Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">Tirzepatide</text>
+<text x="1094" y="64" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">N = 36,591</text>
+<line x1="937" y1="78" x2="1251" y2="78" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="1040" y="104" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">n</text>
+<text x="1199" y="104" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">EBGM05</text>
+<line x1="16" y1="116" x2="1254" y2="116" stroke="#162F44" stroke-width="2.2"/>
+</g>
+<g id="S3_row01">
+<text x="16" y="158" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Nausea</text>
+<g id="S3_r01_c1">
+<rect x="296" y="120.5" width="316" height="59" fill="#D4AA97"/>
+<text x="400" y="158" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">712</text>
+<text x="559" y="158" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">5.701</text>
+</g>
+<g id="S3_r01_c2">
+<rect x="616" y="120.5" width="316" height="59" fill="#E2C8BB"/>
+<text x="720" y="158" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">2,679</text>
+<text x="879" y="158" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">2.929</text>
+</g>
+<g id="S3_r01_c3">
+<rect x="936" y="120.5" width="316" height="59" fill="#DFC1B2"/>
+<text x="1040" y="158" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">4,997</text>
+<text x="1199" y="158" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">3.464</text>
+</g>
+</g>
+<g id="S3_row02">
+<line x1="16" y1="181" x2="282" y2="181" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="16" y="220" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Vomiting</text>
+<g id="S3_r02_c1">
+<rect x="296" y="182.5" width="316" height="59" fill="#DCBBAC"/>
+<text x="400" y="220" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">282</text>
+<text x="559" y="220" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">3.900</text>
+</g>
+<g id="S3_r02_c2">
+<rect x="616" y="182.5" width="316" height="59" fill="#E0C3B5"/>
+<text x="720" y="220" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">1,677</text>
+<text x="879" y="220" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">3.267</text>
+</g>
+<g id="S3_r02_c3">
+<rect x="936" y="182.5" width="316" height="59" fill="#E3CBBF"/>
+<text x="1040" y="220" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">2,230</text>
+<text x="1199" y="220" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">2.745</text>
+</g>
+</g>
+<g id="S3_row03">
+<line x1="16" y1="243" x2="282" y2="243" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="16" y="282" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Diarrhea</text>
+<g id="S3_r03_c1">
+<rect x="296" y="244.5" width="316" height="59" fill="#EADAD0"/>
+<text x="400" y="282" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">212</text>
+<text x="559" y="282" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">1.998</text>
+</g>
+<g id="S3_r03_c2">
+<rect x="616" y="244.5" width="316" height="59" fill="#EDE1D9"/>
+<text x="720" y="282" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">1,263</text>
+<text x="879" y="282" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">1.697</text>
+</g>
+<g id="S3_r03_c3">
+<rect x="936" y="244.5" width="316" height="59" fill="#E7D3C8"/>
+<text x="1040" y="282" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">2,703</text>
+<text x="1199" y="282" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">2.319</text>
+</g>
+</g>
+<g id="S3_row04">
+<line x1="16" y1="305" x2="282" y2="305" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="16" y="344" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Constipation</text>
+<g id="S3_r04_c1">
+<rect x="296" y="306.5" width="316" height="59" fill="#CE9B86"/>
+<text x="400" y="344" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">331</text>
+<text x="559" y="344" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">7.830</text>
+</g>
+<g id="S3_r04_c2">
+<rect x="616" y="306.5" width="316" height="59" fill="#DCBBAC"/>
+<text x="720" y="344" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">1,187</text>
+<text x="879" y="344" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">3.904</text>
+</g>
+<g id="S3_r04_c3">
+<rect x="936" y="306.5" width="316" height="59" fill="#D9B4A4"/>
+<text x="1040" y="344" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">2,157</text>
+<text x="1199" y="344" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">4.517</text>
+</g>
+</g>
+<g id="S3_row05">
+<line x1="16" y1="367" x2="282" y2="367" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="16" y="406" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Dehydration</text>
+<g id="S3_r05_c1">
+<rect x="296" y="368.5" width="316" height="59" fill="#F6F5F1"/>
+<text x="400" y="406" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">22</text>
+<text x="559" y="406" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">1.097</text>
+</g>
+<g id="S3_r05_c2">
+<rect x="616" y="368.5" width="316" height="59" fill="#E1C6B8"/>
+<text x="720" y="406" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">326</text>
+<text x="879" y="406" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">3.088</text>
+</g>
+<g id="S3_r05_c3">
+<rect x="936" y="368.5" width="316" height="59" fill="#E2C7BA"/>
+<text x="1040" y="406" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">494</text>
+<text x="1199" y="406" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">2.997</text>
+</g>
+</g>
+<g id="S3_row06">
+<line x1="16" y1="429" x2="282" y2="429" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="16" y="468" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Acute kidney injury</text>
+<g id="S3_r06_c1">
+<rect x="296" y="430.5" width="316" height="59" fill="#346691"/>
+<text x="400" y="468" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#FFFFFF" text-anchor="end" style="font-variant-numeric:tabular-nums">2*</text>
+<text x="559" y="468" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="end" style="font-variant-numeric:tabular-nums">0.023</text>
+</g>
+<g id="S3_r06_c2">
+<rect x="616" y="430.5" width="316" height="59" fill="#C9D5DE"/>
+<text x="720" y="468" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">90</text>
+<text x="879" y="468" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">0.400</text>
+</g>
+<g id="S3_r06_c3">
+<rect x="936" y="430.5" width="316" height="59" fill="#9EB6C8"/>
+<text x="1040" y="468" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="400" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">65</text>
+<text x="1199" y="468" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#081824" text-anchor="end" style="font-variant-numeric:tabular-nums">0.176</text>
+</g>
+</g>
+<line x1="16" y1="494" x2="1254" y2="494" stroke="#162F44" stroke-width="2"/>
+<g id="S3_key">
+<text x="16" y="535" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Color by log₂ EBGM05</text>
+<rect x="316" y="516" width="914" height="19" fill="url(#S3_scale)"/>
+<line x1="316.0" x2="316.0" y1="535" y2="541" stroke="#466073" stroke-width="1.5"/>
+<text x="316.0" y="565" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">−6</text>
+<line x1="544.5" x2="544.5" y1="535" y2="541" stroke="#466073" stroke-width="1.5"/>
+<text x="544.5" y="565" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">−3</text>
+<line x1="773.0" x2="773.0" y1="535" y2="541" stroke="#466073" stroke-width="1.5"/>
+<text x="773.0" y="565" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">0</text>
+<line x1="1001.5" x2="1001.5" y1="535" y2="541" stroke="#466073" stroke-width="1.5"/>
+<text x="1001.5" y="565" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">3</text>
+<line x1="1230.0" x2="1230.0" y1="535" y2="541" stroke="#466073" stroke-width="1.5"/>
+<text x="1230.0" y="565" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">6</text>
+<text x="16" y="602" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="start" style="font-variant-numeric:tabular-nums">n, observed reports with the term. An asterisk (*) marks fewer than three reports.</text>
+</g></svg>

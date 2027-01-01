@@ -1,0 +1,7 @@
+# Historical figure scripts, tested separately on Python 3.12.
+numpy==2.3.5
+pandas==2.2.3
+matplotlib==3.10.8
+pillow==13.0.0
+fonttools==4.61.1
+PyMuPDF==1.26.6

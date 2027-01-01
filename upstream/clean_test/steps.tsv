@@ -1,0 +1,8 @@
+started_utc	script	arguments	exit_code	seconds
+2026-12-30T02:53:56.073755+00:00	STAGE1_ANALYSIS/scripts/01_parse_and_clean.py		0	53.531
+2026-12-30T02:54:49.605608+00:00	STAGE1_ANALYSIS/scripts/02_link_reporttype.py	ingest	0	75.058
+2026-12-30T02:56:04.664031+00:00	STAGE1_ANALYSIS/scripts/02_link_reporttype.py	join	0	14.366
+2026-12-30T02:56:20.679076+00:00	STAGE4_TARGETED_REVISION/code/fields_xml.py		0	68.416
+2026-12-30T02:57:29.096641+00:00	STAGE4_TARGETED_REVISION/code/fields_ascii.py		0	16.160
+2026-12-30T02:57:45.259572+00:00	stage5_targeted_supplement/run_20261120_132031/analysis_code/formulation_composition.py		0	10.962
+2026-12-30T02:57:56.223652+00:00	verify_cohorts.py	--project-root <private-output>	0	2.606

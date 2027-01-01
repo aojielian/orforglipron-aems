@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174mm" height="135.3638mm" viewBox="0 0 1270 988">
+<title>Cumulative reporting odds by month of first FDA receipt</title>
+<desc>Cumulative estimates from April 2026 through each indicated cutoff. Open circles show sparse estimates. Successive samples share reports.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g id="panel_a">
+<text x="16.0000" y="40.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" fill="#006C70" text-anchor="start" style="font-variant-numeric:tabular-nums">a</text>
+<text x="50.0000" y="40.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Nausea, orforglipron vs semaglutide</text>
+<line x1="16.0000" y1="56.0000" x2="615.0000" y2="56.0000" stroke="#162F44" stroke-width="2"/>
+<text x="55.0000" y="348.0163" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">0.5</text>
+<line x1="68.0000" y1="341.0163" x2="615.0000" y2="341.0163" stroke="#D6E1E6" stroke-width="1.2"/>
+<text x="55.0000" y="272.9761" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">1</text>
+<line x1="68.0000" y1="265.9761" x2="615.0000" y2="265.9761" stroke="#466073" stroke-width="1.9" stroke-dasharray="6 5"/>
+<text x="55.0000" y="197.9359" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">2</text>
+<line x1="68.0000" y1="190.9359" x2="615.0000" y2="190.9359" stroke="#D6E1E6" stroke-width="1.2"/>
+<text x="55.0000" y="122.8957" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">4</text>
+<line x1="68.0000" y1="115.8957" x2="615.0000" y2="115.8957" stroke="#D6E1E6" stroke-width="1.2"/>
+<line x1="68.0000" y1="386.0000" x2="615.0000" y2="386.0000" stroke="#466073" stroke-width="1.4"/>
+<line x1="104.0000" y1="205.0023" x2="199.0000" y2="178.6564" stroke="#006C70" stroke-width="2.5"/>
+<line x1="199.0000" y1="178.6564" x2="294.0000" y2="184.6956" stroke="#006C70" stroke-width="2.5"/>
+<line x1="294.0000" y1="184.6956" x2="389.0000" y2="174.3689" stroke="#006C70" stroke-width="2.5"/>
+<line x1="389.0000" y1="174.3689" x2="484.0000" y2="170.9041" stroke="#006C70" stroke-width="2.5"/>
+<line x1="484.0000" y1="170.9041" x2="579.0000" y2="165.6287" stroke="#006C70" stroke-width="2.5"/>
+<line x1="104.0000" y1="386.0000" x2="104.0000" y2="392.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="104.0000" y="417.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">30 Apr</text>
+<g id="s6_r2_estimate">
+<line x1="104.0000" y1="291.1335" x2="104.0000" y2="118.8711" stroke="#006C70" stroke-width="3"/>
+<line x1="96.0000" y1="291.1335" x2="112.0000" y2="291.1335" stroke="#006C70" stroke-width="2.5"/>
+<line x1="96.0000" y1="118.8711" x2="112.0000" y2="118.8711" stroke="#006C70" stroke-width="2.5"/>
+<circle cx="104.0000" cy="205.0023" r="6.8" fill="#006C70" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="199.0000" y1="386.0000" x2="199.0000" y2="392.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="199.0000" y="417.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">31 May</text>
+<g id="s6_r3_estimate">
+<line x1="199.0000" y1="209.8830" x2="199.0000" y2="147.4299" stroke="#006C70" stroke-width="3"/>
+<line x1="191.0000" y1="209.8830" x2="207.0000" y2="209.8830" stroke="#006C70" stroke-width="2.5"/>
+<line x1="191.0000" y1="147.4299" x2="207.0000" y2="147.4299" stroke="#006C70" stroke-width="2.5"/>
+<circle cx="199.0000" cy="178.6564" r="6.8" fill="#006C70" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="294.0000" y1="386.0000" x2="294.0000" y2="392.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="294.0000" y="417.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">30 Jun</text>
+<g id="s6_r4_estimate">
+<line x1="294.0000" y1="203.5844" x2="294.0000" y2="165.8067" stroke="#006C70" stroke-width="3"/>
+<line x1="286.0000" y1="203.5844" x2="302.0000" y2="203.5844" stroke="#006C70" stroke-width="2.5"/>
+<line x1="286.0000" y1="165.8067" x2="302.0000" y2="165.8067" stroke="#006C70" stroke-width="2.5"/>
+<circle cx="294.0000" cy="184.6956" r="6.8" fill="#006C70" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="389.0000" y1="386.0000" x2="389.0000" y2="392.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="389.0000" y="417.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">31 Jul</text>
+<g id="s6_r5_estimate">
+<line x1="389.0000" y1="188.9854" x2="389.0000" y2="159.7525" stroke="#006C70" stroke-width="3"/>
+<line x1="381.0000" y1="188.9854" x2="397.0000" y2="188.9854" stroke="#006C70" stroke-width="2.5"/>
+<line x1="381.0000" y1="159.7525" x2="397.0000" y2="159.7525" stroke="#006C70" stroke-width="2.5"/>
+<circle cx="389.0000" cy="174.3689" r="6.8" fill="#006C70" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="484.0000" y1="386.0000" x2="484.0000" y2="392.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="484.0000" y="417.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">31 Aug</text>
+<g id="s6_r6_estimate">
+<line x1="484.0000" y1="183.0413" x2="484.0000" y2="158.7669" stroke="#006C70" stroke-width="3"/>
+<line x1="476.0000" y1="183.0413" x2="492.0000" y2="183.0413" stroke="#006C70" stroke-width="2.5"/>
+<line x1="476.0000" y1="158.7669" x2="492.0000" y2="158.7669" stroke="#006C70" stroke-width="2.5"/>
+<circle cx="484.0000" cy="170.9041" r="6.8" fill="#006C70" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="579.0000" y1="386.0000" x2="579.0000" y2="392.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="579.0000" y="417.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">30 Sep</text>
+<g id="s6_r7_estimate">
+<line x1="579.0000" y1="176.3463" x2="579.0000" y2="154.9110" stroke="#006C70" stroke-width="3"/>
+<line x1="571.0000" y1="176.3463" x2="587.0000" y2="176.3463" stroke="#006C70" stroke-width="2.5"/>
+<line x1="571.0000" y1="154.9110" x2="587.0000" y2="154.9110" stroke="#006C70" stroke-width="2.5"/>
+<circle cx="579.0000" cy="165.6287" r="6.8" fill="#006C70" stroke="white" stroke-width="1.1"/>
+</g>
+</g>
+<g id="panel_b">
+<text x="655.0000" y="40.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" fill="#006C70" text-anchor="start" style="font-variant-numeric:tabular-nums">b</text>
+<text x="689.0000" y="40.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Nausea, orforglipron vs tirzepatide</text>
+<line x1="655.0000" y1="56.0000" x2="1254.0000" y2="56.0000" stroke="#162F44" stroke-width="2"/>
+<text x="694.0000" y="348.0163" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">0.5</text>
+<line x1="707.0000" y1="341.0163" x2="1254.0000" y2="341.0163" stroke="#D6E1E6" stroke-width="1.2"/>
+<text x="694.0000" y="272.9761" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">1</text>
+<line x1="707.0000" y1="265.9761" x2="1254.0000" y2="265.9761" stroke="#466073" stroke-width="1.9" stroke-dasharray="6 5"/>
+<text x="694.0000" y="197.9359" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">2</text>
+<line x1="707.0000" y1="190.9359" x2="1254.0000" y2="190.9359" stroke="#D6E1E6" stroke-width="1.2"/>
+<text x="694.0000" y="122.8957" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">4</text>
+<line x1="707.0000" y1="115.8957" x2="1254.0000" y2="115.8957" stroke="#D6E1E6" stroke-width="1.2"/>
+<line x1="707.0000" y1="386.0000" x2="1254.0000" y2="386.0000" stroke="#466073" stroke-width="1.4"/>
+<line x1="743.0000" y1="184.9892" x2="838.0000" y2="179.1359" stroke="#006C70" stroke-width="2.5"/>
+<line x1="838.0000" y1="179.1359" x2="933.0000" y2="194.1252" stroke="#006C70" stroke-width="2.5"/>
+<line x1="933.0000" y1="194.1252" x2="1028.0000" y2="199.9288" stroke="#006C70" stroke-width="2.5"/>
+<line x1="1028.0000" y1="199.9288" x2="1123.0000" y2="190.0692" stroke="#006C70" stroke-width="2.5"/>
+<line x1="1123.0000" y1="190.0692" x2="1218.0000" y2="189.9875" stroke="#006C70" stroke-width="2.5"/>
+<line x1="743.0000" y1="386.0000" x2="743.0000" y2="392.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="743.0000" y="417.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">30 Apr</text>
+<g id="s6_r8_estimate">
+<line x1="743.0000" y1="271.2194" x2="743.0000" y2="98.7590" stroke="#006C70" stroke-width="3"/>
+<line x1="735.0000" y1="271.2194" x2="751.0000" y2="271.2194" stroke="#006C70" stroke-width="2.5"/>
+<line x1="735.0000" y1="98.7590" x2="751.0000" y2="98.7590" stroke="#006C70" stroke-width="2.5"/>
+<circle cx="743.0000" cy="184.9892" r="6.8" fill="#006C70" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="838.0000" y1="386.0000" x2="838.0000" y2="392.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="838.0000" y="417.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">31 May</text>
+<g id="s6_r9_estimate">
+<line x1="838.0000" y1="210.1660" x2="838.0000" y2="148.1058" stroke="#006C70" stroke-width="3"/>
+<line x1="830.0000" y1="210.1660" x2="846.0000" y2="210.1660" stroke="#006C70" stroke-width="2.5"/>
+<line x1="830.0000" y1="148.1058" x2="846.0000" y2="148.1058" stroke="#006C70" stroke-width="2.5"/>
+<circle cx="838.0000" cy="179.1359" r="6.8" fill="#006C70" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="933.0000" y1="386.0000" x2="933.0000" y2="392.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="933.0000" y="417.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">30 Jun</text>
+<g id="s6_r10_estimate">
+<line x1="933.0000" y1="212.7738" x2="933.0000" y2="175.4765" stroke="#006C70" stroke-width="3"/>
+<line x1="925.0000" y1="212.7738" x2="941.0000" y2="212.7738" stroke="#006C70" stroke-width="2.5"/>
+<line x1="925.0000" y1="175.4765" x2="941.0000" y2="175.4765" stroke="#006C70" stroke-width="2.5"/>
+<circle cx="933.0000" cy="194.1252" r="6.8" fill="#006C70" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="1028.0000" y1="386.0000" x2="1028.0000" y2="392.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="1028.0000" y="417.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">31 Jul</text>
+<g id="s6_r11_estimate">
+<line x1="1028.0000" y1="213.9428" x2="1028.0000" y2="185.9149" stroke="#006C70" stroke-width="3"/>
+<line x1="1020.0000" y1="213.9428" x2="1036.0000" y2="213.9428" stroke="#006C70" stroke-width="2.5"/>
+<line x1="1020.0000" y1="185.9149" x2="1036.0000" y2="185.9149" stroke="#006C70" stroke-width="2.5"/>
+<circle cx="1028.0000" cy="199.9288" r="6.8" fill="#006C70" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="1123.0000" y1="386.0000" x2="1123.0000" y2="392.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="1123.0000" y="417.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">31 Aug</text>
+<g id="s6_r12_estimate">
+<line x1="1123.0000" y1="201.3586" x2="1123.0000" y2="178.7799" stroke="#006C70" stroke-width="3"/>
+<line x1="1115.0000" y1="201.3586" x2="1131.0000" y2="201.3586" stroke="#006C70" stroke-width="2.5"/>
+<line x1="1115.0000" y1="178.7799" x2="1131.0000" y2="178.7799" stroke="#006C70" stroke-width="2.5"/>
+<circle cx="1123.0000" cy="190.0692" r="6.8" fill="#006C70" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="1218.0000" y1="386.0000" x2="1218.0000" y2="392.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="1218.0000" y="417.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">30 Sep</text>
+<g id="s6_r13_estimate">
+<line x1="1218.0000" y1="199.8011" x2="1218.0000" y2="180.1739" stroke="#006C70" stroke-width="3"/>
+<line x1="1210.0000" y1="199.8011" x2="1226.0000" y2="199.8011" stroke="#006C70" stroke-width="2.5"/>
+<line x1="1210.0000" y1="180.1739" x2="1226.0000" y2="180.1739" stroke="#006C70" stroke-width="2.5"/>
+<circle cx="1218.0000" cy="189.9875" r="6.8" fill="#006C70" stroke="white" stroke-width="1.1"/>
+</g>
+</g>
+<g id="panel_c">
+<text x="16.0000" y="461.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" fill="#006C70" text-anchor="start" style="font-variant-numeric:tabular-nums">c</text>
+<text x="50.0000" y="461.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Constipation, orforglipron vs semaglutide</text>
+<line x1="16.0000" y1="477.0000" x2="615.0000" y2="477.0000" stroke="#162F44" stroke-width="2"/>
+<text x="55.0000" y="769.0163" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">0.5</text>
+<line x1="68.0000" y1="762.0163" x2="615.0000" y2="762.0163" stroke="#D6E1E6" stroke-width="1.2"/>
+<text x="55.0000" y="693.9761" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">1</text>
+<line x1="68.0000" y1="686.9761" x2="615.0000" y2="686.9761" stroke="#466073" stroke-width="1.9" stroke-dasharray="6 5"/>
+<text x="55.0000" y="618.9359" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">2</text>
+<line x1="68.0000" y1="611.9359" x2="615.0000" y2="611.9359" stroke="#D6E1E6" stroke-width="1.2"/>
+<text x="55.0000" y="543.8957" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">4</text>
+<line x1="68.0000" y1="536.8957" x2="615.0000" y2="536.8957" stroke="#D6E1E6" stroke-width="1.2"/>
+<line x1="68.0000" y1="807.0000" x2="615.0000" y2="807.0000" stroke="#466073" stroke-width="1.4"/>
+<line x1="104.0000" y1="660.7397" x2="199.0000" y2="641.1204" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="199.0000" y1="641.1204" x2="294.0000" y2="610.2411" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="294.0000" y1="610.2411" x2="389.0000" y2="598.3133" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="389.0000" y1="598.3133" x2="484.0000" y2="592.7987" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="484.0000" y1="592.7987" x2="579.0000" y2="591.9934" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="104.0000" y1="807.0000" x2="104.0000" y2="813.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="104.0000" y="838.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">30 Apr</text>
+<g id="s6_r14_estimate">
+<line x1="104.0000" y1="788.9281" x2="104.0000" y2="532.5513" stroke="#5D488A" stroke-width="3"/>
+<line x1="96.0000" y1="788.9281" x2="112.0000" y2="788.9281" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="96.0000" y1="532.5513" x2="112.0000" y2="532.5513" stroke="#5D488A" stroke-width="2.5"/>
+<circle cx="104.0000" cy="660.7397" r="6.8" fill="white" stroke="#5D488A" stroke-width="2.6"/>
+</g>
+<line x1="199.0000" y1="807.0000" x2="199.0000" y2="813.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="199.0000" y="838.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">31 May</text>
+<g id="s6_r15_estimate">
+<line x1="199.0000" y1="687.6995" x2="199.0000" y2="594.5413" stroke="#5D488A" stroke-width="3"/>
+<line x1="191.0000" y1="687.6995" x2="207.0000" y2="687.6995" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="191.0000" y1="594.5413" x2="207.0000" y2="594.5413" stroke="#5D488A" stroke-width="2.5"/>
+<circle cx="199.0000" cy="641.1204" r="6.8" fill="#5D488A" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="294.0000" y1="807.0000" x2="294.0000" y2="813.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="294.0000" y="838.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">30 Jun</text>
+<g id="s6_r16_estimate">
+<line x1="294.0000" y1="635.6724" x2="294.0000" y2="584.8099" stroke="#5D488A" stroke-width="3"/>
+<line x1="286.0000" y1="635.6724" x2="302.0000" y2="635.6724" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="286.0000" y1="584.8099" x2="302.0000" y2="584.8099" stroke="#5D488A" stroke-width="2.5"/>
+<circle cx="294.0000" cy="610.2411" r="6.8" fill="#5D488A" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="389.0000" y1="807.0000" x2="389.0000" y2="813.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="389.0000" y="838.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">31 Jul</text>
+<g id="s6_r17_estimate">
+<line x1="389.0000" y1="618.2135" x2="389.0000" y2="578.4130" stroke="#5D488A" stroke-width="3"/>
+<line x1="381.0000" y1="618.2135" x2="397.0000" y2="618.2135" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="381.0000" y1="578.4130" x2="397.0000" y2="578.4130" stroke="#5D488A" stroke-width="2.5"/>
+<circle cx="389.0000" cy="598.3133" r="6.8" fill="#5D488A" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="484.0000" y1="807.0000" x2="484.0000" y2="813.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="484.0000" y="838.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">31 Aug</text>
+<g id="s6_r18_estimate">
+<line x1="484.0000" y1="609.5774" x2="484.0000" y2="576.0200" stroke="#5D488A" stroke-width="3"/>
+<line x1="476.0000" y1="609.5774" x2="492.0000" y2="609.5774" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="476.0000" y1="576.0200" x2="492.0000" y2="576.0200" stroke="#5D488A" stroke-width="2.5"/>
+<circle cx="484.0000" cy="592.7987" r="6.8" fill="#5D488A" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="579.0000" y1="807.0000" x2="579.0000" y2="813.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="579.0000" y="838.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">30 Sep</text>
+<g id="s6_r19_estimate">
+<line x1="579.0000" y1="606.8595" x2="579.0000" y2="577.1272" stroke="#5D488A" stroke-width="3"/>
+<line x1="571.0000" y1="606.8595" x2="587.0000" y2="606.8595" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="571.0000" y1="577.1272" x2="587.0000" y2="577.1272" stroke="#5D488A" stroke-width="2.5"/>
+<circle cx="579.0000" cy="591.9934" r="6.8" fill="#5D488A" stroke="white" stroke-width="1.1"/>
+</g>
+</g>
+<g id="panel_d">
+<text x="655.0000" y="461.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" fill="#006C70" text-anchor="start" style="font-variant-numeric:tabular-nums">d</text>
+<text x="689.0000" y="461.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Constipation, orforglipron vs tirzepatide</text>
+<line x1="655.0000" y1="477.0000" x2="1254.0000" y2="477.0000" stroke="#162F44" stroke-width="2"/>
+<text x="694.0000" y="769.0163" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">0.5</text>
+<line x1="707.0000" y1="762.0163" x2="1254.0000" y2="762.0163" stroke="#D6E1E6" stroke-width="1.2"/>
+<text x="694.0000" y="693.9761" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">1</text>
+<line x1="707.0000" y1="686.9761" x2="1254.0000" y2="686.9761" stroke="#466073" stroke-width="1.9" stroke-dasharray="6 5"/>
+<text x="694.0000" y="618.9359" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">2</text>
+<line x1="707.0000" y1="611.9359" x2="1254.0000" y2="611.9359" stroke="#D6E1E6" stroke-width="1.2"/>
+<text x="694.0000" y="543.8957" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">4</text>
+<line x1="707.0000" y1="536.8957" x2="1254.0000" y2="536.8957" stroke="#D6E1E6" stroke-width="1.2"/>
+<line x1="707.0000" y1="807.0000" x2="1254.0000" y2="807.0000" stroke="#466073" stroke-width="1.4"/>
+<line x1="743.0000" y1="642.7530" x2="838.0000" y2="635.9690" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="838.0000" y1="635.9690" x2="933.0000" y2="615.4478" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="933.0000" y1="615.4478" x2="1028.0000" y2="619.1469" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="1028.0000" y1="619.1469" x2="1123.0000" y2="608.2530" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="1123.0000" y1="608.2530" x2="1218.0000" y2="607.4198" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="743.0000" y1="807.0000" x2="743.0000" y2="813.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="743.0000" y="838.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">30 Apr</text>
+<g id="s6_r20_estimate">
+<line x1="743.0000" y1="771.5098" x2="743.0000" y2="513.9962" stroke="#5D488A" stroke-width="3"/>
+<line x1="735.0000" y1="771.5098" x2="751.0000" y2="771.5098" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="735.0000" y1="513.9962" x2="751.0000" y2="513.9962" stroke="#5D488A" stroke-width="2.5"/>
+<circle cx="743.0000" cy="642.7530" r="6.8" fill="white" stroke="#5D488A" stroke-width="2.6"/>
+</g>
+<line x1="838.0000" y1="807.0000" x2="838.0000" y2="813.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="838.0000" y="838.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">31 May</text>
+<g id="s6_r21_estimate">
+<line x1="838.0000" y1="682.3298" x2="838.0000" y2="589.6081" stroke="#5D488A" stroke-width="3"/>
+<line x1="830.0000" y1="682.3298" x2="846.0000" y2="682.3298" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="830.0000" y1="589.6081" x2="846.0000" y2="589.6081" stroke="#5D488A" stroke-width="2.5"/>
+<circle cx="838.0000" cy="635.9690" r="6.8" fill="#5D488A" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="933.0000" y1="807.0000" x2="933.0000" y2="813.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="933.0000" y="838.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">30 Jun</text>
+<g id="s6_r22_estimate">
+<line x1="933.0000" y1="640.5127" x2="933.0000" y2="590.3829" stroke="#5D488A" stroke-width="3"/>
+<line x1="925.0000" y1="640.5127" x2="941.0000" y2="640.5127" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="925.0000" y1="590.3829" x2="941.0000" y2="590.3829" stroke="#5D488A" stroke-width="2.5"/>
+<circle cx="933.0000" cy="615.4478" r="6.8" fill="#5D488A" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="1028.0000" y1="807.0000" x2="1028.0000" y2="813.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="1028.0000" y="838.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">31 Jul</text>
+<g id="s6_r23_estimate">
+<line x1="1028.0000" y1="638.1507" x2="1028.0000" y2="600.1430" stroke="#5D488A" stroke-width="3"/>
+<line x1="1020.0000" y1="638.1507" x2="1036.0000" y2="638.1507" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="1020.0000" y1="600.1430" x2="1036.0000" y2="600.1430" stroke="#5D488A" stroke-width="2.5"/>
+<circle cx="1028.0000" cy="619.1469" r="6.8" fill="#5D488A" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="1123.0000" y1="807.0000" x2="1123.0000" y2="813.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="1123.0000" y="838.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">31 Aug</text>
+<g id="s6_r24_estimate">
+<line x1="1123.0000" y1="623.6846" x2="1123.0000" y2="592.8214" stroke="#5D488A" stroke-width="3"/>
+<line x1="1115.0000" y1="623.6846" x2="1131.0000" y2="623.6846" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="1115.0000" y1="592.8214" x2="1131.0000" y2="592.8214" stroke="#5D488A" stroke-width="2.5"/>
+<circle cx="1123.0000" cy="608.2530" r="6.8" fill="#5D488A" stroke="white" stroke-width="1.1"/>
+</g>
+<line x1="1218.0000" y1="807.0000" x2="1218.0000" y2="813.0000" stroke="#466073" stroke-width="1.4"/>
+<text x="1218.0000" y="838.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">30 Sep</text>
+<g id="s6_r25_estimate">
+<line x1="1218.0000" y1="620.9256" x2="1218.0000" y2="593.9140" stroke="#5D488A" stroke-width="3"/>
+<line x1="1210.0000" y1="620.9256" x2="1226.0000" y2="620.9256" stroke="#5D488A" stroke-width="2.5"/>
+<line x1="1210.0000" y1="593.9140" x2="1226.0000" y2="593.9140" stroke="#5D488A" stroke-width="2.5"/>
+<circle cx="1218.0000" cy="607.4198" r="6.8" fill="#5D488A" stroke="white" stroke-width="1.1"/>
+</g>
+</g>
+<text x="635.0000" y="884.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">Cumulative cutoff for first FDA receipt in 2026</text>
+<line x1="14.0000" y1="905.0000" x2="1256.0000" y2="905.0000" stroke="#D6E1E6" stroke-width="1.4"/>
+<circle cx="25.0000" cy="935.0000" r="6.8" fill="white" stroke="#162F44" stroke-width="2.6"/>
+<text x="44.0000" y="942.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Fewer than five event reports in either group</text>
+<text x="1254.0000" y="942.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="end" style="font-variant-numeric:tabular-nums">Reporting odds ratio (log scale) with 95% CI</text>
+<text x="16.0000" y="972.0000" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="start" style="font-variant-numeric:tabular-nums">Successive cutoffs include overlapping samples.</text>
+</svg>

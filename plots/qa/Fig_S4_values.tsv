@@ -1,0 +1,10 @@
+source_table	source_row	source_key	svg_id	display	panel	label	n	N	source_percent	percent_from_counts	axis_max_percent	check
+FigS4_data.tsv	5	all_target|HO	S4_HO	58/3,047 (1.90%)	a	Hospitalization	58	3047	1.903512	1.9035116508040695	2.5	PASS (n/N within source percent precision)
+FigS4_data.tsv	3	all_target|DE	S4_DE	4/3,047 (0.13%)	a	Death	4	3047	0.131277	0.13127666557269446	2.5	PASS (n/N within source percent precision)
+FigS4_data.tsv	6	all_target|LT	S4_LT	3/3,047 (0.10%)	a	Life-threatening	3	3047	0.098457	0.09845749917952085	2.5	PASS (n/N within source percent precision)
+FigS4_data.tsv	4	all_target|DS	S4_DS	4/3,047 (0.13%)	a	Disability	4	3047	0.131277	0.13127666557269446	2.5	PASS (n/N within source percent precision)
+FigS4_data.tsv	2	all_target|CA	S4_CA	0/3,047 (0.00%)	a	Congenital anomaly	0	3047	0	0.0	2.5	PASS (n/N within source percent precision)
+FigS4_data.tsv	8	all_target|RI	S4_RI	4/3,047 (0.13%)	a	Required intervention	4	3047	0.131277	0.13127666557269446	2.5	PASS (n/N within source percent precision)
+FigS4_data.tsv	7	all_target|OT	S4_OT	70/3,047 (2.30%)	a	Other serious outcome	70	3047	2.297342	2.297341647522153	2.5	PASS (n/N within source percent precision)
+FigS4_data.tsv	9	all_target|ANY_SERIOUS	S4_ANY_SERIOUS	138/3,047 (4.53%)	b	Any serious code	138	3047	4.529045	4.5290449622579585	100	PASS (n/N within source percent precision)
+FigS4_data.tsv	10	all_target|NO_OUTCOME_CODE	S4_NO_OUTCOME_CODE	2,909/3,047 (95.47%)	b	No serious code	2909	3047	95.470955	95.47095503774204	100	PASS (n/N within source percent precision)

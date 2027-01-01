@@ -1,0 +1,35 @@
+panel,variable,n,definition,group,comparison,arm,category,denominator,percent
+selection,demo_rows,843863,All DEMO rows from both quarters,,,,,,
+selection,latest_caseids,810346,One latest available version per CASEID,,,,,,
+selection,after_deletion,809442,After deletion union,,,,,,
+selection,eligible_initial_window,713466,First FDA receipt 2026-04-01 through 2026-09-30,,,,,,
+selection,target_ps_spont,3047,Spontaneous target PS,,,,,,
+selection,background_spont,579742,"Spontaneous, no target mention",,,,,,
+selection,spontaneous_reports,582797,XML report type 1 among the eligible first-receipt-window reports,,,,,,
+reporter_composition,verified_reporter_category,1953,,orforglipron,background,target,consumer,3047.0,64.09583197
+reporter_composition,verified_reporter_category,446,,orforglipron,background,target,known_hcp,3047.0,14.63734821
+reporter_composition,verified_reporter_category,648,,orforglipron,background,target,other_or_missing,3047.0,21.26681982
+reporter_composition,verified_reporter_category,7200,,semaglutide,semaglutide,comparator,consumer,23257.0,30.95842112
+reporter_composition,verified_reporter_category,3422,,semaglutide,semaglutide,comparator,known_hcp,23257.0,14.71384959
+reporter_composition,verified_reporter_category,12635,,semaglutide,semaglutide,comparator,other_or_missing,23257.0,54.32772929
+reporter_composition,verified_reporter_category,16938,,tirzepatide,tirzepatide,comparator,consumer,36798.0,46.02967553
+reporter_composition,verified_reporter_category,3584,,tirzepatide,tirzepatide,comparator,known_hcp,36798.0,9.73965976
+reporter_composition,verified_reporter_category,16276,,tirzepatide,tirzepatide,comparator,other_or_missing,36798.0,44.23066471
+monthly_receipt,first_receipt_month,34,,orforglipron,background,target,202604,3047.0,1.115851657367903
+monthly_receipt,first_receipt_month,211,,orforglipron,background,target,202605,3047.0,6.924844108959633
+monthly_receipt,first_receipt_month,499,,orforglipron,background,target,202606,3047.0,16.376764030193634
+monthly_receipt,first_receipt_month,694,,orforglipron,background,target,202607,3047.0,22.77650147686249
+monthly_receipt,first_receipt_month,783,,orforglipron,background,target,202608,3047.0,25.69740728585494
+monthly_receipt,first_receipt_month,826,,orforglipron,background,target,202609,3047.0,27.108631440761403
+monthly_receipt,first_receipt_month,10514,,semaglutide,semaglutide,comparator,202604,23257.0,45.207894397385736
+monthly_receipt,first_receipt_month,1100,,semaglutide,semaglutide,comparator,202605,23257.0,4.729758782302103
+monthly_receipt,first_receipt_month,3340,,semaglutide,semaglutide,comparator,202606,23257.0,14.361267575353658
+monthly_receipt,first_receipt_month,3011,,semaglutide,semaglutide,comparator,202607,23257.0,12.94663972137421
+monthly_receipt,first_receipt_month,2643,,semaglutide,semaglutide,comparator,202608,23257.0,11.364320419658595
+monthly_receipt,first_receipt_month,2649,,semaglutide,semaglutide,comparator,202609,23257.0,11.3901191039257
+monthly_receipt,first_receipt_month,6808,,tirzepatide,tirzepatide,comparator,202604,36798.0,18.50100548942877
+monthly_receipt,first_receipt_month,5919,,tirzepatide,tirzepatide,comparator,202605,36798.0,16.085113321376163
+monthly_receipt,first_receipt_month,5626,,tirzepatide,tirzepatide,comparator,202606,36798.0,15.288874395347571
+monthly_receipt,first_receipt_month,4694,,tirzepatide,tirzepatide,comparator,202607,36798.0,12.756128050437525
+monthly_receipt,first_receipt_month,8164,,tirzepatide,tirzepatide,comparator,202608,36798.0,22.185988368933096
+monthly_receipt,first_receipt_month,5587,,tirzepatide,tirzepatide,comparator,202609,36798.0,15.182890374476871

@@ -1,0 +1,385 @@
+a	b	c	d	event	comparison	reporter_category	first_receipt_quarter	analysis_id
+25	57	120	515	NAUSEA	semaglutide	consumer	Q2	US_ALL_SEMA
+4	7	90	787	NAUSEA	semaglutide	known_hcp	Q2	US_ALL_SEMA
+0	0	2	2	NAUSEA	semaglutide	lawyer	Q2	US_ALL_SEMA
+153	488	1535	10316	NAUSEA	semaglutide	other_unknown	Q2	US_ALL_SEMA
+414	1439	571	5271	NAUSEA	semaglutide	consumer	Q3	US_ALL_SEMA
+113	313	60	626	NAUSEA	semaglutide	known_hcp	Q3	US_ALL_SEMA
+0	0	0	1	NAUSEA	semaglutide	lawyer	Q3	US_ALL_SEMA
+0	0	3	3	NAUSEA	semaglutide	other_unknown	Q3	US_ALL_SEMA
+10	72	86	549	VOMITING	semaglutide	consumer	Q2	US_ALL_SEMA
+3	8	61	816	VOMITING	semaglutide	known_hcp	Q2	US_ALL_SEMA
+0	0	2	2	VOMITING	semaglutide	lawyer	Q2	US_ALL_SEMA
+65	576	874	10977	VOMITING	semaglutide	other_unknown	Q2	US_ALL_SEMA
+159	1694	312	5530	VOMITING	semaglutide	consumer	Q3	US_ALL_SEMA
+39	387	47	639	VOMITING	semaglutide	known_hcp	Q3	US_ALL_SEMA
+0	0	0	1	VOMITING	semaglutide	lawyer	Q3	US_ALL_SEMA
+0	0	4	2	VOMITING	semaglutide	other_unknown	Q3	US_ALL_SEMA
+8	74	59	576	DIARRHOEA	semaglutide	consumer	Q2	US_ALL_SEMA
+1	10	39	838	DIARRHOEA	semaglutide	known_hcp	Q2	US_ALL_SEMA
+0	0	2	2	DIARRHOEA	semaglutide	lawyer	Q2	US_ALL_SEMA
+57	584	695	11156	DIARRHOEA	semaglutide	other_unknown	Q2	US_ALL_SEMA
+118	1735	278	5564	DIARRHOEA	semaglutide	consumer	Q3	US_ALL_SEMA
+26	400	19	667	DIARRHOEA	semaglutide	known_hcp	Q3	US_ALL_SEMA
+0	0	0	1	DIARRHOEA	semaglutide	lawyer	Q3	US_ALL_SEMA
+0	0	1	5	DIARRHOEA	semaglutide	other_unknown	Q3	US_ALL_SEMA
+17	65	67	568	CONSTIPATION	semaglutide	consumer	Q2	US_ALL_SEMA
+0	11	33	844	CONSTIPATION	semaglutide	known_hcp	Q2	US_ALL_SEMA
+0	0	0	4	CONSTIPATION	semaglutide	lawyer	Q2	US_ALL_SEMA
+71	570	709	11142	CONSTIPATION	semaglutide	other_unknown	Q2	US_ALL_SEMA
+208	1645	273	5569	CONSTIPATION	semaglutide	consumer	Q3	US_ALL_SEMA
+34	392	15	671	CONSTIPATION	semaglutide	known_hcp	Q3	US_ALL_SEMA
+0	0	0	1	CONSTIPATION	semaglutide	lawyer	Q3	US_ALL_SEMA
+0	0	0	6	CONSTIPATION	semaglutide	other_unknown	Q3	US_ALL_SEMA
+1	81	31	604	DEHYDRATION	semaglutide	consumer	Q2	US_ALL_SEMA
+1	10	19	858	DEHYDRATION	semaglutide	known_hcp	Q2	US_ALL_SEMA
+0	0	1	3	DEHYDRATION	semaglutide	lawyer	Q2	US_ALL_SEMA
+3	638	121	11730	DEHYDRATION	semaglutide	other_unknown	Q2	US_ALL_SEMA
+14	1839	70	5772	DEHYDRATION	semaglutide	consumer	Q3	US_ALL_SEMA
+2	424	13	673	DEHYDRATION	semaglutide	known_hcp	Q3	US_ALL_SEMA
+0	0	0	1	DEHYDRATION	semaglutide	lawyer	Q3	US_ALL_SEMA
+0	0	2	4	DEHYDRATION	semaglutide	other_unknown	Q3	US_ALL_SEMA
+0	82	8	627	ACUTE KIDNEY INJURY	semaglutide	consumer	Q2	US_ALL_SEMA
+0	11	7	870	ACUTE KIDNEY INJURY	semaglutide	known_hcp	Q2	US_ALL_SEMA
+0	0	1	3	ACUTE KIDNEY INJURY	semaglutide	lawyer	Q2	US_ALL_SEMA
+0	641	22	11829	ACUTE KIDNEY INJURY	semaglutide	other_unknown	Q2	US_ALL_SEMA
+0	1853	11	5831	ACUTE KIDNEY INJURY	semaglutide	consumer	Q3	US_ALL_SEMA
+2	424	11	675	ACUTE KIDNEY INJURY	semaglutide	known_hcp	Q3	US_ALL_SEMA
+0	0	0	1	ACUTE KIDNEY INJURY	semaglutide	lawyer	Q3	US_ALL_SEMA
+0	0	0	6	ACUTE KIDNEY INJURY	semaglutide	other_unknown	Q3	US_ALL_SEMA
+25	57	108	351	NAUSEA	tirzepatide	consumer	Q2	US_ALL_TIRZ
+4	7	14	168	NAUSEA	tirzepatide	known_hcp	Q2	US_ALL_TIRZ
+0	0	77	54	NAUSEA	tirzepatide	lawyer	Q2	US_ALL_TIRZ
+153	488	2129	11913	NAUSEA	tirzepatide	other_unknown	Q2	US_ALL_TIRZ
+412	1436	1983	12786	NAUSEA	tirzepatide	consumer	Q3	US_ALL_TIRZ
+113	313	86	631	NAUSEA	tirzepatide	known_hcp	Q3	US_ALL_TIRZ
+0	0	56	81	NAUSEA	tirzepatide	lawyer	Q3	US_ALL_TIRZ
+0	0	0	0	NAUSEA	tirzepatide	other_unknown	Q3	US_ALL_TIRZ
+10	72	37	422	VOMITING	tirzepatide	consumer	Q2	US_ALL_TIRZ
+3	8	12	170	VOMITING	tirzepatide	known_hcp	Q2	US_ALL_TIRZ
+0	0	81	50	VOMITING	tirzepatide	lawyer	Q2	US_ALL_TIRZ
+65	576	900	13142	VOMITING	tirzepatide	other_unknown	Q2	US_ALL_TIRZ
+159	1689	702	14067	VOMITING	tirzepatide	consumer	Q3	US_ALL_TIRZ
+39	387	34	683	VOMITING	tirzepatide	known_hcp	Q3	US_ALL_TIRZ
+0	0	53	84	VOMITING	tirzepatide	lawyer	Q3	US_ALL_TIRZ
+0	0	0	0	VOMITING	tirzepatide	other_unknown	Q3	US_ALL_TIRZ
+8	74	57	402	DIARRHOEA	tirzepatide	consumer	Q2	US_ALL_TIRZ
+1	10	13	169	DIARRHOEA	tirzepatide	known_hcp	Q2	US_ALL_TIRZ
+0	0	41	90	DIARRHOEA	tirzepatide	lawyer	Q2	US_ALL_TIRZ
+57	584	1226	12816	DIARRHOEA	tirzepatide	other_unknown	Q2	US_ALL_TIRZ
+118	1730	912	13857	DIARRHOEA	tirzepatide	consumer	Q3	US_ALL_TIRZ
+26	400	29	688	DIARRHOEA	tirzepatide	known_hcp	Q3	US_ALL_TIRZ
+0	0	21	116	DIARRHOEA	tirzepatide	lawyer	Q3	US_ALL_TIRZ
+0	0	0	0	DIARRHOEA	tirzepatide	other_unknown	Q3	US_ALL_TIRZ
+17	65	66	393	CONSTIPATION	tirzepatide	consumer	Q2	US_ALL_TIRZ
+0	11	8	174	CONSTIPATION	tirzepatide	known_hcp	Q2	US_ALL_TIRZ
+0	0	48	83	CONSTIPATION	tirzepatide	lawyer	Q2	US_ALL_TIRZ
+71	570	943	13099	CONSTIPATION	tirzepatide	other_unknown	Q2	US_ALL_TIRZ
+208	1640	865	13904	CONSTIPATION	tirzepatide	consumer	Q3	US_ALL_TIRZ
+34	392	21	696	CONSTIPATION	tirzepatide	known_hcp	Q3	US_ALL_TIRZ
+0	0	31	106	CONSTIPATION	tirzepatide	lawyer	Q3	US_ALL_TIRZ
+0	0	0	0	CONSTIPATION	tirzepatide	other_unknown	Q3	US_ALL_TIRZ
+1	81	13	446	DEHYDRATION	tirzepatide	consumer	Q2	US_ALL_TIRZ
+1	10	5	177	DEHYDRATION	tirzepatide	known_hcp	Q2	US_ALL_TIRZ
+0	0	11	120	DEHYDRATION	tirzepatide	lawyer	Q2	US_ALL_TIRZ
+3	638	180	13862	DEHYDRATION	tirzepatide	other_unknown	Q2	US_ALL_TIRZ
+14	1834	145	14624	DEHYDRATION	tirzepatide	consumer	Q3	US_ALL_TIRZ
+2	424	8	709	DEHYDRATION	tirzepatide	known_hcp	Q3	US_ALL_TIRZ
+0	0	5	132	DEHYDRATION	tirzepatide	lawyer	Q3	US_ALL_TIRZ
+0	0	0	0	DEHYDRATION	tirzepatide	other_unknown	Q3	US_ALL_TIRZ
+0	82	1	458	ACUTE KIDNEY INJURY	tirzepatide	consumer	Q2	US_ALL_TIRZ
+0	11	1	181	ACUTE KIDNEY INJURY	tirzepatide	known_hcp	Q2	US_ALL_TIRZ
+0	0	0	131	ACUTE KIDNEY INJURY	tirzepatide	lawyer	Q2	US_ALL_TIRZ
+0	641	5	14037	ACUTE KIDNEY INJURY	tirzepatide	other_unknown	Q2	US_ALL_TIRZ
+0	1848	5	14764	ACUTE KIDNEY INJURY	tirzepatide	consumer	Q3	US_ALL_TIRZ
+2	424	5	712	ACUTE KIDNEY INJURY	tirzepatide	known_hcp	Q3	US_ALL_TIRZ
+0	0	2	135	ACUTE KIDNEY INJURY	tirzepatide	lawyer	Q3	US_ALL_TIRZ
+0	0	0	0	ACUTE KIDNEY INJURY	tirzepatide	other_unknown	Q3	US_ALL_TIRZ
+25	64	36	143	NAUSEA	semaglutide	consumer	Q2	ROUTE_ALL_ORAL
+4	7	30	215	NAUSEA	semaglutide	known_hcp	Q2	ROUTE_ALL_ORAL
+0	0	0	1	NAUSEA	semaglutide	lawyer	Q2	ROUTE_ALL_ORAL
+154	490	241	1149	NAUSEA	semaglutide	other_unknown	Q2	ROUTE_ALL_ORAL
+416	1447	211	1116	NAUSEA	semaglutide	consumer	Q3	ROUTE_ALL_ORAL
+115	320	30	290	NAUSEA	semaglutide	known_hcp	Q3	ROUTE_ALL_ORAL
+0	0	0	1	NAUSEA	semaglutide	lawyer	Q3	ROUTE_ALL_ORAL
+0	4	1	1	NAUSEA	semaglutide	other_unknown	Q3	ROUTE_ALL_ORAL
+12	77	21	158	VOMITING	semaglutide	consumer	Q2	ROUTE_ALL_ORAL
+3	8	23	222	VOMITING	semaglutide	known_hcp	Q2	ROUTE_ALL_ORAL
+0	0	0	1	VOMITING	semaglutide	lawyer	Q2	ROUTE_ALL_ORAL
+65	579	149	1241	VOMITING	semaglutide	other_unknown	Q2	ROUTE_ALL_ORAL
+161	1702	89	1238	VOMITING	semaglutide	consumer	Q3	ROUTE_ALL_ORAL
+40	395	20	300	VOMITING	semaglutide	known_hcp	Q3	ROUTE_ALL_ORAL
+0	0	0	1	VOMITING	semaglutide	lawyer	Q3	ROUTE_ALL_ORAL
+1	3	1	1	VOMITING	semaglutide	other_unknown	Q3	ROUTE_ALL_ORAL
+9	80	15	164	DIARRHOEA	semaglutide	consumer	Q2	ROUTE_ALL_ORAL
+1	10	14	231	DIARRHOEA	semaglutide	known_hcp	Q2	ROUTE_ALL_ORAL
+0	0	1	0	DIARRHOEA	semaglutide	lawyer	Q2	ROUTE_ALL_ORAL
+57	587	95	1295	DIARRHOEA	semaglutide	other_unknown	Q2	ROUTE_ALL_ORAL
+118	1745	73	1254	DIARRHOEA	semaglutide	consumer	Q3	ROUTE_ALL_ORAL
+27	408	11	309	DIARRHOEA	semaglutide	known_hcp	Q3	ROUTE_ALL_ORAL
+0	0	0	1	DIARRHOEA	semaglutide	lawyer	Q3	ROUTE_ALL_ORAL
+0	4	1	1	DIARRHOEA	semaglutide	other_unknown	Q3	ROUTE_ALL_ORAL
+17	72	17	162	CONSTIPATION	semaglutide	consumer	Q2	ROUTE_ALL_ORAL
+0	11	5	240	CONSTIPATION	semaglutide	known_hcp	Q2	ROUTE_ALL_ORAL
+0	0	0	1	CONSTIPATION	semaglutide	lawyer	Q2	ROUTE_ALL_ORAL
+71	573	105	1285	CONSTIPATION	semaglutide	other_unknown	Q2	ROUTE_ALL_ORAL
+208	1655	95	1232	CONSTIPATION	semaglutide	consumer	Q3	ROUTE_ALL_ORAL
+34	401	13	307	CONSTIPATION	semaglutide	known_hcp	Q3	ROUTE_ALL_ORAL
+0	0	0	1	CONSTIPATION	semaglutide	lawyer	Q3	ROUTE_ALL_ORAL
+1	3	0	2	CONSTIPATION	semaglutide	other_unknown	Q3	ROUTE_ALL_ORAL
+1	88	10	169	DEHYDRATION	semaglutide	consumer	Q2	ROUTE_ALL_ORAL
+1	10	3	242	DEHYDRATION	semaglutide	known_hcp	Q2	ROUTE_ALL_ORAL
+0	0	0	1	DEHYDRATION	semaglutide	lawyer	Q2	ROUTE_ALL_ORAL
+3	641	15	1375	DEHYDRATION	semaglutide	other_unknown	Q2	ROUTE_ALL_ORAL
+15	1848	13	1314	DEHYDRATION	semaglutide	consumer	Q3	ROUTE_ALL_ORAL
+2	433	5	315	DEHYDRATION	semaglutide	known_hcp	Q3	ROUTE_ALL_ORAL
+0	0	0	1	DEHYDRATION	semaglutide	lawyer	Q3	ROUTE_ALL_ORAL
+0	4	2	0	DEHYDRATION	semaglutide	other_unknown	Q3	ROUTE_ALL_ORAL
+0	89	0	179	ACUTE KIDNEY INJURY	semaglutide	consumer	Q2	ROUTE_ALL_ORAL
+0	11	1	244	ACUTE KIDNEY INJURY	semaglutide	known_hcp	Q2	ROUTE_ALL_ORAL
+0	0	0	1	ACUTE KIDNEY INJURY	semaglutide	lawyer	Q2	ROUTE_ALL_ORAL
+0	644	1	1389	ACUTE KIDNEY INJURY	semaglutide	other_unknown	Q2	ROUTE_ALL_ORAL
+0	1863	0	1327	ACUTE KIDNEY INJURY	semaglutide	consumer	Q3	ROUTE_ALL_ORAL
+2	433	4	316	ACUTE KIDNEY INJURY	semaglutide	known_hcp	Q3	ROUTE_ALL_ORAL
+0	0	0	1	ACUTE KIDNEY INJURY	semaglutide	lawyer	Q3	ROUTE_ALL_ORAL
+0	4	0	2	ACUTE KIDNEY INJURY	semaglutide	other_unknown	Q3	ROUTE_ALL_ORAL
+25	64	91	445	NAUSEA	semaglutide	consumer	Q2	ROUTE_ALL_INJECTABLE
+4	7	88	993	NAUSEA	semaglutide	known_hcp	Q2	ROUTE_ALL_INJECTABLE
+0	0	2	6	NAUSEA	semaglutide	lawyer	Q2	ROUTE_ALL_INJECTABLE
+154	490	1356	9489	NAUSEA	semaglutide	other_unknown	Q2	ROUTE_ALL_INJECTABLE
+416	1447	380	4300	NAUSEA	semaglutide	consumer	Q3	ROUTE_ALL_INJECTABLE
+115	320	95	709	NAUSEA	semaglutide	known_hcp	Q3	ROUTE_ALL_INJECTABLE
+0	0	1	11	NAUSEA	semaglutide	lawyer	Q3	ROUTE_ALL_INJECTABLE
+0	4	2	10	NAUSEA	semaglutide	other_unknown	Q3	ROUTE_ALL_INJECTABLE
+12	77	74	462	VOMITING	semaglutide	consumer	Q2	ROUTE_ALL_INJECTABLE
+3	8	75	1006	VOMITING	semaglutide	known_hcp	Q2	ROUTE_ALL_INJECTABLE
+0	0	2	6	VOMITING	semaglutide	lawyer	Q2	ROUTE_ALL_INJECTABLE
+65	579	777	10068	VOMITING	semaglutide	other_unknown	Q2	ROUTE_ALL_INJECTABLE
+161	1702	240	4440	VOMITING	semaglutide	consumer	Q3	ROUTE_ALL_INJECTABLE
+40	395	84	720	VOMITING	semaglutide	known_hcp	Q3	ROUTE_ALL_INJECTABLE
+0	0	1	11	VOMITING	semaglutide	lawyer	Q3	ROUTE_ALL_INJECTABLE
+1	3	3	9	VOMITING	semaglutide	other_unknown	Q3	ROUTE_ALL_INJECTABLE
+9	80	48	488	DIARRHOEA	semaglutide	consumer	Q2	ROUTE_ALL_INJECTABLE
+1	10	43	1038	DIARRHOEA	semaglutide	known_hcp	Q2	ROUTE_ALL_INJECTABLE
+0	0	1	7	DIARRHOEA	semaglutide	lawyer	Q2	ROUTE_ALL_INJECTABLE
+57	587	626	10219	DIARRHOEA	semaglutide	other_unknown	Q2	ROUTE_ALL_INJECTABLE
+118	1745	218	4462	DIARRHOEA	semaglutide	consumer	Q3	ROUTE_ALL_INJECTABLE
+27	408	28	776	DIARRHOEA	semaglutide	known_hcp	Q3	ROUTE_ALL_INJECTABLE
+0	0	0	12	DIARRHOEA	semaglutide	lawyer	Q3	ROUTE_ALL_INJECTABLE
+0	4	1	11	DIARRHOEA	semaglutide	other_unknown	Q3	ROUTE_ALL_INJECTABLE
+17	72	50	486	CONSTIPATION	semaglutide	consumer	Q2	ROUTE_ALL_INJECTABLE
+0	11	35	1046	CONSTIPATION	semaglutide	known_hcp	Q2	ROUTE_ALL_INJECTABLE
+0	0	0	8	CONSTIPATION	semaglutide	lawyer	Q2	ROUTE_ALL_INJECTABLE
+71	573	617	10228	CONSTIPATION	semaglutide	other_unknown	Q2	ROUTE_ALL_INJECTABLE
+208	1655	190	4490	CONSTIPATION	semaglutide	consumer	Q3	ROUTE_ALL_INJECTABLE
+34	401	14	790	CONSTIPATION	semaglutide	known_hcp	Q3	ROUTE_ALL_INJECTABLE
+0	0	1	11	CONSTIPATION	semaglutide	lawyer	Q3	ROUTE_ALL_INJECTABLE
+1	3	0	12	CONSTIPATION	semaglutide	other_unknown	Q3	ROUTE_ALL_INJECTABLE
+1	88	28	508	DEHYDRATION	semaglutide	consumer	Q2	ROUTE_ALL_INJECTABLE
+1	10	24	1057	DEHYDRATION	semaglutide	known_hcp	Q2	ROUTE_ALL_INJECTABLE
+0	0	1	7	DEHYDRATION	semaglutide	lawyer	Q2	ROUTE_ALL_INJECTABLE
+3	641	117	10728	DEHYDRATION	semaglutide	other_unknown	Q2	ROUTE_ALL_INJECTABLE
+15	1848	64	4616	DEHYDRATION	semaglutide	consumer	Q3	ROUTE_ALL_INJECTABLE
+2	433	21	783	DEHYDRATION	semaglutide	known_hcp	Q3	ROUTE_ALL_INJECTABLE
+0	0	0	12	DEHYDRATION	semaglutide	lawyer	Q3	ROUTE_ALL_INJECTABLE
+0	4	1	11	DEHYDRATION	semaglutide	other_unknown	Q3	ROUTE_ALL_INJECTABLE
+0	89	8	528	ACUTE KIDNEY INJURY	semaglutide	consumer	Q2	ROUTE_ALL_INJECTABLE
+0	11	12	1069	ACUTE KIDNEY INJURY	semaglutide	known_hcp	Q2	ROUTE_ALL_INJECTABLE
+0	0	1	7	ACUTE KIDNEY INJURY	semaglutide	lawyer	Q2	ROUTE_ALL_INJECTABLE
+0	644	22	10823	ACUTE KIDNEY INJURY	semaglutide	other_unknown	Q2	ROUTE_ALL_INJECTABLE
+0	1863	11	4669	ACUTE KIDNEY INJURY	semaglutide	consumer	Q3	ROUTE_ALL_INJECTABLE
+2	433	23	781	ACUTE KIDNEY INJURY	semaglutide	known_hcp	Q3	ROUTE_ALL_INJECTABLE
+0	0	0	12	ACUTE KIDNEY INJURY	semaglutide	lawyer	Q3	ROUTE_ALL_INJECTABLE
+0	4	0	12	ACUTE KIDNEY INJURY	semaglutide	other_unknown	Q3	ROUTE_ALL_INJECTABLE
+23	53	64	242	NAUSEA	semaglutide	consumer	Q2	US_WM_SEMA
+3	5	28	166	NAUSEA	semaglutide	known_hcp	Q2	US_WM_SEMA
+0	0	1	1	NAUSEA	semaglutide	lawyer	Q2	US_WM_SEMA
+120	386	651	3483	NAUSEA	semaglutide	other_unknown	Q2	US_WM_SEMA
+337	1071	262	1728	NAUSEA	semaglutide	consumer	Q3	US_WM_SEMA
+87	226	21	84	NAUSEA	semaglutide	known_hcp	Q3	US_WM_SEMA
+0	0	0	0	NAUSEA	semaglutide	lawyer	Q3	US_WM_SEMA
+0	0	1	1	NAUSEA	semaglutide	other_unknown	Q3	US_WM_SEMA
+10	66	45	261	VOMITING	semaglutide	consumer	Q2	US_WM_SEMA
+2	6	18	176	VOMITING	semaglutide	known_hcp	Q2	US_WM_SEMA
+0	0	1	1	VOMITING	semaglutide	lawyer	Q2	US_WM_SEMA
+53	453	348	3786	VOMITING	semaglutide	other_unknown	Q2	US_WM_SEMA
+130	1278	136	1854	VOMITING	semaglutide	consumer	Q3	US_WM_SEMA
+29	284	17	88	VOMITING	semaglutide	known_hcp	Q3	US_WM_SEMA
+0	0	0	0	VOMITING	semaglutide	lawyer	Q3	US_WM_SEMA
+0	0	2	0	VOMITING	semaglutide	other_unknown	Q3	US_WM_SEMA
+8	68	32	274	DIARRHOEA	semaglutide	consumer	Q2	US_WM_SEMA
+0	8	8	186	DIARRHOEA	semaglutide	known_hcp	Q2	US_WM_SEMA
+0	0	1	1	DIARRHOEA	semaglutide	lawyer	Q2	US_WM_SEMA
+48	458	242	3892	DIARRHOEA	semaglutide	other_unknown	Q2	US_WM_SEMA
+92	1316	112	1878	DIARRHOEA	semaglutide	consumer	Q3	US_WM_SEMA
+17	296	8	97	DIARRHOEA	semaglutide	known_hcp	Q3	US_WM_SEMA
+0	0	0	0	DIARRHOEA	semaglutide	lawyer	Q3	US_WM_SEMA
+0	0	1	1	DIARRHOEA	semaglutide	other_unknown	Q3	US_WM_SEMA
+14	62	37	269	CONSTIPATION	semaglutide	consumer	Q2	US_WM_SEMA
+0	8	11	183	CONSTIPATION	semaglutide	known_hcp	Q2	US_WM_SEMA
+0	0	0	2	CONSTIPATION	semaglutide	lawyer	Q2	US_WM_SEMA
+62	444	290	3844	CONSTIPATION	semaglutide	other_unknown	Q2	US_WM_SEMA
+168	1240	123	1867	CONSTIPATION	semaglutide	consumer	Q3	US_WM_SEMA
+28	285	8	97	CONSTIPATION	semaglutide	known_hcp	Q3	US_WM_SEMA
+0	0	0	0	CONSTIPATION	semaglutide	lawyer	Q3	US_WM_SEMA
+0	0	0	2	CONSTIPATION	semaglutide	other_unknown	Q3	US_WM_SEMA
+1	75	14	292	DEHYDRATION	semaglutide	consumer	Q2	US_WM_SEMA
+1	7	8	186	DEHYDRATION	semaglutide	known_hcp	Q2	US_WM_SEMA
+0	0	0	2	DEHYDRATION	semaglutide	lawyer	Q2	US_WM_SEMA
+2	504	70	4064	DEHYDRATION	semaglutide	other_unknown	Q2	US_WM_SEMA
+12	1396	32	1958	DEHYDRATION	semaglutide	consumer	Q3	US_WM_SEMA
+1	312	4	101	DEHYDRATION	semaglutide	known_hcp	Q3	US_WM_SEMA
+0	0	0	0	DEHYDRATION	semaglutide	lawyer	Q3	US_WM_SEMA
+0	0	1	1	DEHYDRATION	semaglutide	other_unknown	Q3	US_WM_SEMA
+0	76	2	304	ACUTE KIDNEY INJURY	semaglutide	consumer	Q2	US_WM_SEMA
+0	8	1	193	ACUTE KIDNEY INJURY	semaglutide	known_hcp	Q2	US_WM_SEMA
+0	0	0	2	ACUTE KIDNEY INJURY	semaglutide	lawyer	Q2	US_WM_SEMA
+0	506	4	4130	ACUTE KIDNEY INJURY	semaglutide	other_unknown	Q2	US_WM_SEMA
+0	1408	1	1989	ACUTE KIDNEY INJURY	semaglutide	consumer	Q3	US_WM_SEMA
+2	311	3	102	ACUTE KIDNEY INJURY	semaglutide	known_hcp	Q3	US_WM_SEMA
+0	0	0	0	ACUTE KIDNEY INJURY	semaglutide	lawyer	Q3	US_WM_SEMA
+0	0	0	2	ACUTE KIDNEY INJURY	semaglutide	other_unknown	Q3	US_WM_SEMA
+23	53	105	278	NAUSEA	tirzepatide	consumer	Q2	US_WM_TIRZ
+3	5	7	41	NAUSEA	tirzepatide	known_hcp	Q2	US_WM_TIRZ
+0	0	15	8	NAUSEA	tirzepatide	lawyer	Q2	US_WM_TIRZ
+120	386	1511	6006	NAUSEA	tirzepatide	other_unknown	Q2	US_WM_TIRZ
+335	1071	1487	7205	NAUSEA	tirzepatide	consumer	Q3	US_WM_TIRZ
+87	226	39	245	NAUSEA	tirzepatide	known_hcp	Q3	US_WM_TIRZ
+0	0	8	5	NAUSEA	tirzepatide	lawyer	Q3	US_WM_TIRZ
+0	0	0	0	NAUSEA	tirzepatide	other_unknown	Q3	US_WM_TIRZ
+10	66	36	347	VOMITING	tirzepatide	consumer	Q2	US_WM_TIRZ
+2	6	5	43	VOMITING	tirzepatide	known_hcp	Q2	US_WM_TIRZ
+0	0	16	7	VOMITING	tirzepatide	lawyer	Q2	US_WM_TIRZ
+53	453	643	6874	VOMITING	tirzepatide	other_unknown	Q2	US_WM_TIRZ
+130	1276	514	8178	VOMITING	tirzepatide	consumer	Q3	US_WM_TIRZ
+29	284	14	270	VOMITING	tirzepatide	known_hcp	Q3	US_WM_TIRZ
+0	0	8	5	VOMITING	tirzepatide	lawyer	Q3	US_WM_TIRZ
+0	0	0	0	VOMITING	tirzepatide	other_unknown	Q3	US_WM_TIRZ
+8	68	53	330	DIARRHOEA	tirzepatide	consumer	Q2	US_WM_TIRZ
+0	8	4	44	DIARRHOEA	tirzepatide	known_hcp	Q2	US_WM_TIRZ
+0	0	3	20	DIARRHOEA	tirzepatide	lawyer	Q2	US_WM_TIRZ
+48	458	823	6694	DIARRHOEA	tirzepatide	other_unknown	Q2	US_WM_TIRZ
+92	1314	655	8037	DIARRHOEA	tirzepatide	consumer	Q3	US_WM_TIRZ
+17	296	15	269	DIARRHOEA	tirzepatide	known_hcp	Q3	US_WM_TIRZ
+0	0	2	11	DIARRHOEA	tirzepatide	lawyer	Q3	US_WM_TIRZ
+0	0	0	0	DIARRHOEA	tirzepatide	other_unknown	Q3	US_WM_TIRZ
+14	62	60	323	CONSTIPATION	tirzepatide	consumer	Q2	US_WM_TIRZ
+0	8	2	46	CONSTIPATION	tirzepatide	known_hcp	Q2	US_WM_TIRZ
+0	0	11	12	CONSTIPATION	tirzepatide	lawyer	Q2	US_WM_TIRZ
+62	444	651	6866	CONSTIPATION	tirzepatide	other_unknown	Q2	US_WM_TIRZ
+168	1238	633	8059	CONSTIPATION	tirzepatide	consumer	Q3	US_WM_TIRZ
+28	285	11	273	CONSTIPATION	tirzepatide	known_hcp	Q3	US_WM_TIRZ
+0	0	4	9	CONSTIPATION	tirzepatide	lawyer	Q3	US_WM_TIRZ
+0	0	0	0	CONSTIPATION	tirzepatide	other_unknown	Q3	US_WM_TIRZ
+1	75	11	372	DEHYDRATION	tirzepatide	consumer	Q2	US_WM_TIRZ
+1	7	1	47	DEHYDRATION	tirzepatide	known_hcp	Q2	US_WM_TIRZ
+0	0	1	22	DEHYDRATION	tirzepatide	lawyer	Q2	US_WM_TIRZ
+2	504	131	7386	DEHYDRATION	tirzepatide	other_unknown	Q2	US_WM_TIRZ
+12	1394	107	8585	DEHYDRATION	tirzepatide	consumer	Q3	US_WM_TIRZ
+1	312	2	282	DEHYDRATION	tirzepatide	known_hcp	Q3	US_WM_TIRZ
+0	0	1	12	DEHYDRATION	tirzepatide	lawyer	Q3	US_WM_TIRZ
+0	0	0	0	DEHYDRATION	tirzepatide	other_unknown	Q3	US_WM_TIRZ
+0	76	1	382	ACUTE KIDNEY INJURY	tirzepatide	consumer	Q2	US_WM_TIRZ
+0	8	0	48	ACUTE KIDNEY INJURY	tirzepatide	known_hcp	Q2	US_WM_TIRZ
+0	0	0	23	ACUTE KIDNEY INJURY	tirzepatide	lawyer	Q2	US_WM_TIRZ
+0	506	1	7516	ACUTE KIDNEY INJURY	tirzepatide	other_unknown	Q2	US_WM_TIRZ
+0	1406	3	8689	ACUTE KIDNEY INJURY	tirzepatide	consumer	Q3	US_WM_TIRZ
+2	311	1	283	ACUTE KIDNEY INJURY	tirzepatide	known_hcp	Q3	US_WM_TIRZ
+0	0	1	12	ACUTE KIDNEY INJURY	tirzepatide	lawyer	Q3	US_WM_TIRZ
+0	0	0	0	ACUTE KIDNEY INJURY	tirzepatide	other_unknown	Q3	US_WM_TIRZ
+23	55	23	89	NAUSEA	semaglutide	consumer	Q2	ROUTE_WM_ORAL
+3	5	9	47	NAUSEA	semaglutide	known_hcp	Q2	ROUTE_WM_ORAL
+0	0	0	1	NAUSEA	semaglutide	lawyer	Q2	ROUTE_WM_ORAL
+121	387	112	496	NAUSEA	semaglutide	other_unknown	Q2	ROUTE_WM_ORAL
+338	1072	111	468	NAUSEA	semaglutide	consumer	Q3	ROUTE_WM_ORAL
+89	229	4	57	NAUSEA	semaglutide	known_hcp	Q3	ROUTE_WM_ORAL
+0	0	0	0	NAUSEA	semaglutide	lawyer	Q3	ROUTE_WM_ORAL
+0	0	1	1	NAUSEA	semaglutide	other_unknown	Q3	ROUTE_WM_ORAL
+10	68	16	96	VOMITING	semaglutide	consumer	Q2	ROUTE_WM_ORAL
+2	6	7	49	VOMITING	semaglutide	known_hcp	Q2	ROUTE_WM_ORAL
+0	0	0	1	VOMITING	semaglutide	lawyer	Q2	ROUTE_WM_ORAL
+53	455	74	534	VOMITING	semaglutide	other_unknown	Q2	ROUTE_WM_ORAL
+130	1280	49	530	VOMITING	semaglutide	consumer	Q3	ROUTE_WM_ORAL
+30	288	8	53	VOMITING	semaglutide	known_hcp	Q3	ROUTE_WM_ORAL
+0	0	0	0	VOMITING	semaglutide	lawyer	Q3	ROUTE_WM_ORAL
+0	0	1	1	VOMITING	semaglutide	other_unknown	Q3	ROUTE_WM_ORAL
+8	70	12	100	DIARRHOEA	semaglutide	consumer	Q2	ROUTE_WM_ORAL
+0	8	2	54	DIARRHOEA	semaglutide	known_hcp	Q2	ROUTE_WM_ORAL
+0	0	1	0	DIARRHOEA	semaglutide	lawyer	Q2	ROUTE_WM_ORAL
+48	460	44	564	DIARRHOEA	semaglutide	other_unknown	Q2	ROUTE_WM_ORAL
+92	1318	36	543	DIARRHOEA	semaglutide	consumer	Q3	ROUTE_WM_ORAL
+18	300	3	58	DIARRHOEA	semaglutide	known_hcp	Q3	ROUTE_WM_ORAL
+0	0	0	0	DIARRHOEA	semaglutide	lawyer	Q3	ROUTE_WM_ORAL
+0	0	1	1	DIARRHOEA	semaglutide	other_unknown	Q3	ROUTE_WM_ORAL
+14	64	11	101	CONSTIPATION	semaglutide	consumer	Q2	ROUTE_WM_ORAL
+0	8	1	55	CONSTIPATION	semaglutide	known_hcp	Q2	ROUTE_WM_ORAL
+0	0	0	1	CONSTIPATION	semaglutide	lawyer	Q2	ROUTE_WM_ORAL
+62	446	55	553	CONSTIPATION	semaglutide	other_unknown	Q2	ROUTE_WM_ORAL
+168	1242	52	527	CONSTIPATION	semaglutide	consumer	Q3	ROUTE_WM_ORAL
+28	290	4	57	CONSTIPATION	semaglutide	known_hcp	Q3	ROUTE_WM_ORAL
+0	0	0	0	CONSTIPATION	semaglutide	lawyer	Q3	ROUTE_WM_ORAL
+0	0	0	2	CONSTIPATION	semaglutide	other_unknown	Q3	ROUTE_WM_ORAL
+1	77	6	106	DEHYDRATION	semaglutide	consumer	Q2	ROUTE_WM_ORAL
+1	7	1	55	DEHYDRATION	semaglutide	known_hcp	Q2	ROUTE_WM_ORAL
+0	0	0	1	DEHYDRATION	semaglutide	lawyer	Q2	ROUTE_WM_ORAL
+2	506	12	596	DEHYDRATION	semaglutide	other_unknown	Q2	ROUTE_WM_ORAL
+12	1398	8	571	DEHYDRATION	semaglutide	consumer	Q3	ROUTE_WM_ORAL
+1	317	1	60	DEHYDRATION	semaglutide	known_hcp	Q3	ROUTE_WM_ORAL
+0	0	0	0	DEHYDRATION	semaglutide	lawyer	Q3	ROUTE_WM_ORAL
+0	0	2	0	DEHYDRATION	semaglutide	other_unknown	Q3	ROUTE_WM_ORAL
+0	78	0	112	ACUTE KIDNEY INJURY	semaglutide	consumer	Q2	ROUTE_WM_ORAL
+0	8	1	55	ACUTE KIDNEY INJURY	semaglutide	known_hcp	Q2	ROUTE_WM_ORAL
+0	0	0	1	ACUTE KIDNEY INJURY	semaglutide	lawyer	Q2	ROUTE_WM_ORAL
+0	508	0	608	ACUTE KIDNEY INJURY	semaglutide	other_unknown	Q2	ROUTE_WM_ORAL
+0	1410	0	579	ACUTE KIDNEY INJURY	semaglutide	consumer	Q3	ROUTE_WM_ORAL
+2	316	1	60	ACUTE KIDNEY INJURY	semaglutide	known_hcp	Q3	ROUTE_WM_ORAL
+0	0	0	0	ACUTE KIDNEY INJURY	semaglutide	lawyer	Q3	ROUTE_WM_ORAL
+0	0	0	2	ACUTE KIDNEY INJURY	semaglutide	other_unknown	Q3	ROUTE_WM_ORAL
+23	55	40	179	NAUSEA	semaglutide	consumer	Q2	ROUTE_WM_INJECTABLE
+3	5	32	255	NAUSEA	semaglutide	known_hcp	Q2	ROUTE_WM_INJECTABLE
+0	0	1	3	NAUSEA	semaglutide	lawyer	Q2	ROUTE_WM_INJECTABLE
+121	387	568	3101	NAUSEA	semaglutide	other_unknown	Q2	ROUTE_WM_INJECTABLE
+338	1072	163	1311	NAUSEA	semaglutide	consumer	Q3	ROUTE_WM_INJECTABLE
+89	229	37	184	NAUSEA	semaglutide	known_hcp	Q3	ROUTE_WM_INJECTABLE
+0	0	1	4	NAUSEA	semaglutide	lawyer	Q3	ROUTE_WM_INJECTABLE
+0	0	0	6	NAUSEA	semaglutide	other_unknown	Q3	ROUTE_WM_INJECTABLE
+10	68	30	189	VOMITING	semaglutide	consumer	Q2	ROUTE_WM_INJECTABLE
+2	6	25	262	VOMITING	semaglutide	known_hcp	Q2	ROUTE_WM_INJECTABLE
+0	0	1	3	VOMITING	semaglutide	lawyer	Q2	ROUTE_WM_INJECTABLE
+53	455	304	3365	VOMITING	semaglutide	other_unknown	Q2	ROUTE_WM_INJECTABLE
+130	1280	94	1380	VOMITING	semaglutide	consumer	Q3	ROUTE_WM_INJECTABLE
+30	288	36	185	VOMITING	semaglutide	known_hcp	Q3	ROUTE_WM_INJECTABLE
+0	0	1	4	VOMITING	semaglutide	lawyer	Q3	ROUTE_WM_INJECTABLE
+0	0	1	5	VOMITING	semaglutide	other_unknown	Q3	ROUTE_WM_INJECTABLE
+8	70	21	198	DIARRHOEA	semaglutide	consumer	Q2	ROUTE_WM_INJECTABLE
+0	8	11	276	DIARRHOEA	semaglutide	known_hcp	Q2	ROUTE_WM_INJECTABLE
+0	0	0	4	DIARRHOEA	semaglutide	lawyer	Q2	ROUTE_WM_INJECTABLE
+48	460	209	3460	DIARRHOEA	semaglutide	other_unknown	Q2	ROUTE_WM_INJECTABLE
+92	1318	79	1395	DIARRHOEA	semaglutide	consumer	Q3	ROUTE_WM_INJECTABLE
+18	300	12	209	DIARRHOEA	semaglutide	known_hcp	Q3	ROUTE_WM_INJECTABLE
+0	0	0	5	DIARRHOEA	semaglutide	lawyer	Q3	ROUTE_WM_INJECTABLE
+0	0	1	5	DIARRHOEA	semaglutide	other_unknown	Q3	ROUTE_WM_INJECTABLE
+14	64	24	195	CONSTIPATION	semaglutide	consumer	Q2	ROUTE_WM_INJECTABLE
+0	8	15	272	CONSTIPATION	semaglutide	known_hcp	Q2	ROUTE_WM_INJECTABLE
+0	0	0	4	CONSTIPATION	semaglutide	lawyer	Q2	ROUTE_WM_INJECTABLE
+62	446	241	3428	CONSTIPATION	semaglutide	other_unknown	Q2	ROUTE_WM_INJECTABLE
+168	1242	78	1396	CONSTIPATION	semaglutide	consumer	Q3	ROUTE_WM_INJECTABLE
+28	290	8	213	CONSTIPATION	semaglutide	known_hcp	Q3	ROUTE_WM_INJECTABLE
+0	0	0	5	CONSTIPATION	semaglutide	lawyer	Q3	ROUTE_WM_INJECTABLE
+0	0	0	6	CONSTIPATION	semaglutide	other_unknown	Q3	ROUTE_WM_INJECTABLE
+1	77	10	209	DEHYDRATION	semaglutide	consumer	Q2	ROUTE_WM_INJECTABLE
+1	7	10	277	DEHYDRATION	semaglutide	known_hcp	Q2	ROUTE_WM_INJECTABLE
+0	0	0	4	DEHYDRATION	semaglutide	lawyer	Q2	ROUTE_WM_INJECTABLE
+2	506	62	3607	DEHYDRATION	semaglutide	other_unknown	Q2	ROUTE_WM_INJECTABLE
+12	1398	26	1448	DEHYDRATION	semaglutide	consumer	Q3	ROUTE_WM_INJECTABLE
+1	317	8	213	DEHYDRATION	semaglutide	known_hcp	Q3	ROUTE_WM_INJECTABLE
+0	0	0	5	DEHYDRATION	semaglutide	lawyer	Q3	ROUTE_WM_INJECTABLE
+0	0	0	6	DEHYDRATION	semaglutide	other_unknown	Q3	ROUTE_WM_INJECTABLE
+0	78	2	217	ACUTE KIDNEY INJURY	semaglutide	consumer	Q2	ROUTE_WM_INJECTABLE
+0	8	1	286	ACUTE KIDNEY INJURY	semaglutide	known_hcp	Q2	ROUTE_WM_INJECTABLE
+0	0	0	4	ACUTE KIDNEY INJURY	semaglutide	lawyer	Q2	ROUTE_WM_INJECTABLE
+0	508	4	3665	ACUTE KIDNEY INJURY	semaglutide	other_unknown	Q2	ROUTE_WM_INJECTABLE
+0	1410	1	1473	ACUTE KIDNEY INJURY	semaglutide	consumer	Q3	ROUTE_WM_INJECTABLE
+2	316	8	213	ACUTE KIDNEY INJURY	semaglutide	known_hcp	Q3	ROUTE_WM_INJECTABLE
+0	0	0	5	ACUTE KIDNEY INJURY	semaglutide	lawyer	Q3	ROUTE_WM_INJECTABLE
+0	0	0	6	ACUTE KIDNEY INJURY	semaglutide	other_unknown	Q3	ROUTE_WM_INJECTABLE

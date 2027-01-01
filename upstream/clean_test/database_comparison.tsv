@@ -1,0 +1,16 @@
+table_or_cache	frozen_rows	rebuilt_rows	row_mismatches	status
+demo	843863	843863	0	PASS
+deleted	8432	8432	0	PASS
+latest	810346	810346	0	PASS
+cases	713466	713466	0	PASS
+drug	2242781	2242781	0	PASS
+reac	1971297	1971297	0	PASS
+outc	468615	468615	0	PASS
+indi	1593564	1593564	0	PASS
+ther	411188	411188	0	PASS
+rpsr	21350	21350	0	PASS
+raw_target	3123	3123	0	PASS
+xml_audit	713466	713466	0	PASS
+source	713466	713466	0	PASS
+xml_selected_fields	26304	26304	0	PASS
+formulation_membership	23257	23257	0	PASS

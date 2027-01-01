@@ -1,0 +1,20 @@
+source	field	criterion	evidence	condition
+ASCII	ROUTE	ORAL | ORAL USE | BY MOUTH | PER OS	oral	Exact normalized value on a qualifying PS row
+ASCII	ROUTE	SUBCUTANEOUS | SUBCUTANEOUS USE | SUBCUTANEOUS INJECTION | SC | SQ	injection	Exact normalized value on a qualifying PS row
+ASCII	ROUTE	blank | UNKNOWN | UNSPECIFIED | NOT REPORTED | OTHER | NOT SPECIFIED | NOT APPLICABLE | N A | PARENTERAL	none	Exact normalized value on a qualifying PS row
+ASCII	ROUTE	Any other nonempty normalized value	other_route	Includes TOPICAL
+ASCII	DOSE_FORM, DRUGNAME	BUCCAL | SUBLINGUAL | VAGINAL	other_route	Whole-token match overrides the oral and injection patterns in that field
+ASCII	DOSE_FORM, DRUGNAME	TABLET | TABLETS | ORAL	oral	Whole-token match
+ASCII	DOSE_FORM, DRUGNAME	INJECTION | INJECTIONS | INJECTABLE | INJECTOR | INJECTORS | INJ | PREFILLED PEN | PREFILLED SYRINGE | SUBCUTANEOUS	injection	Whole-token match
+ASCII	DRUGNAME	RYBELSUS	oral	Specific labeled product on the qualifying PS row
+ASCII	NDA_NUM	213051 | 0213051 | 218316 | 0218316	oral	Exact NDA string on the qualifying PS row
+ASCII	NDA_NUM	209637 | 0209637 | 215256 | 0215256	injection	Exact NDA string on the qualifying PS row
+XML	drugadministrationroute	048	oral	Unique suspect node and no same-molecule ASCII SS
+XML	drugadministrationroute	058	injection	Unique suspect node and no same-molecule ASCII SS
+XML	drugadministrationroute	blank | 050 | 051 | 065	none	Unique suspect node and no same-molecule ASCII SS
+XML	drugadministrationroute	Any other nonblank code	other_route	Unique suspect node and no same-molecule ASCII SS
+XML	drugdosageform	Same form patterns as ASCII DOSE_FORM	oral | injection | other_route	Unique suspect node and no same-molecule ASCII SS
+Report	Union across qualifying evidence sources	{oral}	oral_evidence	Single direction
+Report	Union across qualifying evidence sources	{injection}	injectable_evidence	Single direction
+Report	Union across qualifying evidence sources	empty or {other_route}	uncertain_or_other	No supported oral or injection direction
+Report	Union across qualifying evidence sources	Two or more explicit directions	conflicting_evidence	Includes positive evidence with an incompatible route

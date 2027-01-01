@@ -1,0 +1,36 @@
+snapshot: [2026Q2, 2026Q3]
+input_manifest: DOWNLOAD_MANIFEST.tsv
+initial_fda_receipt: {start: '20260401', end: '20260930', inclusive: true}
+statistical_unit: CASEID
+latest_precedence_descending: [CASEVERSION, FDA_DT, numeric_PRIMARYID, archive_quarter]
+delete_rule: union of both quarters, applied after latest version selection
+child_join: selected snapshot plus PRIMARYID and CASEID
+drug_dictionary: drug_dictionary.tsv
+alias_normalization: NFKC uppercase alphanumeric tokens; no fuzzy inclusion
+drug_identity: both DRUGNAME and PROD_AI checked; code and brand variants map to the same molecule
+semaglutide_salts_excluded: [SEMAGLUTIDE SODIUM, SEMAGLUTIDE ACETATE]
+role_rule: matching drug row, PS as primary; SS added in role sensitivity
+report_source: {key: [snapshot, CASEID, CASEVERSION], check_dates: [receivedate, receiptdate], spontaneous_code: '1'}
+report_source_missing: exclude from primary; separate explicit unknown-or-missing sensitivity
+endpoints: endpoint_dictionary.tsv
+indications: indication_dictionary.tsv
+weight_management: exact dictionary category on own PID and qualifying DRUG_SEQ
+unknown_indication: missing, unspecified and weight-decreased-only separately counted
+comparisons: [non_target_background, semaglutide, tirzepatide]
+active_overlap_exclusion: any role mention of both pair molecules
+serious_codes: [DE, LT, HO, DS, CA, RI, OT]
+geography: {US: OCC of event in OCCR_COUNTRY == US, missing: exclude}
+sensitivity: [all_types_ps, spontaneous_ps_ss, spontaneous_sole_suspect_molecule, spontaneous_us_occurrence, spontaneous_initial_q2, spontaneous_initial_q3, spontaneous_weight_management_active, spontaneous_plus_unknown]
+sole_suspect: PS required for index, no other known or unresolved active PS/SS ingredient; repeated aliases and dosage rows of index count once
+fisher_test: two-sided fixed margin probability ordering, log-scale
+effect: ROR with log-Wald 95% CI
+zero_cells: add 0.5 to all four cells for effect only
+sparse: either event cell <5
+empty_arm: retain original counts, no estimate
+bh: six PTs separately per comparison and sensitivity; pooled 18 for three primary comparisons
+upward_signal: a >= 3 and 95% lower bound > 1 and family q < 0.05
+tto: exact unique same-drug PS therapy start, exact event date, 0 <= lag and event no later than first FDA receipt; descriptive coverage prioritized
+display: fixed top 15 PT frequencies, comparison-specific denominators, no SOC mapping
+data_sharing: aggregate TSV, suppress tiny descriptive cells in slides/public display as needed; exact predefined events and aggregate internal audit retained
+prior_evidence: pilot-informed plan, four common GI PT upward in pilot; dehydration inconclusive and AKI sparse
+stage: STAGE1_ANALYSIS

@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174mm" height="110.8394mm" viewBox="0 0 1270 809">
+<title>Gastrointestinal events and treatment discontinuation in ACHIEVE-3</title>
+<desc>Orforglipron compared with oral semaglutide. Circles compare 12 mg with 7 mg and squares compare 36 mg with 14 mg. Intervals represent nominal 95% confidence intervals.</desc>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="16.000" y="39" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Outcome</text>
+<text x="284.000" y="39" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">Dose pair (mg)</text>
+<text x="425.000" y="39" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">OFG, n/N</text>
+<text x="552.000" y="39" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">SEMA, n/N</text>
+<text x="802.000" y="39" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">Risk ratio</text>
+<text x="1253.000" y="39" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">RR (95% CI)</text>
+<line x1="14.000" y1="57" x2="1255.000" y2="57" stroke="#162F44" stroke-width="2.3"/>
+<g id="panel_a">
+<text x="16.000" y="96" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" fill="#006C70" text-anchor="start" style="font-variant-numeric:tabular-nums">a</text>
+<text x="53.000" y="96" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Treatment-emergent gastrointestinal adverse events</text>
+<line x1="656.758" y1="111" x2="656.758" y2="463" stroke="#466073" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="741.719" y1="111" x2="741.719" y2="463" stroke="#D6E1E6" stroke-width="1.1"/>
+<line x1="802.000" y1="111" x2="802.000" y2="463" stroke="#D6E1E6" stroke-width="1.1"/>
+<line x1="886.961" y1="111" x2="886.961" y2="463" stroke="#D6E1E6" stroke-width="1.1"/>
+<line x1="947.242" y1="111" x2="947.242" y2="463" stroke="#D6E1E6" stroke-width="1.1"/>
+<line x1="994.000" y1="111" x2="994.000" y2="463" stroke="#D6E1E6" stroke-width="1.1"/>
+<line x1="14.000" y1="111" x2="1255.000" y2="111" stroke="#D6E1E6" stroke-width="1.3"/>
+<text x="16.000" y="162" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Nausea</text>
+<g id="a_row_1_pair_1">
+<text x="284.000" y="142" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">12 vs 7</text>
+<text x="425.000" y="142" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">111/424</text>
+<text x="552.000" y="142" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">54/426</text>
+<line x1="746.685" y1="135" x2="870.770" y2="135" stroke="#006C70" stroke-width="3.5"/>
+<line x1="746.685" y1="130" x2="746.685" y2="140" stroke="#006C70" stroke-width="2.3"/>
+<line x1="870.770" y1="130" x2="870.770" y2="140" stroke="#006C70" stroke-width="2.3"/>
+<circle cx="808.727" cy="135" r="7.0" fill="#006C70" stroke="#FFF" stroke-width="1.4"/>
+<text x="1253.000" y="142" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">2.065 (1.536–2.777)</text>
+</g>
+<g id="a_row_1_pair_2">
+<text x="284.000" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">36 vs 14</text>
+<text x="425.000" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">114/423</text>
+<text x="552.000" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">90/425</text>
+<line x1="656.702" y1="175" x2="757.856" y2="175" stroke="#BA581F" stroke-width="3.5"/>
+<line x1="656.702" y1="170" x2="656.702" y2="180" stroke="#BA581F" stroke-width="2.3"/>
+<line x1="757.856" y1="170" x2="757.856" y2="180" stroke="#BA581F" stroke-width="2.3"/>
+<rect x="700.779" y="168.5" width="13" height="13" fill="#BA581F" stroke="#FFF" stroke-width="1.4"/>
+<text x="1253.000" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">1.273 (0.9997–1.6201)</text>
+</g>
+<line x1="14.000" y1="199" x2="1255.000" y2="199" stroke="#D6E1E6" stroke-width="1.3"/>
+<text x="16.000" y="250" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Constipation</text>
+<g id="a_row_2_pair_1">
+<text x="284.000" y="230" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">12 vs 7</text>
+<text x="425.000" y="230" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">56/424</text>
+<text x="552.000" y="230" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">32/426</text>
+<line x1="688.467" y1="223" x2="861.545" y2="223" stroke="#006C70" stroke-width="3.5"/>
+<line x1="688.467" y1="218" x2="688.467" y2="228" stroke="#006C70" stroke-width="2.3"/>
+<line x1="861.545" y1="218" x2="861.545" y2="228" stroke="#006C70" stroke-width="2.3"/>
+<circle cx="775.006" cy="223" r="7.0" fill="#006C70" stroke="#FFF" stroke-width="1.4"/>
+<text x="1253.000" y="230" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">1.758 (1.163–2.657)</text>
+</g>
+<g id="a_row_2_pair_2">
+<text x="284.000" y="270" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">36 vs 14</text>
+<text x="425.000" y="270" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">51/423</text>
+<text x="552.000" y="270" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">38/425</text>
+<line x1="636.033" y1="263" x2="802.769" y2="263" stroke="#BA581F" stroke-width="3.5"/>
+<line x1="636.033" y1="258" x2="636.033" y2="268" stroke="#BA581F" stroke-width="2.3"/>
+<line x1="802.769" y1="258" x2="802.769" y2="268" stroke="#BA581F" stroke-width="2.3"/>
+<rect x="712.901" y="256.5" width="13" height="13" fill="#BA581F" stroke="#FFF" stroke-width="1.4"/>
+<text x="1253.000" y="270" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">1.348 (0.906–2.007)</text>
+</g>
+<line x1="14.000" y1="287" x2="1255.000" y2="287" stroke="#D6E1E6" stroke-width="1.3"/>
+<text x="16.000" y="338" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Vomiting</text>
+<g id="a_row_3_pair_1">
+<text x="284.000" y="318" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">12 vs 7</text>
+<text x="425.000" y="318" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">72/424</text>
+<text x="552.000" y="318" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">32/426</text>
+<line x1="745.085" y1="311" x2="910.248" y2="311" stroke="#006C70" stroke-width="3.5"/>
+<line x1="745.085" y1="306" x2="745.085" y2="316" stroke="#006C70" stroke-width="2.3"/>
+<line x1="910.248" y1="306" x2="910.248" y2="316" stroke="#006C70" stroke-width="2.3"/>
+<circle cx="827.666" cy="311" r="7.0" fill="#006C70" stroke="#FFF" stroke-width="1.4"/>
+<text x="1253.000" y="318" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">2.261 (1.524–3.353)</text>
+</g>
+<g id="a_row_3_pair_2">
+<text x="284.000" y="358" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">36 vs 14</text>
+<text x="425.000" y="358" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">70/423</text>
+<text x="552.000" y="358" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">44/425</text>
+<line x1="681.231" y1="351" x2="828.843" y2="351" stroke="#BA581F" stroke-width="3.5"/>
+<line x1="681.231" y1="346" x2="681.231" y2="356" stroke="#BA581F" stroke-width="2.3"/>
+<line x1="828.843" y1="346" x2="828.843" y2="356" stroke="#BA581F" stroke-width="2.3"/>
+<rect x="748.537" y="344.5" width="13" height="13" fill="#BA581F" stroke="#FFF" stroke-width="1.4"/>
+<text x="1253.000" y="358" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">1.598 (1.124–2.273)</text>
+</g>
+<line x1="14.000" y1="375" x2="1255.000" y2="375" stroke="#D6E1E6" stroke-width="1.3"/>
+<text x="16.000" y="426" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Diarrhea</text>
+<g id="a_row_4_pair_1">
+<text x="284.000" y="406" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">12 vs 7</text>
+<text x="425.000" y="406" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">91/424</text>
+<text x="552.000" y="406" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">55/426</text>
+<line x1="699.015" y1="399" x2="827.490" y2="399" stroke="#006C70" stroke-width="3.5"/>
+<line x1="699.015" y1="394" x2="699.015" y2="404" stroke="#006C70" stroke-width="2.3"/>
+<line x1="827.490" y1="394" x2="827.490" y2="404" stroke="#006C70" stroke-width="2.3"/>
+<circle cx="763.253" cy="399" r="7.0" fill="#006C70" stroke="#FFF" stroke-width="1.4"/>
+<text x="1253.000" y="406" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">1.662 (1.223–2.259)</text>
+</g>
+<g id="a_row_4_pair_2">
+<text x="284.000" y="446" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">36 vs 14</text>
+<text x="425.000" y="446" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">97/423</text>
+<text x="552.000" y="446" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">76/425</text>
+<line x1="652.633" y1="439" x2="765.106" y2="439" stroke="#BA581F" stroke-width="3.5"/>
+<line x1="652.633" y1="434" x2="652.633" y2="444" stroke="#BA581F" stroke-width="2.3"/>
+<line x1="765.106" y1="434" x2="765.106" y2="444" stroke="#BA581F" stroke-width="2.3"/>
+<rect x="702.369" y="432.5" width="13" height="13" fill="#BA581F" stroke="#FFF" stroke-width="1.4"/>
+<text x="1253.000" y="446" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">1.282 (0.981–1.677)</text>
+</g>
+<line x1="14.000" y1="463" x2="1255.000" y2="463" stroke="#D6E1E6" stroke-width="1.3"/>
+</g>
+<g id="panel_b">
+<text x="16.000" y="502" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" fill="#006C70" text-anchor="start" style="font-variant-numeric:tabular-nums">b</text>
+<text x="53.000" y="502" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Treatment discontinuation</text>
+<line x1="656.758" y1="517" x2="656.758" y2="693" stroke="#466073" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="741.719" y1="517" x2="741.719" y2="693" stroke="#D6E1E6" stroke-width="1.1"/>
+<line x1="802.000" y1="517" x2="802.000" y2="693" stroke="#D6E1E6" stroke-width="1.1"/>
+<line x1="886.961" y1="517" x2="886.961" y2="693" stroke="#D6E1E6" stroke-width="1.1"/>
+<line x1="947.242" y1="517" x2="947.242" y2="693" stroke="#D6E1E6" stroke-width="1.1"/>
+<line x1="994.000" y1="517" x2="994.000" y2="693" stroke="#D6E1E6" stroke-width="1.1"/>
+<line x1="14.000" y1="517" x2="1255.000" y2="517" stroke="#D6E1E6" stroke-width="1.3"/>
+<text x="16.000" y="568" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">Any adverse event</text>
+<g id="b_row_1_pair_1">
+<text x="284.000" y="548" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">12 vs 7</text>
+<text x="425.000" y="548" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">37/424</text>
+<text x="552.000" y="548" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">19/426</text>
+<line x1="684.961" y1="541" x2="909.835" y2="541" stroke="#006C70" stroke-width="3.5"/>
+<line x1="684.961" y1="536" x2="684.961" y2="546" stroke="#006C70" stroke-width="2.3"/>
+<line x1="909.835" y1="536" x2="909.835" y2="546" stroke="#006C70" stroke-width="2.3"/>
+<circle cx="797.398" cy="541" r="7.0" fill="#006C70" stroke="#FFF" stroke-width="1.4"/>
+<text x="1253.000" y="548" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">1.957 (1.144–3.346)</text>
+</g>
+<g id="b_row_1_pair_2">
+<text x="284.000" y="588" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">36 vs 14</text>
+<text x="425.000" y="588" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">41/423</text>
+<text x="552.000" y="588" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">21/425</text>
+<line x1="691.402" y1="581" x2="904.476" y2="581" stroke="#BA581F" stroke-width="3.5"/>
+<line x1="691.402" y1="576" x2="691.402" y2="586" stroke="#BA581F" stroke-width="2.3"/>
+<line x1="904.476" y1="576" x2="904.476" y2="586" stroke="#BA581F" stroke-width="2.3"/>
+<rect x="791.439" y="574.5" width="13" height="13" fill="#BA581F" stroke="#FFF" stroke-width="1.4"/>
+<text x="1253.000" y="588" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">1.962 (1.180–3.262)</text>
+</g>
+<line x1="14.000" y1="605" x2="1255.000" y2="605" stroke="#D6E1E6" stroke-width="1.3"/>
+<text x="16.000" y="656" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">GI adverse event</text>
+<g id="b_row_2_pair_1">
+<text x="284.000" y="636" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">12 vs 7</text>
+<text x="425.000" y="636" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">26/424</text>
+<text x="552.000" y="636" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">11/426</text>
+<line x1="692.984" y1="629" x2="982.997" y2="629" stroke="#006C70" stroke-width="3.5"/>
+<line x1="692.984" y1="624" x2="692.984" y2="634" stroke="#006C70" stroke-width="2.3"/>
+<line x1="982.997" y1="624" x2="982.997" y2="634" stroke="#006C70" stroke-width="2.3"/>
+<circle cx="837.991" cy="629" r="7.0" fill="#006C70" stroke="#FFF" stroke-width="1.4"/>
+<text x="1253.000" y="636" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">2.375 (1.189–4.744)</text>
+</g>
+<g id="b_row_2_pair_2">
+<text x="284.000" y="676" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">36 vs 14</text>
+<text x="425.000" y="676" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">25/423</text>
+<text x="552.000" y="676" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="middle" style="font-variant-numeric:tabular-nums">13/425</text>
+<line x1="657.200" y1="669" x2="932.340" y2="669" stroke="#BA581F" stroke-width="3.5"/>
+<line x1="657.200" y1="664" x2="657.200" y2="674" stroke="#BA581F" stroke-width="2.3"/>
+<line x1="932.340" y1="664" x2="932.340" y2="674" stroke="#BA581F" stroke-width="2.3"/>
+<rect x="788.270" y="662.5" width="13" height="13" fill="#BA581F" stroke="#FFF" stroke-width="1.4"/>
+<text x="1253.000" y="676" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="end" style="font-variant-numeric:tabular-nums">1.932 (1.002–3.725)</text>
+</g>
+<line x1="14.000" y1="693" x2="1255.000" y2="693" stroke="#D6E1E6" stroke-width="1.3"/>
+</g>
+<text x="656.758" y="719" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">1</text>
+<text x="741.719" y="719" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">1.5</text>
+<text x="802.000" y="719" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">2</text>
+<text x="886.961" y="719" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">3</text>
+<text x="947.242" y="719" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">4</text>
+<text x="994.000" y="719" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">5</text>
+<text x="802.000" y="747" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="middle" style="font-variant-numeric:tabular-nums">RR (log scale)</text>
+<text x="16.000" y="734" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">OFG vs SEMA</text>
+<circle cx="190.000" cy="727" r="7.0" fill="#006C70" stroke="#FFF" stroke-width="1.4"/>
+<text x="208.000" y="734" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">12 mg vs 7 mg</text>
+<rect x="378.500" y="720.5" width="13" height="13" fill="#BA581F" stroke="#FFF" stroke-width="1.4"/>
+<text x="403.000" y="734" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#162F44" text-anchor="start" style="font-variant-numeric:tabular-nums">36 mg vs 14 mg</text>
+<line x1="14.000" y1="760" x2="1255.000" y2="760" stroke="#D6E1E6" stroke-width="1.3"/>
+<text x="16.000" y="787" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" fill="#466073" text-anchor="start" style="font-variant-numeric:tabular-nums">OFG, orforglipron. SEMA, oral semaglutide. GI, gastrointestinal. n/N, affected participants / safety population.</text>
+</svg>

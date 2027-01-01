@@ -1,0 +1,46 @@
+{
+  "recorded_at_shanghai": "2026-11-20T13:22:42+08:00",
+  "role": "Stage 5 post-review plan for source/formulation membership and descriptive composition",
+  "source_frozen_windows": {
+    "archives": [
+      "2026Q2",
+      "2026Q3"
+    ],
+    "first_fda_receipt_start": "2026-04-01",
+    "first_fda_receipt_end": "2026-09-30",
+    "source": "Stage 1 cases latest selected version and deleted-union filtered, exact XML reporttype=1"
+  },
+  "active_pairs": [
+    "orforglipron vs semaglutide",
+    "orforglipron vs tirzepatide"
+  ],
+  "cohort": "Stage 4 frozen_groups and same-qualifying-PS row, any-role pair overlap exclusion before any formulation restriction",
+  "B_formulation_evidence": {
+    "scope": "Eligible semaglutide comparator only. Stage 4 fields_ascii.sema_evidence on same matched raw rows and existing XML cache. Reconcile archive-quarter signatures and all/WM counts against Stage 4 and R3 S47 before membership release.",
+    "categories": {
+      "oral_evidence": [
+        "oral"
+      ],
+      "injectable_evidence": [
+        "injection"
+      ],
+      "uncertain_or_other": "Empty or only unclassified other route evidence",
+      "conflicting_evidence": "At least two different explicit evidence directions including other abnormal route with positive oral or injection"
+    },
+    "affected_analysis": "Keep paired orforglipron target arm independent of raw target route. Select only positive corresponding semaglutide comparator categories after any-role exclusion.",
+    "excluded_features": "Aggregate sex, occurrence geography, first receipt quarter, confirmed reporter band, own indications, recorded product designation, six exact PTs and diagnostic route evidence for uncertain/conflicting comparator reports. Each dimension reported marginally."
+  },
+  "C_composition": {
+    "report_unit": "Selected report per pair and arm, count once in each dimension.",
+    "populations": [
+      "all_indications",
+      "explicit_weight_management"
+    ],
+    "product_name": "Normalized same-row DRUGNAME only. Exact whole-token dictionary brand or investigational code, multiple validated names retain conflicts, generic-molecule wording without verified brand retained distinctly, unverified or blank product names reported separately. No drug ingredient crossfill for brand.",
+    "formulation_evidence": "Reuse the full semaglutide classification. For non-semaglutide, if feasible preserve observed raw PS route and explicit formulation text only, without FDA NDA/brand inference or any model restriction. State that source coverage differs.",
+    "linked_indications": "Reuse Stage 4 precedence weight_management > diabetes > other_specified > weight_decreased_unclear > unspecified > missing, same nonblank qualifying PS sequence. Stage4 validated nonblank ASCII INDI and SQLite parity.",
+    "wm_flag": "Same qualifying PS rows with any of the five frozen WM PTs; brand never overwrites this flag. Additional co-indication detail retained.",
+    "percent": "100 * n / arm selected reports within population, use no support set or drug-row denominator.",
+    "scope": "No brand effects, no non-sema formulation restrictions, no new XML scan or download."
+  }
+}

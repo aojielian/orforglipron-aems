@@ -1,0 +1,216 @@
+class	ingredient	aliases
+incretin_agonist	orforglipron	ORFORGLIPRON|FOUNDAYO|LY3502970|LY 3502970
+incretin_agonist	semaglutide	SEMAGLUTIDE|OZEMPIC|WEGOVY|RYBELSUS
+incretin_agonist	tirzepatide	TIRZEPATIDE|MOUNJARO|ZEPBOUND
+incretin_agonist	liraglutide	LIRAGLUTIDE|VICTOZA|SAXENDA|XULTOPHY
+incretin_agonist	dulaglutide	DULAGLUTIDE|TRULICITY
+incretin_agonist	exenatide	EXENATIDE|BYETTA|BYDUREON
+incretin_agonist	lixisenatide	LIXISENATIDE|ADLYXIN|LYXUMIA|SOLIQUA|SULIQUA
+incretin_agonist	albiglutide	ALBIGLUTIDE|TANZEUM|EPERZAN
+incretin_agonist	efpeglenatide	EFPEGLENATIDE
+incretin_agonist	benaglutide	BENAGLUTIDE
+incretin_agonist	loxenatide	LOXENATIDE
+incretin_agonist	retatrutide	RETATRUTIDE|LY3437943|LY 3437943
+incretin_agonist	survodutide	SURVODUTIDE
+incretin_agonist	mazdutide	MAZDUTIDE
+incretin_agonist	danuglipron	DANUGLIPRON
+incretin_agonist	cagrilintide_semaglutide	CAGRISEMA
+dpp4_inhibitor	sitagliptin	SITAGLIPTIN|JANUVIA|JANUMET|JUVISYNC|STEGLUJAN
+dpp4_inhibitor	linagliptin	LINAGLIPTIN|TRADJENTA|TRAJENTA|JENTADUETO|GLYXAMBI|TRIJARDY
+dpp4_inhibitor	saxagliptin	SAXAGLIPTIN|ONGLYZA|KOMBIGLYZE|QTERN
+dpp4_inhibitor	alogliptin	ALOGLIPTIN|NESINA|KAZANO|OSENI
+dpp4_inhibitor	vildagliptin	VILDAGLIPTIN|GALVUS|EUCREAS
+dpp4_inhibitor	teneligliptin	TENELIGLIPTIN
+dpp4_inhibitor	gemigliptin	GEMIGLIPTIN
+dpp4_inhibitor	anagliptin	ANAGLIPTIN
+dpp4_inhibitor	evogliptin	EVOGLIPTIN
+dpp4_inhibitor	omarigliptin	OMARIGLIPTIN
+dpp4_inhibitor	trelagliptin	TRELAGLIPTIN
+dpp4_inhibitor	gosogliptin	GOSOGLIPTIN
+metformin	metformin	METFORMIN|GLUCOPHAGE|GLUMETZA|FORTAMET|RIOMET|JANUMET|JENTADUETO|SYNJARDY|XIGDUO|KOMBIGLYZE|KAZANO|TRIJARDY|INVOKAMET|EUCREAS|ACTOPLUS MET|AVANDAMET|PRANDIMET|GLUCOVANCE|METAGLIP|SEGLUROMET
+opioid	morphine	MORPHINE|MS CONTIN|KADIAN
+opioid	codeine	CODEINE
+opioid	hydrocodone	HYDROCODONE|NORCO|VICODIN|HYSINGLA|ZOHYDRO
+opioid	oxycodone	OXYCODONE|OXYCONTIN|ROXICODONE|PERCOCET|ENDOCET|TYLOX|XTAMPZA
+opioid	oxymorphone	OXYMORPHONE|OPANA
+opioid	hydromorphone	HYDROMORPHONE|DILAUDID|EXALGO
+opioid	fentanyl	FENTANYL|DURAGESIC|ACTIQ|FENTORA
+opioid	alfentanil	ALFENTANIL
+opioid	sufentanil	SUFENTANIL
+opioid	remifentanil	REMIFENTANIL
+opioid	buprenorphine	BUPRENORPHINE|SUBOXONE|SUBUTEX|BUTRANS|BELBUCA|SUBLOCADE|ZUBSOLV|BRIXADI
+opioid	methadone	METHADONE|DOLOPHINE|METHADOSE
+opioid	meperidine	MEPERIDINE|PETHIDINE|DEMEROL
+opioid	tramadol	TRAMADOL|ULTRAM|ULTRACET
+opioid	tapentadol	TAPENTADOL|NUCYNTA
+opioid	dihydrocodeine	DIHYDROCODEINE
+opioid	nalbuphine	NALBUPHINE
+opioid	pentazocine	PENTAZOCINE
+opioid	butorphanol	BUTORPHANOL
+opioid	levorphanol	LEVORPHANOL
+opioid	opium	OPIUM
+antiemetic	ondansetron	ONDANSETRON|ZOFRAN
+antiemetic	granisetron	GRANISETRON|KYTRIL
+antiemetic	palonosetron	PALONOSETRON|ALOXI
+antiemetic	dolasetron	DOLASETRON
+antiemetic	promethazine	PROMETHAZINE|PHENERGAN
+antiemetic	prochlorperazine	PROCHLORPERAZINE|COMPAZINE
+antiemetic	aprepitant	APREPITANT|EMEND
+antiemetic	fosaprepitant	FOSAPREPITANT
+antiemetic	dimenhydrinate	DIMENHYDRINATE|DRAMAMINE
+antiemetic	meclizine	MECLIZINE|ANTIVERT
+antiemetic	trimethobenzamide	TRIMETHOBENZAMIDE|TIGAN
+prokinetic	metoclopramide	METOCLOPRAMIDE|REGLAN
+prokinetic	domperidone	DOMPERIDONE|MOTILIUM
+prokinetic	prucalopride	PRUCALOPRIDE|MOTEGRITY
+antidiarrhoeal	loperamide	LOPERAMIDE|IMODIUM
+antidiarrhoeal	diphenoxylate	DIPHENOXYLATE|LOMOTIL
+antidiarrhoeal	bismuth_subsalicylate	BISMUTH SUBSALICYLATE|PEPTO BISMOL
+antidiarrhoeal	racecadotril	RACECADOTRIL
+bowel_agent	polyethylene_glycol	POLYETHYLENE GLYCOL|MACROGOL|MIRALAX|GOLYTELY|MOVICOL
+bowel_agent	bisacodyl	BISACODYL|DULCOLAX
+bowel_agent	docusate	DOCUSATE|COLACE
+bowel_agent	senna	SENNA|SENNOSIDES|SENOKOT
+bowel_agent	lactulose	LACTULOSE
+bowel_agent	psyllium	PSYLLIUM|METAMUCIL
+bowel_agent	linaclotide	LINACLOTIDE|LINZESS
+bowel_agent	lubiprostone	LUBIPROSTONE|AMITIZA
+bowel_agent	plecanatide	PLECANATIDE|TRULANCE
+bowel_agent	tenapanor	TENAPANOR|IBSRELA
+bowel_agent	naloxegol	NALOXEGOL|MOVANTIK
+bowel_agent	methylnaltrexone	METHYLNALTREXONE|RELISTOR
+bowel_agent	naldemedine	NALDEMEDINE|SYMPROIC
+bowel_agent	magnesium_citrate	MAGNESIUM CITRATE
+bowel_agent	magnesium_hydroxide	MAGNESIUM HYDROXIDE
+bowel_agent	magnesium_oxide	MAGNESIUM OXIDE
+bowel_agent	sodium_picosulfate	SODIUM PICOSULFATE
+acid_suppression	omeprazole	OMEPRAZOLE|PRILOSEC
+acid_suppression	esomeprazole	ESOMEPRAZOLE|NEXIUM
+acid_suppression	lansoprazole	LANSOPRAZOLE|PREVACID
+acid_suppression	dexlansoprazole	DEXLANSOPRAZOLE|DEXILANT
+acid_suppression	pantoprazole	PANTOPRAZOLE|PROTONIX
+acid_suppression	rabeprazole	RABEPRAZOLE|ACIPHEX
+acid_suppression	famotidine	FAMOTIDINE|PEPCID
+acid_suppression	cimetidine	CIMETIDINE|TAGAMET
+acid_suppression	ranitidine	RANITIDINE
+acid_suppression	vonoprazan	VONOPRAZAN|VOQUEZNA
+anticholinergic	oxybutynin	OXYBUTYNIN
+anticholinergic	tolterodine	TOLTERODINE
+anticholinergic	dicyclomine	DICYCLOMINE|BENTYL
+anticholinergic	hyoscyamine	HYOSCYAMINE
+anticholinergic	scopolamine	SCOPOLAMINE
+anticholinergic	benztropine	BENZTROPINE
+anticholinergic	solifenacin	SOLIFENACIN
+anticholinergic	diphenhydramine	DIPHENHYDRAMINE|BENADRYL
+anticholinergic	amitriptyline	AMITRIPTYLINE
+anticholinergic	nortriptyline	NORTRIPTYLINE
+iron	iron	FERROUS SULFATE|FERROUS FUMARATE|FERROUS GLUCONATE|FERRIC CITRATE|IRON POLYSACCHARIDE|IRON
+nsaid	ibuprofen	IBUPROFEN|ADVIL|MOTRIN
+nsaid	naproxen	NAPROXEN|ALEVE
+nsaid	diclofenac	DICLOFENAC|VOLTAREN
+nsaid	meloxicam	MELOXICAM|MOBIC
+nsaid	celecoxib	CELECOXIB|CELEBREX
+nsaid	ketorolac	KETOROLAC|TORADOL
+nsaid	indomethacin	INDOMETHACIN
+antibiotic	amoxicillin	AMOXICILLIN|AUGMENTIN
+antibiotic	azithromycin	AZITHROMYCIN|ZITHROMAX
+antibiotic	doxycycline	DOXYCYCLINE
+antibiotic	cephalexin	CEPHALEXIN|KEFLEX
+antibiotic	ciprofloxacin	CIPROFLOXACIN|CIPRO
+antibiotic	clindamycin	CLINDAMYCIN
+antibiotic	metronidazole	METRONIDAZOLE|FLAGYL
+antibiotic	levofloxacin	LEVOFLOXACIN|LEVAQUIN
+antibiotic	clarithromycin	CLARITHROMYCIN
+antibiotic	erythromycin	ERYTHROMYCIN
+antibiotic	vancomycin	VANCOMYCIN
+antibiotic	trimethoprim	TRIMETHOPRIM|BACTRIM
+antibiotic	sulfamethoxazole	SULFAMETHOXAZOLE|BACTRIM
+other	acetaminophen	ACETAMINOPHEN|PARACETAMOL|TYLENOL|PERCOCET|NORCO|ULTRACET|VICODIN
+other	aspirin	ASPIRIN|ACETYLSALICYLIC ACID
+other	atorvastatin	ATORVASTATIN|LIPITOR
+other	rosuvastatin	ROSUVASTATIN|CRESTOR
+other	simvastatin	SIMVASTATIN|ZOCOR
+other	pravastatin	PRAVASTATIN
+other	ezetimibe	EZETIMIBE|ZETIA
+other	losartan	LOSARTAN|COZAAR
+other	lisinopril	LISINOPRIL
+other	valsartan	VALSARTAN
+other	olmesartan	OLMESARTAN
+other	amlodipine	AMLODIPINE|NORVASC
+other	metoprolol	METOPROLOL
+other	carvedilol	CARVEDILOL
+other	atenolol	ATENOLOL
+other	verapamil	VERAPAMIL
+other	diltiazem	DILTIAZEM
+other	propranolol	PROPRANOLOL
+other	hydrochlorothiazide	HYDROCHLOROTHIAZIDE
+other	chlorthalidone	CHLORTHALIDONE
+other	triamterene	TRIAMTERENE
+other	furosemide	FUROSEMIDE|LASIX
+other	spironolactone	SPIRONOLACTONE
+other	levothyroxine	LEVOTHYROXINE|SYNTHROID
+other	liothyronine	LIOTHYRONINE
+other	empagliflozin	EMPAGLIFLOZIN|JARDIANCE|SYNJARDY|GLYXAMBI|TRIJARDY
+other	dapagliflozin	DAPAGLIFLOZIN|FARXIGA|FORXIGA|XIGDUO|QTERN
+other	canagliflozin	CANAGLIFLOZIN|INVOKANA|INVOKAMET
+other	ertugliflozin	ERTUGLIFLOZIN|STEGLUJAN|SEGLUROMET
+other	glipizide	GLIPIZIDE|METAGLIP
+other	glimepiride	GLIMEPIRIDE
+other	glyburide	GLYBURIDE|GLIBENCLAMIDE|GLUCOVANCE
+other	pioglitazone	PIOGLITAZONE|ACTOPLUS MET|OSENI
+other	insulin_glargine	INSULIN GLARGINE|LANTUS|BASAGLAR|TOUJEO|SOLIQUA|SULIQUA
+other	insulin_degludec	INSULIN DEGLUDEC|TRESIBA|XULTOPHY
+other	insulin_lispro	INSULIN LISPRO|HUMALOG
+other	insulin_aspart	INSULIN ASPART|NOVOLOG
+other	insulin_detemir	INSULIN DETEMIR|LEVEMIR
+other	insulin	INSULIN
+other	phentermine	PHENTERMINE|QSYMIA
+other	topiramate	TOPIRAMATE|TOPAMAX|QSYMIA
+other	bupropion	BUPROPION|WELLBUTRIN|CONTRAVE
+other	naltrexone	NALTREXONE|CONTRAVE
+other	sertraline	SERTRALINE|ZOLOFT
+other	escitalopram	ESCITALOPRAM|LEXAPRO
+other	citalopram	CITALOPRAM|CELEXA
+other	fluoxetine	FLUOXETINE|PROZAC
+other	paroxetine	PAROXETINE|PAXIL
+other	duloxetine	DULOXETINE|CYMBALTA
+other	venlafaxine	VENLAFAXINE|EFFEXOR
+other	trazodone	TRAZODONE
+other	buspirone	BUSPIRONE
+other	aripiprazole	ARIPIPRAZOLE
+other	quetiapine	QUETIAPINE
+other	alprazolam	ALPRAZOLAM
+other	lorazepam	LORAZEPAM
+other	clonazepam	CLONAZEPAM
+other	zolpidem	ZOLPIDEM
+other	gabapentin	GABAPENTIN
+other	pregabalin	PREGABALIN
+other	estradiol	ESTRADIOL
+other	ethinyl_estradiol	ETHINYL ESTRADIOL
+other	progesterone	PROGESTERONE
+other	testosterone	TESTOSTERONE
+other	cholecalciferol	CHOLECALCIFEROL|VITAMIN D3
+other	cyanocobalamin	CYANOCOBALAMIN|VITAMIN B12
+other	ascorbic_acid	ASCORBIC ACID|VITAMIN C
+other	folic_acid	FOLIC ACID
+other	fish_oil	FISH OIL
+other	calcium_carbonate	CALCIUM CARBONATE
+other	potassium_chloride	POTASSIUM CHLORIDE
+other	montelukast	MONTELUKAST
+other	fluticasone	FLUTICASONE
+other	albuterol	ALBUTEROL|SALBUTAMOL
+other	cetirizine	CETIRIZINE
+other	loratadine	LORATADINE
+other	prednisone	PREDNISONE
+other	prednisolone	PREDNISOLONE
+other	dexamethasone	DEXAMETHASONE
+other	apixaban	APIXABAN|ELIQUIS
+other	rivaroxaban	RIVAROXABAN|XARELTO
+other	warfarin	WARFARIN
+other	clopidogrel	CLOPIDOGREL
+other	alendronate	ALENDRONATE
+other	hydroxychloroquine	HYDROXYCHLOROQUINE
+other	methotrexate	METHOTREXATE
+other	adalimumab	ADALIMUMAB
+other	ustekinumab	USTEKINUMAB
+other	methocarbamol	METHOCARBAMOL

@@ -1,0 +1,28 @@
+# Reporter fields and filing channels
+
+The filing quarter (source archive) and the first-receipt quarter (INIT_FDA_DT) can differ when a follow-up replaces an earlier version. The unit is the selected report except in the raw archive counts. All report-level joins are local and transient. The active comparator groups retain their separate pair exclusions and the weight management subsets use the frozen own-PS sequence links.
+
+## Field definitions
+
+The FDA documentation bundled with each archive is the source for the following fields.
+
+- ASCII/ASC_NTS.pdf, pp. 3–5. I_F_CODE indicates initial or follow-up status. REPT_COD distinguishes expedited (EXP), periodic (PER), direct (DIR), 5-day and 30-day filings. E_SUB records electronic submission. TO_MFR records whether a voluntary reporter also notified the manufacturer. MFR_SNDR represents the filing organization. Only named manufacturer groups (Lilly and Novo Nordisk), FDA/public, other sender and missing are tabulated. OCCP_COD identifies occupation. REPORTER_COUNTRY and OCCR_COUNTRY identify the reporter's and event's countries.
+- ASCII/ASC_NTS.pdf, p. 10. RPSR_COD records source categories. CSM denotes consumer, HP denotes health professional, FGN denotes foreign, SDY denotes study, LIT denotes literature, UF denotes user facility, CR denotes company representative, DT denotes distributor and OTH denotes other. Categories may co-occur. The field is a set of distinct codes per report. An empty set is treated as missing. RPSR_COD is distinct from the DEMO occupation field.
+- XML/XML_NTS.pdf, pp. 2–4. The selected safetyreport must match on archive, CASEID, CASEVERSION, first and latest receipts and report type. The primarysource qualification corresponds to physician (1), pharmacist (2), other health professional (3), lawyer (4), or consumer/non-health professional (5). The XML reporttype 1 denotes spontaneous reporting. Fulfillexpeditecriteria codes 1–5 correspond to EXP, PER, DIR, 5DAY and 30DAY. Sender type 1 denotes a pharmaceutical company and type 6 denotes other senders. The country comparisons use primarysourcecountry, primarysource/reportercountry and occurcountry as separately recorded fields.
+- The Stage 4 HP mapping is retained. Exact links for OCCP_COD=HP are checked against XML qualification 3. The corresponding RPSR source code is inspected independently.
+
+## Additional sensitivity
+
+The primary stratification remains the HP-corrected R5 categories. The additional sensitivity uses one valid qualification on exactly one primarysource of the uniquely linked XML version to classify the reports with blank OCCP_COD. A conflicting priority code or country leaves the report unresolved. A missing field in one source is distinguished from a disagreement between two nonblank values. Multiple sources, repeated, mixed or invalid qualifications and absent qualifications remain unresolved. All existing occupation codes are retained even if a qualification differs. The alternative group named consumer includes XML code 5, which also covers non-health professionals. The original and alternative groups are shown together in all diagnostic tables.
+
+The same MH estimator and nominal RBG intervals are calculated in each all-indication and explicit weight-management pair for all six PTs. The two XML sensitivities retain all reports or only the two known reporter groups. The latter retains separate strata for the two groups. No extra multiple-testing family is assigned to these descriptive analyses. Original consumer-only comparisons are separately checked against JEI R5 ESM_2 S4, S6 and S26. The S26 replay uses its own documented zero-cell convention for crude estimates. The stratified estimates use no artificial counts.
+
+## Result locations
+
+- `archive_occupations.tsv` covers all raw DEMO rows, selected reports of all types and the spontaneous subset. `archive_qualifications.tsv` covers all raw safetyreport entries including non-selected versions.
+- `source_by_month.tsv` gives one row for each observed analysis set, pair, arm, filing quarter and initial-receipt month. `reporter_mix.tsv` includes margins for either quarter and their joint distribution. The code `All` means a margin. The reported denominator N belongs to the selected cell. Raw occupations and XML codes are counted separately. XML codes with non-unique or invalid provenance are counted under xml_other.
+- `occupation_links.tsv` displays joint occupation and qualification counts with both the cell denominator N and the original occupation denominator N_occp. The optional action indicates which sensitivity classification was applied.
+- `channel_mix.tsv` gives one distribution per field and denominator. Counts across fields overlap. Blank percentages use n within a field level. The blank-by-qualification counts identify the subset with both the listed channel attribute and missing OCCP_COD. Month `All` denotes a quarter or full-period margin. Code groups are listed in the accompanying script.
+- `consumer_replay.tsv` contains the original reporter-quarter consumer-only model. `xml_sensitivity.tsv` and `xml_strata.tsv` contain the additional estimates and component cells. Sparse indicates fewer than five PT-positive reports in either arm on both-arm support.
+
+An abrupt difference in field completeness can change the apparent distribution of reporters even when the underlying mix is similar. The paired fields permit a comparison within receipt periods and submission channels. The data provide no direct observation of the administrative reason for a blank field, or the identity of the person who originally communicated the event.

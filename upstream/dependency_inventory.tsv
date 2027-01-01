@@ -1,0 +1,22 @@
+package	version	license_metadata_first_line	wheel_name	sha256
+contourpy	1.3.3	BSD 3-Clause License	contourpy-1.3.3-cp313-cp313-macosx_10_13_x86_64.whl	177fb367556747a686509d6fef71d221a4b198a3905fe824430e5ea0fda54eb5
+cycler	0.12.1	Copyright (c) 2015, matplotlib project	cycler-0.12.1-py3-none-any.whl	85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30
+et-xmlfile	2.0.0	MIT	et_xmlfile-2.0.0-py3-none-any.whl	7a91720bc756843502c3b7504c77b8fe44217c85c537d85037f0f536151b2caa
+fonttools	4.63.0	MIT	fonttools-4.63.0-cp313-cp313-macosx_10_13_x86_64.whl	c2a2a42198b696a6f48fad91709afb55176e66a5e566131219dba372fb7f8c59
+kiwisolver	1.5.0	=========================	kiwisolver-1.5.0-cp313-cp313-macosx_10_13_x86_64.whl	c0e1403fd7c26d77c1f03e096dc58a5c726503fa0db0456678b8668f76f521e3
+lxml	6.1.1	BSD-3-Clause	lxml-6.1.1-cp313-cp313-macosx_10_13_universal2.whl	68a9198d0fc122d14bb76837de9aa80cf84caed990b5b237f532ed87d3706736
+matplotlib	3.11.1	License agreement for matplotlib versions 1.3.0 and later	matplotlib-3.11.1-cp313-cp313-macosx_10_13_x86_64.whl	6771b0cd7838c6a857a7209814158c0ad09bfef878db3033dd82d70ad101f191
+numpy	2.5.1	BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0	numpy-2.5.1-cp313-cp313-macosx_14_0_x86_64.whl	4939237038ada79308dda3204ac6462df056b5672b2e25db1149cf873668b3e1
+openpyxl	3.1.5	MIT	openpyxl-3.1.5-py3-none-any.whl	5282c12b107bffeef825f4617dc029afaf41d0ea60823bbb665ef3079dc79de2
+packaging	26.2	Apache-2.0 OR BSD-2-Clause	packaging-26.2-py3-none-any.whl	5fc45236b9446107ff2415ce77c807cee2862cb6fac22b8a73826d0693b0980e
+pandas	3.0.5	BSD 3-Clause License	pandas-3.0.5-cp313-cp313-macosx_10_13_x86_64.whl	c1c05a767fe8e5b4fe9e1c29806829c582052eaedb9120a3da83ba3f69e24a5b
+patsy	1.0.2	2-clause BSD	patsy-1.0.2-py3-none-any.whl	37bfddbc58fcf0362febb5f54f10743f8b21dd2aa73dec7e7ef59d1b02ae668a
+pillow	12.3.0	MIT-CMU	pillow-12.3.0-cp313-cp313-macosx_10_13_x86_64.whl	7a743ff716f746fc19a9557f60dab1600d4613255f8a7aeb3cdde4db7eb15a66
+pyparsing	3.3.2	MIT	pyparsing-3.3.2-py3-none-any.whl	850ba148bd908d7e2411587e247a1e4f0327839c40e2e5e6d05a007ecc69911d
+python-dateutil	2.9.0.post0	Dual License	python_dateutil-2.9.0.post0-py3-none-any.whl	a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427
+python-docx	1.2.0	MIT	python_docx-1.2.0-py3-none-any.whl	3fd478f3250fbbbfd3b94fe1e985955737c145627498896a8a6bf81f4baf66c7
+pyyaml	6.0.3	MIT	pyyaml-6.0.3-cp313-cp313-macosx_10_13_x86_64.whl	8da9669d359f02c0b91ccc01cac4a67f16afec0dac22c2ad09f46bee0697eba8
+scipy	1.18.0	Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.	scipy-1.18.0-cp313-cp313-macosx_14_0_x86_64.whl	c5557d8be5da8e41353fcd4d21491fdbab83b062fc579e94dc09a7c8ab4f669b
+six	1.17.0	MIT	six-1.17.0-py3-none-any.whl	4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274
+statsmodels	0.14.6	BSD License	statsmodels-0.14.6-cp313-cp313-macosx_10_13_x86_64.whl	47ee7af083623d2091954fa71c7549b8443168f41b7c5dce66510274c50fd73e
+typing-extensions	4.15.0	PSF-2.0	typing_extensions-4.15.0-py3-none-any.whl	f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548

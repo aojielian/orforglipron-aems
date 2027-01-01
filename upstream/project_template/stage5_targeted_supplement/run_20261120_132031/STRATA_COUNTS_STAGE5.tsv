@@ -1,0 +1,385 @@
+analysis_id	event	family_id	population	estimation_plan	comparison	pt	reporter_category	first_receipt_quarter	sex	a	b	c	d	n_stratum	n_target_stratum	n_comparator_stratum	usable	event_informative	support_status
+US_ALL_SEMA	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	NAUSEA	consumer	Q2	all	25	57	120	515	717	82	635	1	1	event_informative
+US_ALL_SEMA	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	NAUSEA	known_hcp	Q2	all	4	7	90	787	888	11	877	1	1	event_informative
+US_ALL_SEMA	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	NAUSEA	lawyer	Q2	all	0	0	2	2	4	0	4	0	0	empty_target_arm
+US_ALL_SEMA	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	NAUSEA	other_unknown	Q2	all	153	488	1535	10316	12492	641	11851	1	1	event_informative
+US_ALL_SEMA	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	NAUSEA	consumer	Q3	all	414	1439	571	5271	7695	1853	5842	1	1	event_informative
+US_ALL_SEMA	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	NAUSEA	known_hcp	Q3	all	113	313	60	626	1112	426	686	1	1	event_informative
+US_ALL_SEMA	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	NAUSEA	lawyer	Q3	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+US_ALL_SEMA	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	NAUSEA	other_unknown	Q3	all	0	0	3	3	6	0	6	0	0	empty_target_arm
+US_ALL_SEMA	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	VOMITING	consumer	Q2	all	10	72	86	549	717	82	635	1	1	event_informative
+US_ALL_SEMA	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	VOMITING	known_hcp	Q2	all	3	8	61	816	888	11	877	1	1	event_informative
+US_ALL_SEMA	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	VOMITING	lawyer	Q2	all	0	0	2	2	4	0	4	0	0	empty_target_arm
+US_ALL_SEMA	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	VOMITING	other_unknown	Q2	all	65	576	874	10977	12492	641	11851	1	1	event_informative
+US_ALL_SEMA	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	VOMITING	consumer	Q3	all	159	1694	312	5530	7695	1853	5842	1	1	event_informative
+US_ALL_SEMA	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	VOMITING	known_hcp	Q3	all	39	387	47	639	1112	426	686	1	1	event_informative
+US_ALL_SEMA	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	VOMITING	lawyer	Q3	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+US_ALL_SEMA	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	VOMITING	other_unknown	Q3	all	0	0	4	2	6	0	6	0	0	empty_target_arm
+US_ALL_SEMA	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DIARRHOEA	consumer	Q2	all	8	74	59	576	717	82	635	1	1	event_informative
+US_ALL_SEMA	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DIARRHOEA	known_hcp	Q2	all	1	10	39	838	888	11	877	1	1	event_informative
+US_ALL_SEMA	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DIARRHOEA	lawyer	Q2	all	0	0	2	2	4	0	4	0	0	empty_target_arm
+US_ALL_SEMA	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DIARRHOEA	other_unknown	Q2	all	57	584	695	11156	12492	641	11851	1	1	event_informative
+US_ALL_SEMA	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DIARRHOEA	consumer	Q3	all	118	1735	278	5564	7695	1853	5842	1	1	event_informative
+US_ALL_SEMA	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DIARRHOEA	known_hcp	Q3	all	26	400	19	667	1112	426	686	1	1	event_informative
+US_ALL_SEMA	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DIARRHOEA	lawyer	Q3	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+US_ALL_SEMA	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DIARRHOEA	other_unknown	Q3	all	0	0	1	5	6	0	6	0	0	empty_target_arm
+US_ALL_SEMA	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	CONSTIPATION	consumer	Q2	all	17	65	67	568	717	82	635	1	1	event_informative
+US_ALL_SEMA	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	CONSTIPATION	known_hcp	Q2	all	0	11	33	844	888	11	877	1	1	event_informative
+US_ALL_SEMA	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	CONSTIPATION	lawyer	Q2	all	0	0	0	4	4	0	4	0	0	empty_target_arm
+US_ALL_SEMA	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	CONSTIPATION	other_unknown	Q2	all	71	570	709	11142	12492	641	11851	1	1	event_informative
+US_ALL_SEMA	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	CONSTIPATION	consumer	Q3	all	208	1645	273	5569	7695	1853	5842	1	1	event_informative
+US_ALL_SEMA	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	CONSTIPATION	known_hcp	Q3	all	34	392	15	671	1112	426	686	1	1	event_informative
+US_ALL_SEMA	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	CONSTIPATION	lawyer	Q3	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+US_ALL_SEMA	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	CONSTIPATION	other_unknown	Q3	all	0	0	0	6	6	0	6	0	0	empty_target_arm
+US_ALL_SEMA	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DEHYDRATION	consumer	Q2	all	1	81	31	604	717	82	635	1	1	event_informative
+US_ALL_SEMA	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DEHYDRATION	known_hcp	Q2	all	1	10	19	858	888	11	877	1	1	event_informative
+US_ALL_SEMA	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DEHYDRATION	lawyer	Q2	all	0	0	1	3	4	0	4	0	0	empty_target_arm
+US_ALL_SEMA	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DEHYDRATION	other_unknown	Q2	all	3	638	121	11730	12492	641	11851	1	1	event_informative
+US_ALL_SEMA	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DEHYDRATION	consumer	Q3	all	14	1839	70	5772	7695	1853	5842	1	1	event_informative
+US_ALL_SEMA	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DEHYDRATION	known_hcp	Q3	all	2	424	13	673	1112	426	686	1	1	event_informative
+US_ALL_SEMA	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DEHYDRATION	lawyer	Q3	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+US_ALL_SEMA	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	DEHYDRATION	other_unknown	Q3	all	0	0	2	4	6	0	6	0	0	empty_target_arm
+US_ALL_SEMA	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	82	8	627	717	82	635	1	1	event_informative
+US_ALL_SEMA	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	11	7	870	888	11	877	1	1	event_informative
+US_ALL_SEMA	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	1	3	4	0	4	0	0	empty_target_arm
+US_ALL_SEMA	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	641	22	11829	12492	641	11851	1	1	event_informative
+US_ALL_SEMA	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1853	11	5831	7695	1853	5842	1	1	event_informative
+US_ALL_SEMA	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	424	11	675	1112	426	686	1	1	event_informative
+US_ALL_SEMA	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+US_ALL_SEMA	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_SEMA	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	0	0	6	6	0	6	0	0	empty_target_arm
+US_ALL_TIRZ	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	NAUSEA	consumer	Q2	all	25	57	108	351	541	82	459	1	1	event_informative
+US_ALL_TIRZ	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	NAUSEA	known_hcp	Q2	all	4	7	14	168	193	11	182	1	1	event_informative
+US_ALL_TIRZ	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	NAUSEA	lawyer	Q2	all	0	0	77	54	131	0	131	0	0	empty_target_arm
+US_ALL_TIRZ	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	NAUSEA	other_unknown	Q2	all	153	488	2129	11913	14683	641	14042	1	1	event_informative
+US_ALL_TIRZ	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	NAUSEA	consumer	Q3	all	412	1436	1983	12786	16617	1848	14769	1	1	event_informative
+US_ALL_TIRZ	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	NAUSEA	known_hcp	Q3	all	113	313	86	631	1143	426	717	1	1	event_informative
+US_ALL_TIRZ	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	NAUSEA	lawyer	Q3	all	0	0	56	81	137	0	137	0	0	empty_target_arm
+US_ALL_TIRZ	NAUSEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	NAUSEA	other_unknown	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_ALL_TIRZ	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	VOMITING	consumer	Q2	all	10	72	37	422	541	82	459	1	1	event_informative
+US_ALL_TIRZ	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	VOMITING	known_hcp	Q2	all	3	8	12	170	193	11	182	1	1	event_informative
+US_ALL_TIRZ	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	VOMITING	lawyer	Q2	all	0	0	81	50	131	0	131	0	0	empty_target_arm
+US_ALL_TIRZ	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	VOMITING	other_unknown	Q2	all	65	576	900	13142	14683	641	14042	1	1	event_informative
+US_ALL_TIRZ	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	VOMITING	consumer	Q3	all	159	1689	702	14067	16617	1848	14769	1	1	event_informative
+US_ALL_TIRZ	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	VOMITING	known_hcp	Q3	all	39	387	34	683	1143	426	717	1	1	event_informative
+US_ALL_TIRZ	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	VOMITING	lawyer	Q3	all	0	0	53	84	137	0	137	0	0	empty_target_arm
+US_ALL_TIRZ	VOMITING	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	VOMITING	other_unknown	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_ALL_TIRZ	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DIARRHOEA	consumer	Q2	all	8	74	57	402	541	82	459	1	1	event_informative
+US_ALL_TIRZ	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DIARRHOEA	known_hcp	Q2	all	1	10	13	169	193	11	182	1	1	event_informative
+US_ALL_TIRZ	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DIARRHOEA	lawyer	Q2	all	0	0	41	90	131	0	131	0	0	empty_target_arm
+US_ALL_TIRZ	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DIARRHOEA	other_unknown	Q2	all	57	584	1226	12816	14683	641	14042	1	1	event_informative
+US_ALL_TIRZ	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DIARRHOEA	consumer	Q3	all	118	1730	912	13857	16617	1848	14769	1	1	event_informative
+US_ALL_TIRZ	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DIARRHOEA	known_hcp	Q3	all	26	400	29	688	1143	426	717	1	1	event_informative
+US_ALL_TIRZ	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DIARRHOEA	lawyer	Q3	all	0	0	21	116	137	0	137	0	0	empty_target_arm
+US_ALL_TIRZ	DIARRHOEA	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DIARRHOEA	other_unknown	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_ALL_TIRZ	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	CONSTIPATION	consumer	Q2	all	17	65	66	393	541	82	459	1	1	event_informative
+US_ALL_TIRZ	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	CONSTIPATION	known_hcp	Q2	all	0	11	8	174	193	11	182	1	1	event_informative
+US_ALL_TIRZ	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	CONSTIPATION	lawyer	Q2	all	0	0	48	83	131	0	131	0	0	empty_target_arm
+US_ALL_TIRZ	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	CONSTIPATION	other_unknown	Q2	all	71	570	943	13099	14683	641	14042	1	1	event_informative
+US_ALL_TIRZ	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	CONSTIPATION	consumer	Q3	all	208	1640	865	13904	16617	1848	14769	1	1	event_informative
+US_ALL_TIRZ	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	CONSTIPATION	known_hcp	Q3	all	34	392	21	696	1143	426	717	1	1	event_informative
+US_ALL_TIRZ	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	CONSTIPATION	lawyer	Q3	all	0	0	31	106	137	0	137	0	0	empty_target_arm
+US_ALL_TIRZ	CONSTIPATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	CONSTIPATION	other_unknown	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_ALL_TIRZ	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DEHYDRATION	consumer	Q2	all	1	81	13	446	541	82	459	1	1	event_informative
+US_ALL_TIRZ	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DEHYDRATION	known_hcp	Q2	all	1	10	5	177	193	11	182	1	1	event_informative
+US_ALL_TIRZ	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DEHYDRATION	lawyer	Q2	all	0	0	11	120	131	0	131	0	0	empty_target_arm
+US_ALL_TIRZ	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DEHYDRATION	other_unknown	Q2	all	3	638	180	13862	14683	641	14042	1	1	event_informative
+US_ALL_TIRZ	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DEHYDRATION	consumer	Q3	all	14	1834	145	14624	16617	1848	14769	1	1	event_informative
+US_ALL_TIRZ	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DEHYDRATION	known_hcp	Q3	all	2	424	8	709	1143	426	717	1	1	event_informative
+US_ALL_TIRZ	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DEHYDRATION	lawyer	Q3	all	0	0	5	132	137	0	137	0	0	empty_target_arm
+US_ALL_TIRZ	DEHYDRATION	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	DEHYDRATION	other_unknown	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_ALL_TIRZ	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	82	1	458	541	82	459	1	1	event_informative
+US_ALL_TIRZ	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	11	1	181	193	11	182	1	1	event_informative
+US_ALL_TIRZ	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	0	131	131	0	131	0	0	empty_target_arm
+US_ALL_TIRZ	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	641	5	14037	14683	641	14042	1	1	event_informative
+US_ALL_TIRZ	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1848	5	14764	16617	1848	14769	1	1	event_informative
+US_ALL_TIRZ	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	424	5	712	1143	426	717	1	1	event_informative
+US_ALL_TIRZ	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	2	135	137	0	137	0	0	empty_target_arm
+US_ALL_TIRZ	ACUTE KIDNEY INJURY	US_ALL_12	original_spontaneous_ps	US_ALL_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+ROUTE_ALL_ORAL	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	NAUSEA	consumer	Q2	all	25	64	36	143	268	89	179	1	1	event_informative
+ROUTE_ALL_ORAL	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	NAUSEA	known_hcp	Q2	all	4	7	30	215	256	11	245	1	1	event_informative
+ROUTE_ALL_ORAL	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	NAUSEA	lawyer	Q2	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_ALL_ORAL	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	NAUSEA	other_unknown	Q2	all	154	490	241	1149	2034	644	1390	1	1	event_informative
+ROUTE_ALL_ORAL	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	NAUSEA	consumer	Q3	all	416	1447	211	1116	3190	1863	1327	1	1	event_informative
+ROUTE_ALL_ORAL	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	NAUSEA	known_hcp	Q3	all	115	320	30	290	755	435	320	1	1	event_informative
+ROUTE_ALL_ORAL	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	NAUSEA	lawyer	Q3	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_ALL_ORAL	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	NAUSEA	other_unknown	Q3	all	0	4	1	1	6	4	2	1	1	event_informative
+ROUTE_ALL_ORAL	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	VOMITING	consumer	Q2	all	12	77	21	158	268	89	179	1	1	event_informative
+ROUTE_ALL_ORAL	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	VOMITING	known_hcp	Q2	all	3	8	23	222	256	11	245	1	1	event_informative
+ROUTE_ALL_ORAL	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	VOMITING	lawyer	Q2	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_ALL_ORAL	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	VOMITING	other_unknown	Q2	all	65	579	149	1241	2034	644	1390	1	1	event_informative
+ROUTE_ALL_ORAL	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	VOMITING	consumer	Q3	all	161	1702	89	1238	3190	1863	1327	1	1	event_informative
+ROUTE_ALL_ORAL	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	VOMITING	known_hcp	Q3	all	40	395	20	300	755	435	320	1	1	event_informative
+ROUTE_ALL_ORAL	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	VOMITING	lawyer	Q3	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_ALL_ORAL	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	VOMITING	other_unknown	Q3	all	1	3	1	1	6	4	2	1	1	event_informative
+ROUTE_ALL_ORAL	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DIARRHOEA	consumer	Q2	all	9	80	15	164	268	89	179	1	1	event_informative
+ROUTE_ALL_ORAL	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DIARRHOEA	known_hcp	Q2	all	1	10	14	231	256	11	245	1	1	event_informative
+ROUTE_ALL_ORAL	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DIARRHOEA	lawyer	Q2	all	0	0	1	0	1	0	1	0	0	empty_target_arm
+ROUTE_ALL_ORAL	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DIARRHOEA	other_unknown	Q2	all	57	587	95	1295	2034	644	1390	1	1	event_informative
+ROUTE_ALL_ORAL	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DIARRHOEA	consumer	Q3	all	118	1745	73	1254	3190	1863	1327	1	1	event_informative
+ROUTE_ALL_ORAL	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DIARRHOEA	known_hcp	Q3	all	27	408	11	309	755	435	320	1	1	event_informative
+ROUTE_ALL_ORAL	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DIARRHOEA	lawyer	Q3	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_ALL_ORAL	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DIARRHOEA	other_unknown	Q3	all	0	4	1	1	6	4	2	1	1	event_informative
+ROUTE_ALL_ORAL	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	CONSTIPATION	consumer	Q2	all	17	72	17	162	268	89	179	1	1	event_informative
+ROUTE_ALL_ORAL	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	CONSTIPATION	known_hcp	Q2	all	0	11	5	240	256	11	245	1	1	event_informative
+ROUTE_ALL_ORAL	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	CONSTIPATION	lawyer	Q2	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_ALL_ORAL	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	CONSTIPATION	other_unknown	Q2	all	71	573	105	1285	2034	644	1390	1	1	event_informative
+ROUTE_ALL_ORAL	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	CONSTIPATION	consumer	Q3	all	208	1655	95	1232	3190	1863	1327	1	1	event_informative
+ROUTE_ALL_ORAL	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	CONSTIPATION	known_hcp	Q3	all	34	401	13	307	755	435	320	1	1	event_informative
+ROUTE_ALL_ORAL	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	CONSTIPATION	lawyer	Q3	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_ALL_ORAL	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	CONSTIPATION	other_unknown	Q3	all	1	3	0	2	6	4	2	1	1	event_informative
+ROUTE_ALL_ORAL	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DEHYDRATION	consumer	Q2	all	1	88	10	169	268	89	179	1	1	event_informative
+ROUTE_ALL_ORAL	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DEHYDRATION	known_hcp	Q2	all	1	10	3	242	256	11	245	1	1	event_informative
+ROUTE_ALL_ORAL	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DEHYDRATION	lawyer	Q2	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_ALL_ORAL	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DEHYDRATION	other_unknown	Q2	all	3	641	15	1375	2034	644	1390	1	1	event_informative
+ROUTE_ALL_ORAL	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DEHYDRATION	consumer	Q3	all	15	1848	13	1314	3190	1863	1327	1	1	event_informative
+ROUTE_ALL_ORAL	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DEHYDRATION	known_hcp	Q3	all	2	433	5	315	755	435	320	1	1	event_informative
+ROUTE_ALL_ORAL	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DEHYDRATION	lawyer	Q3	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_ALL_ORAL	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	DEHYDRATION	other_unknown	Q3	all	0	4	2	0	6	4	2	1	1	event_informative
+ROUTE_ALL_ORAL	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	89	0	179	268	89	179	1	0	both_arm_no_events
+ROUTE_ALL_ORAL	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	11	1	244	256	11	245	1	1	event_informative
+ROUTE_ALL_ORAL	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_ALL_ORAL	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	644	1	1389	2034	644	1390	1	1	event_informative
+ROUTE_ALL_ORAL	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1863	0	1327	3190	1863	1327	1	0	both_arm_no_events
+ROUTE_ALL_ORAL	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	433	4	316	755	435	320	1	1	event_informative
+ROUTE_ALL_ORAL	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_ALL_ORAL	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_ORAL	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	4	0	2	6	4	2	1	0	both_arm_no_events
+ROUTE_ALL_INJECTABLE	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	NAUSEA	consumer	Q2	all	25	64	91	445	625	89	536	1	1	event_informative
+ROUTE_ALL_INJECTABLE	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	NAUSEA	known_hcp	Q2	all	4	7	88	993	1092	11	1081	1	1	event_informative
+ROUTE_ALL_INJECTABLE	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	NAUSEA	lawyer	Q2	all	0	0	2	6	8	0	8	0	0	empty_target_arm
+ROUTE_ALL_INJECTABLE	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	NAUSEA	other_unknown	Q2	all	154	490	1356	9489	11489	644	10845	1	1	event_informative
+ROUTE_ALL_INJECTABLE	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	NAUSEA	consumer	Q3	all	416	1447	380	4300	6543	1863	4680	1	1	event_informative
+ROUTE_ALL_INJECTABLE	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	NAUSEA	known_hcp	Q3	all	115	320	95	709	1239	435	804	1	1	event_informative
+ROUTE_ALL_INJECTABLE	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	NAUSEA	lawyer	Q3	all	0	0	1	11	12	0	12	0	0	empty_target_arm
+ROUTE_ALL_INJECTABLE	NAUSEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	NAUSEA	other_unknown	Q3	all	0	4	2	10	16	4	12	1	1	event_informative
+ROUTE_ALL_INJECTABLE	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	VOMITING	consumer	Q2	all	12	77	74	462	625	89	536	1	1	event_informative
+ROUTE_ALL_INJECTABLE	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	VOMITING	known_hcp	Q2	all	3	8	75	1006	1092	11	1081	1	1	event_informative
+ROUTE_ALL_INJECTABLE	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	VOMITING	lawyer	Q2	all	0	0	2	6	8	0	8	0	0	empty_target_arm
+ROUTE_ALL_INJECTABLE	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	VOMITING	other_unknown	Q2	all	65	579	777	10068	11489	644	10845	1	1	event_informative
+ROUTE_ALL_INJECTABLE	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	VOMITING	consumer	Q3	all	161	1702	240	4440	6543	1863	4680	1	1	event_informative
+ROUTE_ALL_INJECTABLE	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	VOMITING	known_hcp	Q3	all	40	395	84	720	1239	435	804	1	1	event_informative
+ROUTE_ALL_INJECTABLE	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	VOMITING	lawyer	Q3	all	0	0	1	11	12	0	12	0	0	empty_target_arm
+ROUTE_ALL_INJECTABLE	VOMITING	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	VOMITING	other_unknown	Q3	all	1	3	3	9	16	4	12	1	1	event_informative
+ROUTE_ALL_INJECTABLE	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DIARRHOEA	consumer	Q2	all	9	80	48	488	625	89	536	1	1	event_informative
+ROUTE_ALL_INJECTABLE	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DIARRHOEA	known_hcp	Q2	all	1	10	43	1038	1092	11	1081	1	1	event_informative
+ROUTE_ALL_INJECTABLE	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DIARRHOEA	lawyer	Q2	all	0	0	1	7	8	0	8	0	0	empty_target_arm
+ROUTE_ALL_INJECTABLE	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DIARRHOEA	other_unknown	Q2	all	57	587	626	10219	11489	644	10845	1	1	event_informative
+ROUTE_ALL_INJECTABLE	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DIARRHOEA	consumer	Q3	all	118	1745	218	4462	6543	1863	4680	1	1	event_informative
+ROUTE_ALL_INJECTABLE	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DIARRHOEA	known_hcp	Q3	all	27	408	28	776	1239	435	804	1	1	event_informative
+ROUTE_ALL_INJECTABLE	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DIARRHOEA	lawyer	Q3	all	0	0	0	12	12	0	12	0	0	empty_target_arm
+ROUTE_ALL_INJECTABLE	DIARRHOEA	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DIARRHOEA	other_unknown	Q3	all	0	4	1	11	16	4	12	1	1	event_informative
+ROUTE_ALL_INJECTABLE	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	CONSTIPATION	consumer	Q2	all	17	72	50	486	625	89	536	1	1	event_informative
+ROUTE_ALL_INJECTABLE	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	CONSTIPATION	known_hcp	Q2	all	0	11	35	1046	1092	11	1081	1	1	event_informative
+ROUTE_ALL_INJECTABLE	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	CONSTIPATION	lawyer	Q2	all	0	0	0	8	8	0	8	0	0	empty_target_arm
+ROUTE_ALL_INJECTABLE	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	CONSTIPATION	other_unknown	Q2	all	71	573	617	10228	11489	644	10845	1	1	event_informative
+ROUTE_ALL_INJECTABLE	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	CONSTIPATION	consumer	Q3	all	208	1655	190	4490	6543	1863	4680	1	1	event_informative
+ROUTE_ALL_INJECTABLE	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	CONSTIPATION	known_hcp	Q3	all	34	401	14	790	1239	435	804	1	1	event_informative
+ROUTE_ALL_INJECTABLE	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	CONSTIPATION	lawyer	Q3	all	0	0	1	11	12	0	12	0	0	empty_target_arm
+ROUTE_ALL_INJECTABLE	CONSTIPATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	CONSTIPATION	other_unknown	Q3	all	1	3	0	12	16	4	12	1	1	event_informative
+ROUTE_ALL_INJECTABLE	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DEHYDRATION	consumer	Q2	all	1	88	28	508	625	89	536	1	1	event_informative
+ROUTE_ALL_INJECTABLE	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DEHYDRATION	known_hcp	Q2	all	1	10	24	1057	1092	11	1081	1	1	event_informative
+ROUTE_ALL_INJECTABLE	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DEHYDRATION	lawyer	Q2	all	0	0	1	7	8	0	8	0	0	empty_target_arm
+ROUTE_ALL_INJECTABLE	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DEHYDRATION	other_unknown	Q2	all	3	641	117	10728	11489	644	10845	1	1	event_informative
+ROUTE_ALL_INJECTABLE	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DEHYDRATION	consumer	Q3	all	15	1848	64	4616	6543	1863	4680	1	1	event_informative
+ROUTE_ALL_INJECTABLE	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DEHYDRATION	known_hcp	Q3	all	2	433	21	783	1239	435	804	1	1	event_informative
+ROUTE_ALL_INJECTABLE	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DEHYDRATION	lawyer	Q3	all	0	0	0	12	12	0	12	0	0	empty_target_arm
+ROUTE_ALL_INJECTABLE	DEHYDRATION	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	DEHYDRATION	other_unknown	Q3	all	0	4	1	11	16	4	12	1	1	event_informative
+ROUTE_ALL_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	89	8	528	625	89	536	1	1	event_informative
+ROUTE_ALL_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	11	12	1069	1092	11	1081	1	1	event_informative
+ROUTE_ALL_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	1	7	8	0	8	0	0	empty_target_arm
+ROUTE_ALL_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	644	22	10823	11489	644	10845	1	1	event_informative
+ROUTE_ALL_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1863	11	4669	6543	1863	4680	1	1	event_informative
+ROUTE_ALL_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	433	23	781	1239	435	804	1	1	event_informative
+ROUTE_ALL_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	0	12	12	0	12	0	0	empty_target_arm
+ROUTE_ALL_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_ALL_12	original_spontaneous_ps	ROUTE_ALL_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	4	0	12	16	4	12	1	0	both_arm_no_events
+US_WM_SEMA	NAUSEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	NAUSEA	consumer	Q2	all	23	53	64	242	382	76	306	1	1	event_informative
+US_WM_SEMA	NAUSEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	NAUSEA	known_hcp	Q2	all	3	5	28	166	202	8	194	1	1	event_informative
+US_WM_SEMA	NAUSEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	NAUSEA	lawyer	Q2	all	0	0	1	1	2	0	2	0	0	empty_target_arm
+US_WM_SEMA	NAUSEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	NAUSEA	other_unknown	Q2	all	120	386	651	3483	4640	506	4134	1	1	event_informative
+US_WM_SEMA	NAUSEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	NAUSEA	consumer	Q3	all	337	1071	262	1728	3398	1408	1990	1	1	event_informative
+US_WM_SEMA	NAUSEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	NAUSEA	known_hcp	Q3	all	87	226	21	84	418	313	105	1	1	event_informative
+US_WM_SEMA	NAUSEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	NAUSEA	lawyer	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_WM_SEMA	NAUSEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	NAUSEA	other_unknown	Q3	all	0	0	1	1	2	0	2	0	0	empty_target_arm
+US_WM_SEMA	VOMITING	US_WM_12	weight_management	US_WM_SEMA	semaglutide	VOMITING	consumer	Q2	all	10	66	45	261	382	76	306	1	1	event_informative
+US_WM_SEMA	VOMITING	US_WM_12	weight_management	US_WM_SEMA	semaglutide	VOMITING	known_hcp	Q2	all	2	6	18	176	202	8	194	1	1	event_informative
+US_WM_SEMA	VOMITING	US_WM_12	weight_management	US_WM_SEMA	semaglutide	VOMITING	lawyer	Q2	all	0	0	1	1	2	0	2	0	0	empty_target_arm
+US_WM_SEMA	VOMITING	US_WM_12	weight_management	US_WM_SEMA	semaglutide	VOMITING	other_unknown	Q2	all	53	453	348	3786	4640	506	4134	1	1	event_informative
+US_WM_SEMA	VOMITING	US_WM_12	weight_management	US_WM_SEMA	semaglutide	VOMITING	consumer	Q3	all	130	1278	136	1854	3398	1408	1990	1	1	event_informative
+US_WM_SEMA	VOMITING	US_WM_12	weight_management	US_WM_SEMA	semaglutide	VOMITING	known_hcp	Q3	all	29	284	17	88	418	313	105	1	1	event_informative
+US_WM_SEMA	VOMITING	US_WM_12	weight_management	US_WM_SEMA	semaglutide	VOMITING	lawyer	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_WM_SEMA	VOMITING	US_WM_12	weight_management	US_WM_SEMA	semaglutide	VOMITING	other_unknown	Q3	all	0	0	2	0	2	0	2	0	0	empty_target_arm
+US_WM_SEMA	DIARRHOEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DIARRHOEA	consumer	Q2	all	8	68	32	274	382	76	306	1	1	event_informative
+US_WM_SEMA	DIARRHOEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DIARRHOEA	known_hcp	Q2	all	0	8	8	186	202	8	194	1	1	event_informative
+US_WM_SEMA	DIARRHOEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DIARRHOEA	lawyer	Q2	all	0	0	1	1	2	0	2	0	0	empty_target_arm
+US_WM_SEMA	DIARRHOEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DIARRHOEA	other_unknown	Q2	all	48	458	242	3892	4640	506	4134	1	1	event_informative
+US_WM_SEMA	DIARRHOEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DIARRHOEA	consumer	Q3	all	92	1316	112	1878	3398	1408	1990	1	1	event_informative
+US_WM_SEMA	DIARRHOEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DIARRHOEA	known_hcp	Q3	all	17	296	8	97	418	313	105	1	1	event_informative
+US_WM_SEMA	DIARRHOEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DIARRHOEA	lawyer	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_WM_SEMA	DIARRHOEA	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DIARRHOEA	other_unknown	Q3	all	0	0	1	1	2	0	2	0	0	empty_target_arm
+US_WM_SEMA	CONSTIPATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	CONSTIPATION	consumer	Q2	all	14	62	37	269	382	76	306	1	1	event_informative
+US_WM_SEMA	CONSTIPATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	CONSTIPATION	known_hcp	Q2	all	0	8	11	183	202	8	194	1	1	event_informative
+US_WM_SEMA	CONSTIPATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	CONSTIPATION	lawyer	Q2	all	0	0	0	2	2	0	2	0	0	empty_target_arm
+US_WM_SEMA	CONSTIPATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	CONSTIPATION	other_unknown	Q2	all	62	444	290	3844	4640	506	4134	1	1	event_informative
+US_WM_SEMA	CONSTIPATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	CONSTIPATION	consumer	Q3	all	168	1240	123	1867	3398	1408	1990	1	1	event_informative
+US_WM_SEMA	CONSTIPATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	CONSTIPATION	known_hcp	Q3	all	28	285	8	97	418	313	105	1	1	event_informative
+US_WM_SEMA	CONSTIPATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	CONSTIPATION	lawyer	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_WM_SEMA	CONSTIPATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	CONSTIPATION	other_unknown	Q3	all	0	0	0	2	2	0	2	0	0	empty_target_arm
+US_WM_SEMA	DEHYDRATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DEHYDRATION	consumer	Q2	all	1	75	14	292	382	76	306	1	1	event_informative
+US_WM_SEMA	DEHYDRATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DEHYDRATION	known_hcp	Q2	all	1	7	8	186	202	8	194	1	1	event_informative
+US_WM_SEMA	DEHYDRATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DEHYDRATION	lawyer	Q2	all	0	0	0	2	2	0	2	0	0	empty_target_arm
+US_WM_SEMA	DEHYDRATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DEHYDRATION	other_unknown	Q2	all	2	504	70	4064	4640	506	4134	1	1	event_informative
+US_WM_SEMA	DEHYDRATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DEHYDRATION	consumer	Q3	all	12	1396	32	1958	3398	1408	1990	1	1	event_informative
+US_WM_SEMA	DEHYDRATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DEHYDRATION	known_hcp	Q3	all	1	312	4	101	418	313	105	1	1	event_informative
+US_WM_SEMA	DEHYDRATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DEHYDRATION	lawyer	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_WM_SEMA	DEHYDRATION	US_WM_12	weight_management	US_WM_SEMA	semaglutide	DEHYDRATION	other_unknown	Q3	all	0	0	1	1	2	0	2	0	0	empty_target_arm
+US_WM_SEMA	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_SEMA	semaglutide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	76	2	304	382	76	306	1	1	event_informative
+US_WM_SEMA	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_SEMA	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	8	1	193	202	8	194	1	1	event_informative
+US_WM_SEMA	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_SEMA	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	0	2	2	0	2	0	0	empty_target_arm
+US_WM_SEMA	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_SEMA	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	506	4	4130	4640	506	4134	1	1	event_informative
+US_WM_SEMA	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_SEMA	semaglutide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1408	1	1989	3398	1408	1990	1	1	event_informative
+US_WM_SEMA	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_SEMA	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	311	3	102	418	313	105	1	1	event_informative
+US_WM_SEMA	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_SEMA	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_WM_SEMA	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_SEMA	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	0	0	2	2	0	2	0	0	empty_target_arm
+US_WM_TIRZ	NAUSEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	NAUSEA	consumer	Q2	all	23	53	105	278	459	76	383	1	1	event_informative
+US_WM_TIRZ	NAUSEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	NAUSEA	known_hcp	Q2	all	3	5	7	41	56	8	48	1	1	event_informative
+US_WM_TIRZ	NAUSEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	NAUSEA	lawyer	Q2	all	0	0	15	8	23	0	23	0	0	empty_target_arm
+US_WM_TIRZ	NAUSEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	NAUSEA	other_unknown	Q2	all	120	386	1511	6006	8023	506	7517	1	1	event_informative
+US_WM_TIRZ	NAUSEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	NAUSEA	consumer	Q3	all	335	1071	1487	7205	10098	1406	8692	1	1	event_informative
+US_WM_TIRZ	NAUSEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	NAUSEA	known_hcp	Q3	all	87	226	39	245	597	313	284	1	1	event_informative
+US_WM_TIRZ	NAUSEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	NAUSEA	lawyer	Q3	all	0	0	8	5	13	0	13	0	0	empty_target_arm
+US_WM_TIRZ	NAUSEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	NAUSEA	other_unknown	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_WM_TIRZ	VOMITING	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	VOMITING	consumer	Q2	all	10	66	36	347	459	76	383	1	1	event_informative
+US_WM_TIRZ	VOMITING	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	VOMITING	known_hcp	Q2	all	2	6	5	43	56	8	48	1	1	event_informative
+US_WM_TIRZ	VOMITING	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	VOMITING	lawyer	Q2	all	0	0	16	7	23	0	23	0	0	empty_target_arm
+US_WM_TIRZ	VOMITING	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	VOMITING	other_unknown	Q2	all	53	453	643	6874	8023	506	7517	1	1	event_informative
+US_WM_TIRZ	VOMITING	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	VOMITING	consumer	Q3	all	130	1276	514	8178	10098	1406	8692	1	1	event_informative
+US_WM_TIRZ	VOMITING	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	VOMITING	known_hcp	Q3	all	29	284	14	270	597	313	284	1	1	event_informative
+US_WM_TIRZ	VOMITING	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	VOMITING	lawyer	Q3	all	0	0	8	5	13	0	13	0	0	empty_target_arm
+US_WM_TIRZ	VOMITING	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	VOMITING	other_unknown	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_WM_TIRZ	DIARRHOEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DIARRHOEA	consumer	Q2	all	8	68	53	330	459	76	383	1	1	event_informative
+US_WM_TIRZ	DIARRHOEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DIARRHOEA	known_hcp	Q2	all	0	8	4	44	56	8	48	1	1	event_informative
+US_WM_TIRZ	DIARRHOEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DIARRHOEA	lawyer	Q2	all	0	0	3	20	23	0	23	0	0	empty_target_arm
+US_WM_TIRZ	DIARRHOEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DIARRHOEA	other_unknown	Q2	all	48	458	823	6694	8023	506	7517	1	1	event_informative
+US_WM_TIRZ	DIARRHOEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DIARRHOEA	consumer	Q3	all	92	1314	655	8037	10098	1406	8692	1	1	event_informative
+US_WM_TIRZ	DIARRHOEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DIARRHOEA	known_hcp	Q3	all	17	296	15	269	597	313	284	1	1	event_informative
+US_WM_TIRZ	DIARRHOEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DIARRHOEA	lawyer	Q3	all	0	0	2	11	13	0	13	0	0	empty_target_arm
+US_WM_TIRZ	DIARRHOEA	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DIARRHOEA	other_unknown	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_WM_TIRZ	CONSTIPATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	CONSTIPATION	consumer	Q2	all	14	62	60	323	459	76	383	1	1	event_informative
+US_WM_TIRZ	CONSTIPATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	CONSTIPATION	known_hcp	Q2	all	0	8	2	46	56	8	48	1	1	event_informative
+US_WM_TIRZ	CONSTIPATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	CONSTIPATION	lawyer	Q2	all	0	0	11	12	23	0	23	0	0	empty_target_arm
+US_WM_TIRZ	CONSTIPATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	CONSTIPATION	other_unknown	Q2	all	62	444	651	6866	8023	506	7517	1	1	event_informative
+US_WM_TIRZ	CONSTIPATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	CONSTIPATION	consumer	Q3	all	168	1238	633	8059	10098	1406	8692	1	1	event_informative
+US_WM_TIRZ	CONSTIPATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	CONSTIPATION	known_hcp	Q3	all	28	285	11	273	597	313	284	1	1	event_informative
+US_WM_TIRZ	CONSTIPATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	CONSTIPATION	lawyer	Q3	all	0	0	4	9	13	0	13	0	0	empty_target_arm
+US_WM_TIRZ	CONSTIPATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	CONSTIPATION	other_unknown	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_WM_TIRZ	DEHYDRATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DEHYDRATION	consumer	Q2	all	1	75	11	372	459	76	383	1	1	event_informative
+US_WM_TIRZ	DEHYDRATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DEHYDRATION	known_hcp	Q2	all	1	7	1	47	56	8	48	1	1	event_informative
+US_WM_TIRZ	DEHYDRATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DEHYDRATION	lawyer	Q2	all	0	0	1	22	23	0	23	0	0	empty_target_arm
+US_WM_TIRZ	DEHYDRATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DEHYDRATION	other_unknown	Q2	all	2	504	131	7386	8023	506	7517	1	1	event_informative
+US_WM_TIRZ	DEHYDRATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DEHYDRATION	consumer	Q3	all	12	1394	107	8585	10098	1406	8692	1	1	event_informative
+US_WM_TIRZ	DEHYDRATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DEHYDRATION	known_hcp	Q3	all	1	312	2	282	597	313	284	1	1	event_informative
+US_WM_TIRZ	DEHYDRATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DEHYDRATION	lawyer	Q3	all	0	0	1	12	13	0	13	0	0	empty_target_arm
+US_WM_TIRZ	DEHYDRATION	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	DEHYDRATION	other_unknown	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+US_WM_TIRZ	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	76	1	382	459	76	383	1	1	event_informative
+US_WM_TIRZ	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	8	0	48	56	8	48	1	0	both_arm_no_events
+US_WM_TIRZ	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	0	23	23	0	23	0	0	empty_target_arm
+US_WM_TIRZ	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	506	1	7516	8023	506	7517	1	1	event_informative
+US_WM_TIRZ	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1406	3	8689	10098	1406	8692	1	1	event_informative
+US_WM_TIRZ	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	311	1	283	597	313	284	1	1	event_informative
+US_WM_TIRZ	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	1	12	13	0	13	0	0	empty_target_arm
+US_WM_TIRZ	ACUTE KIDNEY INJURY	US_WM_12	weight_management	US_WM_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+ROUTE_WM_ORAL	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	NAUSEA	consumer	Q2	all	23	55	23	89	190	78	112	1	1	event_informative
+ROUTE_WM_ORAL	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	NAUSEA	known_hcp	Q2	all	3	5	9	47	64	8	56	1	1	event_informative
+ROUTE_WM_ORAL	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	NAUSEA	lawyer	Q2	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_WM_ORAL	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	NAUSEA	other_unknown	Q2	all	121	387	112	496	1116	508	608	1	1	event_informative
+ROUTE_WM_ORAL	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	NAUSEA	consumer	Q3	all	338	1072	111	468	1989	1410	579	1	1	event_informative
+ROUTE_WM_ORAL	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	NAUSEA	known_hcp	Q3	all	89	229	4	57	379	318	61	1	1	event_informative
+ROUTE_WM_ORAL	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	NAUSEA	lawyer	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+ROUTE_WM_ORAL	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	NAUSEA	other_unknown	Q3	all	0	0	1	1	2	0	2	0	0	empty_target_arm
+ROUTE_WM_ORAL	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	VOMITING	consumer	Q2	all	10	68	16	96	190	78	112	1	1	event_informative
+ROUTE_WM_ORAL	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	VOMITING	known_hcp	Q2	all	2	6	7	49	64	8	56	1	1	event_informative
+ROUTE_WM_ORAL	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	VOMITING	lawyer	Q2	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_WM_ORAL	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	VOMITING	other_unknown	Q2	all	53	455	74	534	1116	508	608	1	1	event_informative
+ROUTE_WM_ORAL	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	VOMITING	consumer	Q3	all	130	1280	49	530	1989	1410	579	1	1	event_informative
+ROUTE_WM_ORAL	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	VOMITING	known_hcp	Q3	all	30	288	8	53	379	318	61	1	1	event_informative
+ROUTE_WM_ORAL	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	VOMITING	lawyer	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+ROUTE_WM_ORAL	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	VOMITING	other_unknown	Q3	all	0	0	1	1	2	0	2	0	0	empty_target_arm
+ROUTE_WM_ORAL	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DIARRHOEA	consumer	Q2	all	8	70	12	100	190	78	112	1	1	event_informative
+ROUTE_WM_ORAL	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DIARRHOEA	known_hcp	Q2	all	0	8	2	54	64	8	56	1	1	event_informative
+ROUTE_WM_ORAL	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DIARRHOEA	lawyer	Q2	all	0	0	1	0	1	0	1	0	0	empty_target_arm
+ROUTE_WM_ORAL	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DIARRHOEA	other_unknown	Q2	all	48	460	44	564	1116	508	608	1	1	event_informative
+ROUTE_WM_ORAL	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DIARRHOEA	consumer	Q3	all	92	1318	36	543	1989	1410	579	1	1	event_informative
+ROUTE_WM_ORAL	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DIARRHOEA	known_hcp	Q3	all	18	300	3	58	379	318	61	1	1	event_informative
+ROUTE_WM_ORAL	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DIARRHOEA	lawyer	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+ROUTE_WM_ORAL	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DIARRHOEA	other_unknown	Q3	all	0	0	1	1	2	0	2	0	0	empty_target_arm
+ROUTE_WM_ORAL	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	CONSTIPATION	consumer	Q2	all	14	64	11	101	190	78	112	1	1	event_informative
+ROUTE_WM_ORAL	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	CONSTIPATION	known_hcp	Q2	all	0	8	1	55	64	8	56	1	1	event_informative
+ROUTE_WM_ORAL	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	CONSTIPATION	lawyer	Q2	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_WM_ORAL	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	CONSTIPATION	other_unknown	Q2	all	62	446	55	553	1116	508	608	1	1	event_informative
+ROUTE_WM_ORAL	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	CONSTIPATION	consumer	Q3	all	168	1242	52	527	1989	1410	579	1	1	event_informative
+ROUTE_WM_ORAL	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	CONSTIPATION	known_hcp	Q3	all	28	290	4	57	379	318	61	1	1	event_informative
+ROUTE_WM_ORAL	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	CONSTIPATION	lawyer	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+ROUTE_WM_ORAL	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	CONSTIPATION	other_unknown	Q3	all	0	0	0	2	2	0	2	0	0	empty_target_arm
+ROUTE_WM_ORAL	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DEHYDRATION	consumer	Q2	all	1	77	6	106	190	78	112	1	1	event_informative
+ROUTE_WM_ORAL	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DEHYDRATION	known_hcp	Q2	all	1	7	1	55	64	8	56	1	1	event_informative
+ROUTE_WM_ORAL	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DEHYDRATION	lawyer	Q2	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_WM_ORAL	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DEHYDRATION	other_unknown	Q2	all	2	506	12	596	1116	508	608	1	1	event_informative
+ROUTE_WM_ORAL	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DEHYDRATION	consumer	Q3	all	12	1398	8	571	1989	1410	579	1	1	event_informative
+ROUTE_WM_ORAL	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DEHYDRATION	known_hcp	Q3	all	1	317	1	60	379	318	61	1	1	event_informative
+ROUTE_WM_ORAL	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DEHYDRATION	lawyer	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+ROUTE_WM_ORAL	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	DEHYDRATION	other_unknown	Q3	all	0	0	2	0	2	0	2	0	0	empty_target_arm
+ROUTE_WM_ORAL	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	78	0	112	190	78	112	1	0	both_arm_no_events
+ROUTE_WM_ORAL	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	8	1	55	64	8	56	1	1	event_informative
+ROUTE_WM_ORAL	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	0	1	1	0	1	0	0	empty_target_arm
+ROUTE_WM_ORAL	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	508	0	608	1116	508	608	1	0	both_arm_no_events
+ROUTE_WM_ORAL	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1410	0	579	1989	1410	579	1	0	both_arm_no_events
+ROUTE_WM_ORAL	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	316	1	60	379	318	61	1	1	event_informative
+ROUTE_WM_ORAL	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	0	0	0	0	0	0	0	empty_stratum
+ROUTE_WM_ORAL	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_ORAL	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	0	0	2	2	0	2	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	NAUSEA	consumer	Q2	all	23	55	40	179	297	78	219	1	1	event_informative
+ROUTE_WM_INJECTABLE	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	NAUSEA	known_hcp	Q2	all	3	5	32	255	295	8	287	1	1	event_informative
+ROUTE_WM_INJECTABLE	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	NAUSEA	lawyer	Q2	all	0	0	1	3	4	0	4	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	NAUSEA	other_unknown	Q2	all	121	387	568	3101	4177	508	3669	1	1	event_informative
+ROUTE_WM_INJECTABLE	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	NAUSEA	consumer	Q3	all	338	1072	163	1311	2884	1410	1474	1	1	event_informative
+ROUTE_WM_INJECTABLE	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	NAUSEA	known_hcp	Q3	all	89	229	37	184	539	318	221	1	1	event_informative
+ROUTE_WM_INJECTABLE	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	NAUSEA	lawyer	Q3	all	0	0	1	4	5	0	5	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	NAUSEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	NAUSEA	other_unknown	Q3	all	0	0	0	6	6	0	6	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	VOMITING	consumer	Q2	all	10	68	30	189	297	78	219	1	1	event_informative
+ROUTE_WM_INJECTABLE	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	VOMITING	known_hcp	Q2	all	2	6	25	262	295	8	287	1	1	event_informative
+ROUTE_WM_INJECTABLE	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	VOMITING	lawyer	Q2	all	0	0	1	3	4	0	4	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	VOMITING	other_unknown	Q2	all	53	455	304	3365	4177	508	3669	1	1	event_informative
+ROUTE_WM_INJECTABLE	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	VOMITING	consumer	Q3	all	130	1280	94	1380	2884	1410	1474	1	1	event_informative
+ROUTE_WM_INJECTABLE	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	VOMITING	known_hcp	Q3	all	30	288	36	185	539	318	221	1	1	event_informative
+ROUTE_WM_INJECTABLE	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	VOMITING	lawyer	Q3	all	0	0	1	4	5	0	5	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	VOMITING	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	VOMITING	other_unknown	Q3	all	0	0	1	5	6	0	6	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DIARRHOEA	consumer	Q2	all	8	70	21	198	297	78	219	1	1	event_informative
+ROUTE_WM_INJECTABLE	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DIARRHOEA	known_hcp	Q2	all	0	8	11	276	295	8	287	1	1	event_informative
+ROUTE_WM_INJECTABLE	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DIARRHOEA	lawyer	Q2	all	0	0	0	4	4	0	4	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DIARRHOEA	other_unknown	Q2	all	48	460	209	3460	4177	508	3669	1	1	event_informative
+ROUTE_WM_INJECTABLE	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DIARRHOEA	consumer	Q3	all	92	1318	79	1395	2884	1410	1474	1	1	event_informative
+ROUTE_WM_INJECTABLE	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DIARRHOEA	known_hcp	Q3	all	18	300	12	209	539	318	221	1	1	event_informative
+ROUTE_WM_INJECTABLE	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DIARRHOEA	lawyer	Q3	all	0	0	0	5	5	0	5	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	DIARRHOEA	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DIARRHOEA	other_unknown	Q3	all	0	0	1	5	6	0	6	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	CONSTIPATION	consumer	Q2	all	14	64	24	195	297	78	219	1	1	event_informative
+ROUTE_WM_INJECTABLE	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	CONSTIPATION	known_hcp	Q2	all	0	8	15	272	295	8	287	1	1	event_informative
+ROUTE_WM_INJECTABLE	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	CONSTIPATION	lawyer	Q2	all	0	0	0	4	4	0	4	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	CONSTIPATION	other_unknown	Q2	all	62	446	241	3428	4177	508	3669	1	1	event_informative
+ROUTE_WM_INJECTABLE	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	CONSTIPATION	consumer	Q3	all	168	1242	78	1396	2884	1410	1474	1	1	event_informative
+ROUTE_WM_INJECTABLE	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	CONSTIPATION	known_hcp	Q3	all	28	290	8	213	539	318	221	1	1	event_informative
+ROUTE_WM_INJECTABLE	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	CONSTIPATION	lawyer	Q3	all	0	0	0	5	5	0	5	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	CONSTIPATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	CONSTIPATION	other_unknown	Q3	all	0	0	0	6	6	0	6	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DEHYDRATION	consumer	Q2	all	1	77	10	209	297	78	219	1	1	event_informative
+ROUTE_WM_INJECTABLE	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DEHYDRATION	known_hcp	Q2	all	1	7	10	277	295	8	287	1	1	event_informative
+ROUTE_WM_INJECTABLE	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DEHYDRATION	lawyer	Q2	all	0	0	0	4	4	0	4	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DEHYDRATION	other_unknown	Q2	all	2	506	62	3607	4177	508	3669	1	1	event_informative
+ROUTE_WM_INJECTABLE	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DEHYDRATION	consumer	Q3	all	12	1398	26	1448	2884	1410	1474	1	1	event_informative
+ROUTE_WM_INJECTABLE	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DEHYDRATION	known_hcp	Q3	all	1	317	8	213	539	318	221	1	1	event_informative
+ROUTE_WM_INJECTABLE	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DEHYDRATION	lawyer	Q3	all	0	0	0	5	5	0	5	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	DEHYDRATION	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	DEHYDRATION	other_unknown	Q3	all	0	0	0	6	6	0	6	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	78	2	217	297	78	219	1	1	event_informative
+ROUTE_WM_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	8	1	286	295	8	287	1	1	event_informative
+ROUTE_WM_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	0	4	4	0	4	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	508	4	3665	4177	508	3669	1	1	event_informative
+ROUTE_WM_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1410	1	1473	2884	1410	1474	1	1	event_informative
+ROUTE_WM_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	316	8	213	539	318	221	1	1	event_informative
+ROUTE_WM_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	0	5	5	0	5	0	0	empty_target_arm
+ROUTE_WM_INJECTABLE	ACUTE KIDNEY INJURY	ROUTE_WM_12	weight_management	ROUTE_WM_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	0	0	6	6	0	6	0	0	empty_target_arm

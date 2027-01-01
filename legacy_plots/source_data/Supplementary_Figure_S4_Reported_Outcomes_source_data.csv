@@ -1,0 +1,10 @@
+group,outcome_code,n,denominator,percent,definition,source,source_sha256
+all_target,CA,0,3047,0.000000,Report lists this OUTC code; one report can carry multiple outcome codes. No event causality is inferred.,tables/04_CASE_OUTCOMES.tsv,4e134d20b7326fba21a918609de49886604ce3b320237a42d39143ecb69b2c45
+all_target,DE,4,3047,0.131277,Report lists this OUTC code; one report can carry multiple outcome codes. No event causality is inferred.,tables/04_CASE_OUTCOMES.tsv,4e134d20b7326fba21a918609de49886604ce3b320237a42d39143ecb69b2c45
+all_target,DS,4,3047,0.131277,Report lists this OUTC code; one report can carry multiple outcome codes. No event causality is inferred.,tables/04_CASE_OUTCOMES.tsv,4e134d20b7326fba21a918609de49886604ce3b320237a42d39143ecb69b2c45
+all_target,HO,58,3047,1.903512,Report lists this OUTC code; one report can carry multiple outcome codes. No event causality is inferred.,tables/04_CASE_OUTCOMES.tsv,4e134d20b7326fba21a918609de49886604ce3b320237a42d39143ecb69b2c45
+all_target,LT,3,3047,0.098457,Report lists this OUTC code; one report can carry multiple outcome codes. No event causality is inferred.,tables/04_CASE_OUTCOMES.tsv,4e134d20b7326fba21a918609de49886604ce3b320237a42d39143ecb69b2c45
+all_target,OT,70,3047,2.297342,Report lists this OUTC code; one report can carry multiple outcome codes. No event causality is inferred.,tables/04_CASE_OUTCOMES.tsv,4e134d20b7326fba21a918609de49886604ce3b320237a42d39143ecb69b2c45
+all_target,RI,4,3047,0.131277,Report lists this OUTC code; one report can carry multiple outcome codes. No event causality is inferred.,tables/04_CASE_OUTCOMES.tsv,4e134d20b7326fba21a918609de49886604ce3b320237a42d39143ecb69b2c45
+all_target,ANY_SERIOUS,138,3047,4.529045,Report-level union of serious codes,tables/04_CASE_OUTCOMES.tsv,4e134d20b7326fba21a918609de49886604ce3b320237a42d39143ecb69b2c45
+all_target,NO_OUTCOME_CODE,2909,3047,95.470955,No serious OUTC code,tables/04_CASE_OUTCOMES.tsv,4e134d20b7326fba21a918609de49886604ce3b320237a42d39143ecb69b2c45

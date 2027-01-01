@@ -1,0 +1,93 @@
+panel	source_sheet	sheet_row	group	comparator	setting	outcome	unit	n	N	comparator_n	comparator_N	shared_N	shared_comparator_N	measure	estimate	ci_low	ci_high	percent	log2_ror	display	note
+1a	Fig1_data	2			demo_rows		DEMO rows	843863												843,863	All DEMO rows from both quarters
+1a	Fig1_data	3			latest_caseids		reports	810346												810,346	One latest available version per CASEID
+1a	Fig1_data	4			after_deletion		reports	809442												809,442	After deletion union
+1a	Fig1_data	5			eligible_initial_window		reports	713466												713,466	First FDA receipt 2026-04-01 through 2026-09-30
+1a	Fig1_data	8			spontaneous_reports		reports	582797												582,797	XML report type 1 among the eligible first-receipt-window reports
+1a	Fig1_data	6			target_ps_spont		reports	3047												3,047	Spontaneous target PS
+1a	Fig1_data	7			background_spont		reports	579742												579,742	Spontaneous, no target mention
+1b	Fig1_data	9	orforglipron		reporter_composition	consumer	reports	1953	3047									64.09583197		1,953/3,047 (64.1%)	
+1b	Fig1_data	10	orforglipron		reporter_composition	known_hcp	reports	446	3047									14.63734821		446/3,047 (14.6%)	
+1b	Fig1_data	11	orforglipron		reporter_composition	other_or_missing	reports	648	3047									21.26681982		648/3,047 (21.3%)	
+1b	Fig1_data	12	semaglutide		reporter_composition	consumer	reports	7200	23257									30.95842112		7,200/23,257 (31.0%)	
+1b	Fig1_data	13	semaglutide		reporter_composition	known_hcp	reports	3422	23257									14.71384959		3,422/23,257 (14.7%)	
+1b	Fig1_data	14	semaglutide		reporter_composition	other_or_missing	reports	12635	23257									54.32772929		12,635/23,257 (54.3%)	
+1b	Fig1_data	15	tirzepatide		reporter_composition	consumer	reports	16938	36798									46.02967553		16,938/36,798 (46.0%)	
+1b	Fig1_data	16	tirzepatide		reporter_composition	known_hcp	reports	3584	36798									9.73965976		3,584/36,798 (9.7%)	
+1b	Fig1_data	17	tirzepatide		reporter_composition	other_or_missing	reports	16276	36798									44.23066471		16,276/36,798 (44.2%)	
+1c	Fig1_data	18	orforglipron		monthly_receipt	202604	reports	34	3047									1.115851657367903		34/3,047 (1.1%)	
+1c	Fig1_data	19	orforglipron		monthly_receipt	202605	reports	211	3047									6.924844108959633		211/3,047 (6.9%)	
+1c	Fig1_data	20	orforglipron		monthly_receipt	202606	reports	499	3047									16.376764030193634		499/3,047 (16.4%)	
+1c	Fig1_data	21	orforglipron		monthly_receipt	202607	reports	694	3047									22.77650147686249		694/3,047 (22.8%)	
+1c	Fig1_data	22	orforglipron		monthly_receipt	202608	reports	783	3047									25.69740728585494		783/3,047 (25.7%)	
+1c	Fig1_data	23	orforglipron		monthly_receipt	202609	reports	826	3047									27.108631440761403		826/3,047 (27.1%)	
+1c	Fig1_data	24	semaglutide		monthly_receipt	202604	reports	10514	23257									45.207894397385736		10,514/23,257 (45.2%)	
+1c	Fig1_data	25	semaglutide		monthly_receipt	202605	reports	1100	23257									4.729758782302103		1,100/23,257 (4.7%)	
+1c	Fig1_data	26	semaglutide		monthly_receipt	202606	reports	3340	23257									14.361267575353658		3,340/23,257 (14.4%)	
+1c	Fig1_data	27	semaglutide		monthly_receipt	202607	reports	3011	23257									12.94663972137421		3,011/23,257 (12.9%)	
+1c	Fig1_data	28	semaglutide		monthly_receipt	202608	reports	2643	23257									11.364320419658595		2,643/23,257 (11.4%)	
+1c	Fig1_data	29	semaglutide		monthly_receipt	202609	reports	2649	23257									11.3901191039257		2,649/23,257 (11.4%)	
+1c	Fig1_data	30	tirzepatide		monthly_receipt	202604	reports	6808	36798									18.50100548942877		6,808/36,798 (18.5%)	
+1c	Fig1_data	31	tirzepatide		monthly_receipt	202605	reports	5919	36798									16.085113321376163		5,919/36,798 (16.1%)	
+1c	Fig1_data	32	tirzepatide		monthly_receipt	202606	reports	5626	36798									15.288874395347571		5,626/36,798 (15.3%)	
+1c	Fig1_data	33	tirzepatide		monthly_receipt	202607	reports	4694	36798									12.756128050437525		4,694/36,798 (12.8%)	
+1c	Fig1_data	34	tirzepatide		monthly_receipt	202608	reports	8164	36798									22.185988368933096		8,164/36,798 (22.2%)	
+1c	Fig1_data	35	tirzepatide		monthly_receipt	202609	reports	5587	36798									15.182890374476871		5,587/36,798 (15.2%)	
+2a	Fig2_data	2	orforglipron	target-free	main_forest	Nausea	reports	714	3047	21967	579742			ROR	7.77091	7.13837	8.4595			7.77 (7.14–8.46)	
+2a	Fig2_data	3	orforglipron	target-free	main_forest	Constipation	reports	331	3047	7102	579742			ROR	9.82651	8.74606	11.0404			9.83 (8.75–11.04)	
+2a	Fig2_data	4	orforglipron	target-free	main_forest	Vomiting	reports	282	3047	12417	579742			ROR	4.65982	4.11719	5.27396			4.66 (4.12–5.27)	
+2a	Fig2_data	5	orforglipron	target-free	main_forest	Diarrhoea	reports	212	3047	17945	579742			ROR	2.34109	2.03455	2.69382			2.34 (2.03–2.69)	
+2a	Fig2_data	6	orforglipron	target-free	main_forest	Dehydration	reports	22	3047	2476	579742			ROR	1.6956	1.11271	2.58383			1.70 (1.11–2.58)	
+2a	Fig2_data	7	orforglipron	target-free	main_forest	Acute kidney injury	reports	2	3047	4937	579742			ROR	0.0764716	0.0191113	0.305993			0.08 (0.02–0.31)	Sparse. Mark with a diamond.
+2b	Fig2_data	8	orforglipron	study-drug-free	profile	Nausea	reports	712	3040	13825	514309			ROR	11.071897988478964	10.163360814099734	12.061652371646431		3.4688306506883757	712	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	9	semaglutide	study-drug-free	profile	Nausea	reports	2679	22997	13825	514309			ROR	4.773278955030921	4.569239875114815	4.986429385471596		2.254980651345033	2,679	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	10	tirzepatide	study-drug-free	profile	Nausea	reports	4997	36591	13825	514309			ROR	5.725715879168121	5.53270297515046	5.925462197447247		2.5174560828617163	4,997	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	17	orforglipron	study-drug-free	profile	Constipation	reports	331	3040	3586	514309			ROR	17.401797873976502	15.453259541339976	19.596032049849		4.121164461299096	331	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	18	semaglutide	study-drug-free	profile	Constipation	reports	1187	22997	3586	514309			ROR	7.751222160764274	7.248788521146782	8.288480869630625		2.9544238028076864	1,187	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	19	tirzepatide	study-drug-free	profile	Constipation	reports	2157	36591	3586	514309			ROR	8.921498383823483	8.448211604515507	9.421299694958291		3.1572860340659217	2,157	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	11	orforglipron	study-drug-free	profile	Vomiting	reports	282	3040	8169	514309			ROR	6.3351457530019175	5.593708278127499	7.174859630901805		2.6633778119018565	282	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	12	semaglutide	study-drug-free	profile	Vomiting	reports	1677	22997	8169	514309			ROR	4.873574697921052	4.615987541972911	5.145536057071894		2.2849803569348515	1,677	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	13	tirzepatide	study-drug-free	profile	Vomiting	reports	2230	36591	8169	514309			ROR	4.021062590393262	3.832281063923932	4.219143660435109		2.007576792777712	2,230	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	14	orforglipron	study-drug-free	profile	Diarrhoea	reports	212	3040	13615	514309			ROR	2.7568376878609118	2.3952426868760064	3.1730204537740567		1.463014329440438	212	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	15	semaglutide	study-drug-free	profile	Diarrhoea	reports	1263	22997	13615	514309			ROR	2.137068432762692	2.0141670576558437	2.2674690606975223		1.0956331064191724	1,263	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	16	tirzepatide	study-drug-free	profile	Diarrhoea	reports	2703	36591	13615	514309			ROR	2.9332889669263715	2.810638704422753	3.061291424597777		1.5525192022289962	2,703	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	20	orforglipron	study-drug-free	profile	Dehydration	reports	22	3040	1562	514309			ROR	2.392905477930539	1.5686126586604343	3.650357272521232		1.258763410159264	22	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	21	semaglutide	study-drug-free	profile	Dehydration	reports	326	22997	1562	514309			ROR	4.72029370072412	4.186178434979762	5.322556830094492		2.238876628103174	326	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	22	tirzepatide	study-drug-free	profile	Dehydration	reports	494	36591	1562	514309			ROR	4.492395028802213	4.057851519339415	4.973472538022346		2.167484793507996	494	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	23	orforglipron	study-drug-free	profile	Acute kidney injury	reports	2	3040	4540	514309			ROR	0.0739196318004251	0.0184730083592674	0.2957889618866116		-3.757898619181789	2	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	24	semaglutide	study-drug-free	profile	Acute kidney injury	reports	90	22997	4540	514309			ROR	0.4411556669767374	0.3579317031659663	0.5437303283957753		-1.180640277318031	90	Cell text = n. Colour = log2(ROR), upper cap 4.
+2b	Fig2_data	25	tirzepatide	study-drug-free	profile	Acute kidney injury	reports	65	36591	4540	514309			ROR	0.1998153327989645	0.1563857700946031	0.255305627854812		-2.323260802526306	65	Cell text = n. Colour = log2(ROR), upper cap 4.
+3a	Fig3_data	2	orforglipron	semaglutide	All indications	Nausea	reports	714	3046	2710	23257	3046	23231	MH ROR	2.526689898752047	2.288533430984448	2.789630143925573			2.53 (2.29–2.79)	Selected counts. Stratified estimates from source table.
+3a	Fig3_data	10	orforglipron	semaglutide	All indications	Constipation	reports	331	3046	1207	23257	3046	23231	MH ROR	2.4045347456764623	2.0960138867466718	2.758468052012562			2.40 (2.10–2.76)	Selected counts. Stratified estimates from source table.
+3a	Fig3_data	4	orforglipron	semaglutide	Weight management	Nausea	reports	574	2322	1133	7680	2322	7660	MH ROR	1.996515517433361	1.7631539680956678	2.2607635427650408			2.00 (1.76–2.26)	Selected counts. Stratified estimates from source table.
+3a	Fig3_data	12	orforglipron	semaglutide	Weight management	Constipation	reports	272	2322	512	7680	2322	7660	MH ROR	1.9643393358242311	1.6569579700095725	2.328742850516655			1.96 (1.66–2.33)	Selected counts. Stratified estimates from source table.
+3a	Fig3_data	6	orforglipron	semaglutide	Weight management + sex	Nausea	reports	574	2322	1133	7680	2322	7650	MH ROR	1.7382348883822265	1.5322928126737765	1.9718558373427788			1.74 (1.53–1.97)	Selected counts. Stratified estimates from source table.
+3a	Fig3_data	14	orforglipron	semaglutide	Weight management + sex	Constipation	reports	272	2322	512	7680	2322	7650	MH ROR	1.740979644226913	1.465442805324926	2.0683237248146416			1.74 (1.47–2.07)	Selected counts. Stratified estimates from source table.
+3a	Fig3_data	8	orforglipron	semaglutide	Expanded indications	Nausea	reports	659	2796	1921	17104	2796	17091	MH ROR	2.581413952080928	2.322864120745403	2.868742055329395			2.58 (2.32–2.87)	Selected counts. Stratified estimates from source table.
+3a	Fig3_data	16	orforglipron	semaglutide	Expanded indications	Constipation	reports	308	2796	798	17104	2796	17091	MH ROR	2.6427895825383465	2.2792340419224506	3.0643350569133188			2.64 (2.28–3.06)	Selected counts. Stratified estimates from source table.
+3b	Fig3_data	3	orforglipron	tirzepatide	All indications	Nausea	reports	712	3041	5063	36798	3041	36497	MH ROR	2.017597715180652	1.842750473569103	2.2090351345388144			2.02 (1.84–2.21)	Selected counts. Stratified estimates from source table.
+3b	Fig3_data	11	orforglipron	tirzepatide	All indications	Constipation	reports	331	3041	2199	36798	3041	36497	MH ROR	2.085194410705055	1.84063142524762	2.36225225256635			2.09 (1.84–2.36)	Selected counts. Stratified estimates from source table.
+3b	Fig3_data	5	orforglipron	tirzepatide	Weight management	Nausea	reports	572	2320	3495	19458	2320	19405	MH ROR	1.5631789962816778	1.409584193067961	1.7335101985627777			1.56 (1.41–1.73)	Selected counts. Stratified estimates from source table.
+3b	Fig3_data	13	orforglipron	tirzepatide	Weight management	Constipation	reports	272	2320	1491	19458	2320	19405	MH ROR	1.7124873474478206	1.4880622124048493	1.9707596165818175			1.71 (1.49–1.97)	Selected counts. Stratified estimates from source table.
+3b	Fig3_data	7	orforglipron	tirzepatide	Weight management + sex	Nausea	reports	572	2320	3495	19458	2320	19401	MH ROR	1.5560887936522507	1.4025759708262535	1.7264036915616552			1.56 (1.40–1.73)	Selected counts. Stratified estimates from source table.
+3b	Fig3_data	15	orforglipron	tirzepatide	Weight management + sex	Constipation	reports	272	2320	1491	19458	2320	19401	MH ROR	1.6947399605649112	1.472571388895912	1.9504273650793933			1.69 (1.47–1.95)	Selected counts. Stratified estimates from source table.
+3b	Fig3_data	9	orforglipron	tirzepatide	Expanded indications	Nausea	reports	657	2792	4662	33464	2792	33195	MH ROR	2.008685440227633	1.827683697024466	2.2076124027102195			2.01 (1.83–2.21)	Selected counts. Stratified estimates from source table.
+3b	Fig3_data	17	orforglipron	tirzepatide	Expanded indications	Constipation	reports	308	2792	2027	33464	2792	33195	MH ROR	2.1007353157514657	1.845669928931596	2.391049882575709			2.10 (1.85–2.39)	Selected counts. Stratified estimates from source table.
+3c	Joint_estimates	14	orforglipron	semaglutide	US_WM_SEMA	Nausea	reports	570	2311	1028	6733	2311	6729	MH ROR	1.877265439555009	1.648398333610915	2.1379089378401965			1.88 (1.65–2.14)	Selected counts. Stratified estimates from source table.
+3c	Joint_estimates	17	orforglipron	semaglutide	US_WM_SEMA	Constipation	reports	272	2311	469	6733	2311	6729	MH ROR	1.8931133213007243	1.5873406771202208	2.2577875681912145			1.89 (1.59–2.26)	Selected counts. Stratified estimates from source table.
+3c	Joint_estimates	32	orforglipron	semaglutide	US_WM_ORAL	Nausea	reports	570	2311	254	1337	2311	1335	MH ROR	1.3928032285775869	1.1670082590605835	1.6622854366923918			1.39 (1.17–1.66)	Selected counts. Stratified estimates from source table.
+3c	Joint_estimates	35	orforglipron	semaglutide	US_WM_ORAL	Constipation	reports	272	2311	119	1337	2311	1335	MH ROR	1.3957865404689977	1.1000911178082067	1.7709624548519187			1.40 (1.10–1.77)	Selected counts. Stratified estimates from source table.
+3c	Joint_estimates	38	orforglipron	semaglutide	US_WM_INJECTABLE	Nausea	reports	570	2311	768	5327	2311	5325	MH ROR	2.0809522190712704	1.8062839841179374	2.397387219359247			2.08 (1.81–2.40)	Selected counts. Stratified estimates from source table.
+3c	Joint_estimates	41	orforglipron	semaglutide	US_WM_INJECTABLE	Constipation	reports	272	2311	343	5327	2311	5325	MH ROR	2.1694614349657964	1.7864527403439832	2.6345857416287424			2.17 (1.79–2.63)	Selected counts. Stratified estimates from source table.
+4a	Fig4_data	2	orforglipron	oral semaglutide	12 vs 7 mg	Nausea	participants	111	424	54	426			RR	2.0652515723270444	1.5359724484485315	2.7769144305339744			2.065 (1.536–2.777)	Published Table 2 TEAEs
+4a	Fig4_data	3	orforglipron	oral semaglutide	36 vs 14 mg	Nausea	participants	114	423	90	425			RR	1.272655634357762	0.9997353544558704	1.6200811109096884			1.273 (0.9997–1.6201)	Published Table 2 TEAEs
+4a	Fig4_data	4	orforglipron	oral semaglutide	12 vs 7 mg	Constipation	participants	56	424	32	426			RR	1.758254716981132	1.1633757400649123	2.6573183051022773			1.758 (1.163–2.657)	Published Table 2 TEAEs
+4a	Fig4_data	5	orforglipron	oral semaglutide	36 vs 14 mg	Constipation	participants	51	423	38	425			RR	1.3484509145203434	0.905828973549411	2.0073545028547986			1.348 (0.906–2.007)	Published Table 2 TEAEs
+4a	Fig4_data	6	orforglipron	oral semaglutide	12 vs 7 mg	Vomiting	participants	72	424	32	426			RR	2.2606132075471694	1.5242880602720437	3.3526288155958133			2.261 (1.524–3.353)	Published Table 2 TEAEs
+4a	Fig4_data	7	orforglipron	oral semaglutide	36 vs 14 mg	Vomiting	participants	70	423	44	425			RR	1.5984311197077152	1.1238899739312835	2.2733382303544563			1.598 (1.124–2.273)	Published Table 2 TEAEs
+4a	Fig4_data	8	orforglipron	oral semaglutide	12 vs 7 mg	Diarrhoea	participants	91	424	55	426			RR	1.6623499142367066	1.2234430163381875	2.2587134835537914			1.662 (1.223–2.259)	Published Table 2 TEAEs
+4a	Fig4_data	9	orforglipron	oral semaglutide	36 vs 14 mg	Diarrhoea	participants	97	423	76	425			RR	1.2823503794948363	0.980506818309116	1.677114799289573			1.282 (0.981–1.677)	Published Table 2 TEAEs
+4b	Fig4_data	10	orforglipron	oral semaglutide	12 vs 7 mg	Any AE	participants	37	424	19	426			RR	1.9565541	1.1440743	3.3460273			1.957 (1.144–3.346)	Treatment discontinuation
+4b	Fig4_data	11	orforglipron	oral semaglutide	36 vs 14 mg	Any AE	participants	41	423	21	425			RR	1.9616121	1.1797908	3.261529			1.962 (1.180–3.262)	Treatment discontinuation
+4b	Fig4_data	12	orforglipron	oral semaglutide	12 vs 7 mg	GI AE	participants	26	424	11	426			RR	2.3747856	1.1887296	4.7442299			2.375 (1.189–4.744)	Treatment discontinuation
+4b	Fig4_data	13	orforglipron	oral semaglutide	36 vs 14 mg	GI AE	participants	25	423	13	425			RR	1.9321695	1.0021131	3.7254066			1.932 (1.002–3.725)	Treatment discontinuation

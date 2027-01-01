@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: Please cite this software if you use it in your analysis.
+type: software
+title: 'Orforglipron versus semaglutide and tirzepatide: code for an exploratory AEMS/FAERS
+  analysis of gastrointestinal adverse-event reporting'
+authors:
+- family-names: Lian
+  given-names: Aojie
+  affiliation: Changsha Medical University
+  orcid: https://orcid.org/0000-0002-5334-5323
+- family-names: Xu
+  given-names: Xiang
+  affiliation: Hunan Provincial Maternal and Child Health Care Hospital
+doi: "10.5281/zenodo.25862655"
+license: MIT
+keywords:
+- pharmacovigilance
+- orforglipron
+- semaglutide
+- tirzepatide
+- FAERS
+- AEMS
+- disproportionality analysis
+- gastrointestinal adverse events
+abstract: >-
+  This software reproduces an exploratory analysis of gastrointestinal
+  adverse-event reporting for orforglipron, semaglutide and tirzepatide using
+  worldwide spontaneous reports first received by the US FDA over a six-month period. It examines how reporting odds ratios for nausea and
+  constipation change when the same US weight-management reports for orforglipron
+  are compared with reports for oral, injectable or all semaglutide formulations.
+
+  The package includes aggregate counts, drug and formulation definitions,
+  statistical scripts and code to reproduce all 12 figures. It also reproduces
+  separate analyses of published and registry data from the ACHIEVE-3 trial.
+
+  No individual case reports are included. Rebuilding the report-level cohorts
+  requires four separately obtained FDA archives. Reporting odds ratios describe
+  the composition of submitted reports and cannot establish incidence, comparative
+  clinical risk or tolerability.

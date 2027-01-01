@@ -1,0 +1,14 @@
+pt	category
+OBESITY	weight_management
+OVERWEIGHT	weight_management
+WEIGHT CONTROL	weight_management
+WEIGHT MANAGEMENT	weight_management
+MORBID OBESITY	weight_management
+WEIGHT DECREASED	weight_decreased_unclear
+PRODUCT USED FOR UNKNOWN INDICATION	unspecified
+UNKNOWN INDICATION	unspecified
+INDICATION UNKNOWN	unspecified
+DRUG USE FOR UNKNOWN INDICATION	unspecified
+TYPE 2 DIABETES MELLITUS	diabetes
+TYPE 1 DIABETES MELLITUS	diabetes
+DIABETES MELLITUS	diabetes

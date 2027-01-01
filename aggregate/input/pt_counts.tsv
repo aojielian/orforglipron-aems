@@ -1,0 +1,43 @@
+arm	pt	reports_with_pt	denominator
+target_background	ACUTE KIDNEY INJURY	2	3047
+target_background	CONSTIPATION	331	3047
+target_background	DEHYDRATION	22	3047
+target_background	DIARRHOEA	212	3047
+target_background	NAUSEA	714	3047
+target_background	VOMITING	282	3047
+background	ACUTE KIDNEY INJURY	4937	579742
+background	CONSTIPATION	7102	579742
+background	DEHYDRATION	2476	579742
+background	DIARRHOEA	17945	579742
+background	NAUSEA	21967	579742
+background	VOMITING	12417	579742
+target_semaglutide	ACUTE KIDNEY INJURY	2	3046
+target_semaglutide	CONSTIPATION	331	3046
+target_semaglutide	DEHYDRATION	22	3046
+target_semaglutide	DIARRHOEA	212	3046
+target_semaglutide	NAUSEA	714	3046
+target_semaglutide	VOMITING	282	3046
+semaglutide	ACUTE KIDNEY INJURY	92	23257
+semaglutide	CONSTIPATION	1207	23257
+semaglutide	DEHYDRATION	335	23257
+semaglutide	DIARRHOEA	1285	23257
+semaglutide	NAUSEA	2710	23257
+semaglutide	VOMITING	1703	23257
+target_tirzepatide	ACUTE KIDNEY INJURY	2	3041
+target_tirzepatide	CONSTIPATION	331	3041
+target_tirzepatide	DEHYDRATION	22	3041
+target_tirzepatide	DIARRHOEA	212	3041
+target_tirzepatide	NAUSEA	712	3041
+target_tirzepatide	VOMITING	282	3041
+tirzepatide	ACUTE KIDNEY INJURY	68	36798
+tirzepatide	CONSTIPATION	2199	36798
+tirzepatide	DEHYDRATION	501	36798
+tirzepatide	DIARRHOEA	2742	36798
+tirzepatide	NAUSEA	5063	36798
+tirzepatide	VOMITING	2296	36798
+common_background	ACUTE KIDNEY INJURY	4540	514309
+common_background	CONSTIPATION	3586	514309
+common_background	DEHYDRATION	1562	514309
+common_background	DIARRHOEA	13615	514309
+common_background	NAUSEA	13825	514309
+common_background	VOMITING	8169	514309

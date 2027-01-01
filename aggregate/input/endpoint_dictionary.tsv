@@ -1,0 +1,7 @@
+order	pt	domain
+1	Nausea	primary_gi
+2	Vomiting	primary_gi
+3	Diarrhoea	primary_gi
+4	Constipation	primary_gi
+5	Dehydration	monitoring
+6	Acute kidney injury	monitoring

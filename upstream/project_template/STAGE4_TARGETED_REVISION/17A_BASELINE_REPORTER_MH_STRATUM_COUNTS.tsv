@@ -1,0 +1,433 @@
+population	estimation_plan	comparison	pt	reporter_category	first_receipt_quarter	sex	a	b	c	d	n_stratum	n_target_stratum	n_comparator_stratum	usable	event_informative	support_status
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	NAUSEA	consumer	Q2	all	25	64	139	668	896	89	807	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	NAUSEA	known_hcp	Q2	all	4	6	116	1385	1511	10	1501	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	NAUSEA	lawyer	Q2	all	0	0	2	8	10	0	10	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	NAUSEA	hp_unconfirmed	Q2	all	0	1	8	65	74	1	73	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	NAUSEA	other_unknown	Q2	all	154	490	1624	10939	13207	644	12563	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	NAUSEA	consumer	Q3	all	416	1447	632	5761	8256	1863	6393	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	NAUSEA	known_hcp	Q3	all	5	20	81	899	1005	25	980	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	NAUSEA	lawyer	Q3	all	0	0	1	15	16	0	16	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	NAUSEA	hp_unconfirmed	Q3	all	110	300	100	768	1278	410	868	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	NAUSEA	other_unknown	Q3	all	0	4	7	39	50	4	46	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	NAUSEA	consumer	Q2	all	25	64	139	668	896	89	807	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	NAUSEA	known_hcp	Q2	all	4	7	124	1450	1585	11	1574	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	NAUSEA	lawyer	Q2	all	0	0	2	8	10	0	10	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	NAUSEA	other_unknown	Q2	all	154	490	1624	10939	13207	644	12563	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	NAUSEA	consumer	Q3	all	416	1447	632	5761	8256	1863	6393	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	NAUSEA	known_hcp	Q3	all	115	320	181	1667	2283	435	1848	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	NAUSEA	lawyer	Q3	all	0	0	1	15	16	0	16	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	NAUSEA	other_unknown	Q3	all	0	4	7	39	50	4	46	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	VOMITING	consumer	Q2	all	12	77	105	702	896	89	807	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	VOMITING	known_hcp	Q2	all	3	7	104	1397	1511	10	1501	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	VOMITING	lawyer	Q2	all	0	0	2	8	10	0	10	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	VOMITING	hp_unconfirmed	Q2	all	0	1	8	65	74	1	73	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	VOMITING	other_unknown	Q2	all	65	579	952	11611	13207	644	12563	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	VOMITING	consumer	Q3	all	161	1702	368	6025	8256	1863	6393	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	VOMITING	known_hcp	Q3	all	3	22	75	905	1005	25	980	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	VOMITING	lawyer	Q3	all	0	0	1	15	16	0	16	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	VOMITING	hp_unconfirmed	Q3	all	37	373	82	786	1278	410	868	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	VOMITING	other_unknown	Q3	all	1	3	6	40	50	4	46	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	VOMITING	consumer	Q2	all	12	77	105	702	896	89	807	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	VOMITING	known_hcp	Q2	all	3	8	112	1462	1585	11	1574	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	VOMITING	lawyer	Q2	all	0	0	2	8	10	0	10	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	VOMITING	other_unknown	Q2	all	65	579	952	11611	13207	644	12563	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	VOMITING	consumer	Q3	all	161	1702	368	6025	8256	1863	6393	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	VOMITING	known_hcp	Q3	all	40	395	157	1691	2283	435	1848	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	VOMITING	lawyer	Q3	all	0	0	1	15	16	0	16	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	VOMITING	other_unknown	Q3	all	1	3	6	40	50	4	46	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DIARRHOEA	consumer	Q2	all	9	80	74	733	896	89	807	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DIARRHOEA	known_hcp	Q2	all	1	9	60	1441	1511	10	1501	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DIARRHOEA	lawyer	Q2	all	0	0	2	8	10	0	10	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DIARRHOEA	hp_unconfirmed	Q2	all	0	1	5	68	74	1	73	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DIARRHOEA	other_unknown	Q2	all	57	587	744	11819	13207	644	12563	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DIARRHOEA	consumer	Q3	all	118	1745	321	6072	8256	1863	6393	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DIARRHOEA	known_hcp	Q3	all	2	23	39	941	1005	25	980	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DIARRHOEA	lawyer	Q3	all	0	0	0	16	16	0	16	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DIARRHOEA	hp_unconfirmed	Q3	all	25	385	36	832	1278	410	868	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DIARRHOEA	other_unknown	Q3	all	0	4	4	42	50	4	46	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	consumer	Q2	all	9	80	74	733	896	89	807	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	known_hcp	Q2	all	1	10	65	1509	1585	11	1574	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	lawyer	Q2	all	0	0	2	8	10	0	10	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	other_unknown	Q2	all	57	587	744	11819	13207	644	12563	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	consumer	Q3	all	118	1745	321	6072	8256	1863	6393	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	known_hcp	Q3	all	27	408	75	1773	2283	435	1848	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	lawyer	Q3	all	0	0	0	16	16	0	16	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	other_unknown	Q3	all	0	4	4	42	50	4	46	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	CONSTIPATION	consumer	Q2	all	17	72	75	732	896	89	807	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	CONSTIPATION	known_hcp	Q2	all	0	10	41	1460	1511	10	1501	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	CONSTIPATION	lawyer	Q2	all	0	0	0	10	10	0	10	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	CONSTIPATION	hp_unconfirmed	Q2	all	0	1	4	69	74	1	73	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	CONSTIPATION	other_unknown	Q2	all	71	573	733	11830	13207	644	12563	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	CONSTIPATION	consumer	Q3	all	208	1655	307	6086	8256	1863	6393	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	CONSTIPATION	known_hcp	Q3	all	2	23	21	959	1005	25	980	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	CONSTIPATION	lawyer	Q3	all	0	0	1	15	16	0	16	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	CONSTIPATION	hp_unconfirmed	Q3	all	32	378	23	845	1278	410	868	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	CONSTIPATION	other_unknown	Q3	all	1	3	2	44	50	4	46	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	consumer	Q2	all	17	72	75	732	896	89	807	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	known_hcp	Q2	all	0	11	45	1529	1585	11	1574	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	lawyer	Q2	all	0	0	0	10	10	0	10	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	other_unknown	Q2	all	71	573	733	11830	13207	644	12563	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	consumer	Q3	all	208	1655	307	6086	8256	1863	6393	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	known_hcp	Q3	all	34	401	44	1804	2283	435	1848	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	lawyer	Q3	all	0	0	1	15	16	0	16	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	other_unknown	Q3	all	1	3	2	44	50	4	46	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DEHYDRATION	consumer	Q2	all	1	88	38	769	896	89	807	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DEHYDRATION	known_hcp	Q2	all	1	9	30	1471	1511	10	1501	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DEHYDRATION	lawyer	Q2	all	0	0	1	9	10	0	10	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DEHYDRATION	hp_unconfirmed	Q2	all	0	1	0	73	74	1	73	1	0	both_arm_no_events
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DEHYDRATION	other_unknown	Q2	all	3	641	140	12423	13207	644	12563	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DEHYDRATION	consumer	Q3	all	15	1848	81	6312	8256	1863	6393	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DEHYDRATION	known_hcp	Q3	all	1	24	28	952	1005	25	980	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DEHYDRATION	lawyer	Q3	all	0	0	0	16	16	0	16	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DEHYDRATION	hp_unconfirmed	Q3	all	1	409	14	854	1278	410	868	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	DEHYDRATION	other_unknown	Q3	all	0	4	3	43	50	4	46	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	consumer	Q2	all	1	88	38	769	896	89	807	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	known_hcp	Q2	all	1	10	30	1544	1585	11	1574	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	lawyer	Q2	all	0	0	1	9	10	0	10	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	other_unknown	Q2	all	3	641	140	12423	13207	644	12563	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	consumer	Q3	all	15	1848	81	6312	8256	1863	6393	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	known_hcp	Q3	all	2	433	42	1806	2283	435	1848	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	lawyer	Q3	all	0	0	0	16	16	0	16	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	other_unknown	Q3	all	0	4	3	43	50	4	46	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	89	9	798	896	89	807	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	10	14	1487	1511	10	1501	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	1	9	10	0	10	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	hp_unconfirmed	Q2	all	0	1	0	73	74	1	73	1	0	both_arm_no_events
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	644	24	12539	13207	644	12563	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1863	11	6382	8256	1863	6393	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	23	27	953	1005	25	980	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	0	16	16	0	16	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	hp_unconfirmed	Q3	all	0	410	6	862	1278	410	868	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	4	0	46	50	4	46	1	0	both_arm_no_events
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	89	9	798	896	89	807	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	11	14	1560	1585	11	1574	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	1	9	10	0	10	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	644	24	12539	13207	644	12563	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1863	11	6382	8256	1863	6393	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	433	33	1815	2283	435	1848	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	0	16	16	0	16	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	4	0	46	50	4	46	1	0	both_arm_no_events
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	NAUSEA	consumer	Q2	all	25	64	131	966	1186	89	1097	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	NAUSEA	known_hcp	Q2	all	4	6	67	1094	1171	10	1161	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	NAUSEA	lawyer	Q2	all	0	0	88	67	155	0	155	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	NAUSEA	hp_unconfirmed	Q2	all	0	1	4	36	41	1	40	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	NAUSEA	other_unknown	Q2	all	154	490	2358	13542	16544	644	15900	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	NAUSEA	consumer	Q3	all	414	1444	2117	13724	17699	1858	15841	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	NAUSEA	known_hcp	Q3	all	5	20	69	1080	1174	25	1149	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	NAUSEA	lawyer	Q3	all	0	0	58	88	146	0	146	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	NAUSEA	hp_unconfirmed	Q3	all	110	300	166	1068	1644	410	1234	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	NAUSEA	other_unknown	Q3	all	0	4	5	70	79	4	75	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	consumer	Q2	all	25	64	131	966	1186	89	1097	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	known_hcp	Q2	all	4	7	71	1130	1212	11	1201	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	lawyer	Q2	all	0	0	88	67	155	0	155	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	other_unknown	Q2	all	154	490	2358	13542	16544	644	15900	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	consumer	Q3	all	414	1444	2117	13724	17699	1858	15841	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	known_hcp	Q3	all	115	320	235	2148	2818	435	2383	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	lawyer	Q3	all	0	0	58	88	146	0	146	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	other_unknown	Q3	all	0	4	5	70	79	4	75	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	VOMITING	consumer	Q2	all	12	77	57	1040	1186	89	1097	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	VOMITING	known_hcp	Q2	all	3	7	74	1087	1171	10	1161	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	VOMITING	lawyer	Q2	all	0	0	92	63	155	0	155	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	VOMITING	hp_unconfirmed	Q2	all	0	1	7	33	41	1	40	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	VOMITING	other_unknown	Q2	all	65	579	1059	14841	16544	644	15900	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	VOMITING	consumer	Q3	all	161	1697	771	15070	17699	1858	15841	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	VOMITING	known_hcp	Q3	all	3	22	80	1069	1174	25	1149	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	VOMITING	lawyer	Q3	all	0	0	54	92	146	0	146	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	VOMITING	hp_unconfirmed	Q3	all	37	373	100	1134	1644	410	1234	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	VOMITING	other_unknown	Q3	all	1	3	2	73	79	4	75	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	VOMITING	consumer	Q2	all	12	77	57	1040	1186	89	1097	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	VOMITING	known_hcp	Q2	all	3	8	81	1120	1212	11	1201	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	VOMITING	lawyer	Q2	all	0	0	92	63	155	0	155	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	VOMITING	other_unknown	Q2	all	65	579	1059	14841	16544	644	15900	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	VOMITING	consumer	Q3	all	161	1697	771	15070	17699	1858	15841	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	VOMITING	known_hcp	Q3	all	40	395	180	2203	2818	435	2383	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	VOMITING	lawyer	Q3	all	0	0	54	92	146	0	146	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	VOMITING	other_unknown	Q3	all	1	3	2	73	79	4	75	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DIARRHOEA	consumer	Q2	all	9	80	84	1013	1186	89	1097	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DIARRHOEA	known_hcp	Q2	all	1	9	61	1100	1171	10	1161	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DIARRHOEA	lawyer	Q2	all	0	0	47	108	155	0	155	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DIARRHOEA	hp_unconfirmed	Q2	all	0	1	1	39	41	1	40	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DIARRHOEA	other_unknown	Q2	all	57	587	1388	14512	16544	644	15900	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DIARRHOEA	consumer	Q3	all	118	1740	1008	14833	17699	1858	15841	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DIARRHOEA	known_hcp	Q3	all	2	23	53	1096	1174	25	1149	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DIARRHOEA	lawyer	Q3	all	0	0	21	125	146	0	146	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DIARRHOEA	hp_unconfirmed	Q3	all	25	385	77	1157	1644	410	1234	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DIARRHOEA	other_unknown	Q3	all	0	4	2	73	79	4	75	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	consumer	Q2	all	9	80	84	1013	1186	89	1097	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	known_hcp	Q2	all	1	10	62	1139	1212	11	1201	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	lawyer	Q2	all	0	0	47	108	155	0	155	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	other_unknown	Q2	all	57	587	1388	14512	16544	644	15900	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	consumer	Q3	all	118	1740	1008	14833	17699	1858	15841	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	known_hcp	Q3	all	27	408	130	2253	2818	435	2383	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	lawyer	Q3	all	0	0	21	125	146	0	146	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	other_unknown	Q3	all	0	4	2	73	79	4	75	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	CONSTIPATION	consumer	Q2	all	17	72	77	1020	1186	89	1097	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	CONSTIPATION	known_hcp	Q2	all	0	10	17	1144	1171	10	1161	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	CONSTIPATION	lawyer	Q2	all	0	0	53	102	155	0	155	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	CONSTIPATION	hp_unconfirmed	Q2	all	0	1	5	35	41	1	40	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	CONSTIPATION	other_unknown	Q2	all	71	573	1029	14871	16544	644	15900	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	CONSTIPATION	consumer	Q3	all	208	1650	919	14922	17699	1858	15841	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	CONSTIPATION	known_hcp	Q3	all	2	23	21	1128	1174	25	1149	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	CONSTIPATION	lawyer	Q3	all	0	0	33	113	146	0	146	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	CONSTIPATION	hp_unconfirmed	Q3	all	32	378	45	1189	1644	410	1234	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	CONSTIPATION	other_unknown	Q3	all	1	3	0	75	79	4	75	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	consumer	Q2	all	17	72	77	1020	1186	89	1097	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	known_hcp	Q2	all	0	11	22	1179	1212	11	1201	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	lawyer	Q2	all	0	0	53	102	155	0	155	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	other_unknown	Q2	all	71	573	1029	14871	16544	644	15900	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	consumer	Q3	all	208	1650	919	14922	17699	1858	15841	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	known_hcp	Q3	all	34	401	66	2317	2818	435	2383	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	lawyer	Q3	all	0	0	33	113	146	0	146	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	other_unknown	Q3	all	1	3	0	75	79	4	75	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DEHYDRATION	consumer	Q2	all	1	88	22	1075	1186	89	1097	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DEHYDRATION	known_hcp	Q2	all	1	9	27	1134	1171	10	1161	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DEHYDRATION	lawyer	Q2	all	0	0	13	142	155	0	155	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DEHYDRATION	hp_unconfirmed	Q2	all	0	1	1	39	41	1	40	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DEHYDRATION	other_unknown	Q2	all	3	641	221	15679	16544	644	15900	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DEHYDRATION	consumer	Q3	all	15	1843	169	15672	17699	1858	15841	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DEHYDRATION	known_hcp	Q3	all	1	24	25	1124	1174	25	1149	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DEHYDRATION	lawyer	Q3	all	0	0	5	141	146	0	146	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DEHYDRATION	hp_unconfirmed	Q3	all	1	409	17	1217	1644	410	1234	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	DEHYDRATION	other_unknown	Q3	all	0	4	1	74	79	4	75	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	consumer	Q2	all	1	88	22	1075	1186	89	1097	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	known_hcp	Q2	all	1	10	28	1173	1212	11	1201	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	lawyer	Q2	all	0	0	13	142	155	0	155	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	other_unknown	Q2	all	3	641	221	15679	16544	644	15900	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	consumer	Q3	all	15	1843	169	15672	17699	1858	15841	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	known_hcp	Q3	all	2	433	42	2341	2818	435	2383	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	lawyer	Q3	all	0	0	5	141	146	0	146	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	other_unknown	Q3	all	0	4	1	74	79	4	75	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	89	1	1096	1186	89	1097	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	10	17	1144	1171	10	1161	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	0	155	155	0	155	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	hp_unconfirmed	Q2	all	0	1	3	37	41	1	40	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	644	11	15889	16544	644	15900	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1858	7	15834	17699	1858	15841	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	23	18	1131	1174	25	1149	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	2	144	146	0	146	0	0	empty_target_arm
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	hp_unconfirmed	Q3	all	0	410	8	1226	1644	410	1234	1	1	event_informative
+original_spontaneous_ps	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	4	1	74	79	4	75	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	89	1	1096	1186	89	1097	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	11	20	1181	1212	11	1201	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	0	155	155	0	155	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	644	11	15889	16544	644	15900	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1858	7	15834	17699	1858	15841	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	433	26	2357	2818	435	2383	1	1	event_informative
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	2	144	146	0	146	0	0	empty_target_arm
+original_spontaneous_ps	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	4	1	74	79	4	75	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	NAUSEA	consumer	Q2	all	23	55	69	294	441	78	363	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	NAUSEA	known_hcp	Q2	all	3	4	37	320	364	7	357	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	NAUSEA	lawyer	Q2	all	0	0	1	4	5	0	5	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	NAUSEA	hp_unconfirmed	Q2	all	0	1	4	26	31	1	30	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	NAUSEA	other_unknown	Q2	all	121	387	686	3671	4865	508	4357	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	NAUSEA	consumer	Q3	all	338	1072	284	1888	3582	1410	2172	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	NAUSEA	known_hcp	Q3	all	4	8	28	205	245	12	233	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	NAUSEA	lawyer	Q3	all	0	0	1	6	7	0	7	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	NAUSEA	hp_unconfirmed	Q3	all	85	221	22	126	454	306	148	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	NAUSEA	other_unknown	Q3	all	0	0	1	7	8	0	8	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	NAUSEA	consumer	Q2	all	23	55	69	294	441	78	363	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	NAUSEA	known_hcp	Q2	all	3	5	41	346	395	8	387	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	NAUSEA	lawyer	Q2	all	0	0	1	4	5	0	5	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	NAUSEA	other_unknown	Q2	all	121	387	686	3671	4865	508	4357	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	NAUSEA	consumer	Q3	all	338	1072	284	1888	3582	1410	2172	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	NAUSEA	known_hcp	Q3	all	89	229	50	331	699	318	381	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	NAUSEA	lawyer	Q3	all	0	0	1	6	7	0	7	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	NAUSEA	other_unknown	Q3	all	0	0	1	7	8	0	8	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	VOMITING	consumer	Q2	all	10	68	52	311	441	78	363	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	VOMITING	known_hcp	Q2	all	2	5	29	328	364	7	357	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	VOMITING	lawyer	Q2	all	0	0	1	4	5	0	5	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	VOMITING	hp_unconfirmed	Q2	all	0	1	3	27	31	1	30	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	VOMITING	other_unknown	Q2	all	53	455	384	3973	4865	508	4357	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	VOMITING	consumer	Q3	all	130	1280	157	2015	3582	1410	2172	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	VOMITING	known_hcp	Q3	all	2	10	27	206	245	12	233	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	VOMITING	lawyer	Q3	all	0	0	1	6	7	0	7	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	VOMITING	hp_unconfirmed	Q3	all	28	278	29	119	454	306	148	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	VOMITING	other_unknown	Q3	all	0	0	2	6	8	0	8	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	VOMITING	consumer	Q2	all	10	68	52	311	441	78	363	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	VOMITING	known_hcp	Q2	all	2	6	32	355	395	8	387	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	VOMITING	lawyer	Q2	all	0	0	1	4	5	0	5	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	VOMITING	other_unknown	Q2	all	53	455	384	3973	4865	508	4357	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	VOMITING	consumer	Q3	all	130	1280	157	2015	3582	1410	2172	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	VOMITING	known_hcp	Q3	all	30	288	56	325	699	318	381	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	VOMITING	lawyer	Q3	all	0	0	1	6	7	0	7	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	VOMITING	other_unknown	Q3	all	0	0	2	6	8	0	8	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	DIARRHOEA	consumer	Q2	all	8	70	39	324	441	78	363	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	DIARRHOEA	known_hcp	Q2	all	0	7	12	345	364	7	357	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	DIARRHOEA	lawyer	Q2	all	0	0	1	4	5	0	5	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	DIARRHOEA	hp_unconfirmed	Q2	all	0	1	1	29	31	1	30	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	DIARRHOEA	other_unknown	Q2	all	48	460	256	4101	4865	508	4357	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	DIARRHOEA	consumer	Q3	all	92	1318	124	2048	3582	1410	2172	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	DIARRHOEA	known_hcp	Q3	all	1	11	11	222	245	12	233	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	DIARRHOEA	lawyer	Q3	all	0	0	0	7	7	0	7	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	DIARRHOEA	hp_unconfirmed	Q3	all	17	289	7	141	454	306	148	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	DIARRHOEA	other_unknown	Q3	all	0	0	2	6	8	0	8	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	consumer	Q2	all	8	70	39	324	441	78	363	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	known_hcp	Q2	all	0	8	13	374	395	8	387	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	lawyer	Q2	all	0	0	1	4	5	0	5	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	other_unknown	Q2	all	48	460	256	4101	4865	508	4357	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	consumer	Q3	all	92	1318	124	2048	3582	1410	2172	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	known_hcp	Q3	all	18	300	18	363	699	318	381	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	lawyer	Q3	all	0	0	0	7	7	0	7	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	DIARRHOEA	other_unknown	Q3	all	0	0	2	6	8	0	8	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	CONSTIPATION	consumer	Q2	all	14	64	41	322	441	78	363	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	CONSTIPATION	known_hcp	Q2	all	0	7	15	342	364	7	357	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	CONSTIPATION	lawyer	Q2	all	0	0	0	5	5	0	5	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	CONSTIPATION	hp_unconfirmed	Q2	all	0	1	3	27	31	1	30	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	CONSTIPATION	other_unknown	Q2	all	62	446	301	4056	4865	508	4357	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	CONSTIPATION	consumer	Q3	all	168	1242	138	2034	3582	1410	2172	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	CONSTIPATION	known_hcp	Q3	all	2	10	7	226	245	12	233	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	CONSTIPATION	lawyer	Q3	all	0	0	0	7	7	0	7	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	CONSTIPATION	hp_unconfirmed	Q3	all	26	280	7	141	454	306	148	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	CONSTIPATION	other_unknown	Q3	all	0	0	0	8	8	0	8	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	consumer	Q2	all	14	64	41	322	441	78	363	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	known_hcp	Q2	all	0	8	18	369	395	8	387	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	lawyer	Q2	all	0	0	0	5	5	0	5	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	other_unknown	Q2	all	62	446	301	4056	4865	508	4357	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	consumer	Q3	all	168	1242	138	2034	3582	1410	2172	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	known_hcp	Q3	all	28	290	14	367	699	318	381	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	lawyer	Q3	all	0	0	0	7	7	0	7	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	CONSTIPATION	other_unknown	Q3	all	0	0	0	8	8	0	8	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	DEHYDRATION	consumer	Q2	all	1	77	16	347	441	78	363	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	DEHYDRATION	known_hcp	Q2	all	1	6	11	346	364	7	357	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	DEHYDRATION	lawyer	Q2	all	0	0	0	5	5	0	5	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	DEHYDRATION	hp_unconfirmed	Q2	all	0	1	0	30	31	1	30	1	0	both_arm_no_events
+weight_management	frozen_reporter_quarter	semaglutide	DEHYDRATION	other_unknown	Q2	all	2	506	75	4282	4865	508	4357	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	DEHYDRATION	consumer	Q3	all	12	1398	35	2137	3582	1410	2172	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	DEHYDRATION	known_hcp	Q3	all	0	12	9	224	245	12	233	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	DEHYDRATION	lawyer	Q3	all	0	0	0	7	7	0	7	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	DEHYDRATION	hp_unconfirmed	Q3	all	1	305	0	148	454	306	148	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	DEHYDRATION	other_unknown	Q3	all	0	0	2	6	8	0	8	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	consumer	Q2	all	1	77	16	347	441	78	363	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	known_hcp	Q2	all	1	7	11	376	395	8	387	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	lawyer	Q2	all	0	0	0	5	5	0	5	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	other_unknown	Q2	all	2	506	75	4282	4865	508	4357	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	consumer	Q3	all	12	1398	35	2137	3582	1410	2172	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	known_hcp	Q3	all	1	317	9	372	699	318	381	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	lawyer	Q3	all	0	0	0	7	7	0	7	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	DEHYDRATION	other_unknown	Q3	all	0	0	2	6	8	0	8	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	78	2	361	441	78	363	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	7	3	354	364	7	357	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	0	5	5	0	5	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	hp_unconfirmed	Q2	all	0	1	0	30	31	1	30	1	0	both_arm_no_events
+weight_management	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	508	4	4353	4865	508	4357	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1410	1	2171	3582	1410	2172	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	10	8	225	245	12	233	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	0	7	7	0	7	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	hp_unconfirmed	Q3	all	0	306	2	146	454	306	148	1	1	event_informative
+weight_management	frozen_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	0	0	8	8	0	8	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	78	2	361	441	78	363	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	8	3	384	395	8	387	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	0	5	5	0	5	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	508	4	4353	4865	508	4357	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1410	1	2171	3582	1410	2172	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	316	10	371	699	318	381	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	0	7	7	0	7	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	semaglutide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	0	0	8	8	0	8	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	NAUSEA	consumer	Q2	all	23	55	109	326	513	78	435	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	NAUSEA	known_hcp	Q2	all	3	4	40	402	449	7	442	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	NAUSEA	lawyer	Q2	all	0	0	19	10	29	0	29	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	NAUSEA	hp_unconfirmed	Q2	all	0	1	1	21	23	1	22	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	NAUSEA	other_unknown	Q2	all	121	387	1637	6726	8871	508	8363	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	NAUSEA	consumer	Q3	all	336	1072	1574	7648	10630	1408	9222	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	NAUSEA	known_hcp	Q3	all	4	8	26	410	448	12	436	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	NAUSEA	lawyer	Q3	all	0	0	8	5	13	0	13	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	NAUSEA	hp_unconfirmed	Q3	all	85	221	80	405	791	306	485	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	NAUSEA	other_unknown	Q3	all	0	0	1	10	11	0	11	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	consumer	Q2	all	23	55	109	326	513	78	435	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	known_hcp	Q2	all	3	5	41	423	472	8	464	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	lawyer	Q2	all	0	0	19	10	29	0	29	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	other_unknown	Q2	all	121	387	1637	6726	8871	508	8363	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	consumer	Q3	all	336	1072	1574	7648	10630	1408	9222	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	known_hcp	Q3	all	89	229	106	815	1239	318	921	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	lawyer	Q3	all	0	0	8	5	13	0	13	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	NAUSEA	other_unknown	Q3	all	0	0	1	10	11	0	11	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	VOMITING	consumer	Q2	all	10	68	40	395	513	78	435	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	VOMITING	known_hcp	Q2	all	2	5	44	398	449	7	442	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	VOMITING	lawyer	Q2	all	0	0	20	9	29	0	29	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	VOMITING	hp_unconfirmed	Q2	all	0	1	4	18	23	1	22	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	VOMITING	other_unknown	Q2	all	53	455	732	7631	8871	508	8363	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	VOMITING	consumer	Q3	all	130	1278	546	8676	10630	1408	9222	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	VOMITING	known_hcp	Q3	all	2	10	36	400	448	12	436	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	VOMITING	lawyer	Q3	all	0	0	8	5	13	0	13	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	VOMITING	hp_unconfirmed	Q3	all	28	278	48	437	791	306	485	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	VOMITING	other_unknown	Q3	all	0	0	0	11	11	0	11	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	VOMITING	consumer	Q2	all	10	68	40	395	513	78	435	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	VOMITING	known_hcp	Q2	all	2	6	48	416	472	8	464	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	VOMITING	lawyer	Q2	all	0	0	20	9	29	0	29	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	VOMITING	other_unknown	Q2	all	53	455	732	7631	8871	508	8363	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	VOMITING	consumer	Q3	all	130	1278	546	8676	10630	1408	9222	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	VOMITING	known_hcp	Q3	all	30	288	84	837	1239	318	921	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	VOMITING	lawyer	Q3	all	0	0	8	5	13	0	13	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	VOMITING	other_unknown	Q3	all	0	0	0	11	11	0	11	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	DIARRHOEA	consumer	Q2	all	8	70	60	375	513	78	435	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	DIARRHOEA	known_hcp	Q2	all	0	7	33	409	449	7	442	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	DIARRHOEA	lawyer	Q2	all	0	0	7	22	29	0	29	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	DIARRHOEA	hp_unconfirmed	Q2	all	0	1	0	22	23	1	22	1	0	both_arm_no_events
+weight_management	frozen_reporter_quarter	tirzepatide	DIARRHOEA	other_unknown	Q2	all	48	460	913	7450	8871	508	8363	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	DIARRHOEA	consumer	Q3	all	92	1316	702	8520	10630	1408	9222	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	DIARRHOEA	known_hcp	Q3	all	1	11	21	415	448	12	436	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	DIARRHOEA	lawyer	Q3	all	0	0	2	11	13	0	13	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	DIARRHOEA	hp_unconfirmed	Q3	all	17	289	37	448	791	306	485	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	DIARRHOEA	other_unknown	Q3	all	0	0	1	10	11	0	11	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	consumer	Q2	all	8	70	60	375	513	78	435	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	known_hcp	Q2	all	0	8	33	431	472	8	464	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	lawyer	Q2	all	0	0	7	22	29	0	29	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	other_unknown	Q2	all	48	460	913	7450	8871	508	8363	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	consumer	Q3	all	92	1316	702	8520	10630	1408	9222	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	known_hcp	Q3	all	18	300	58	863	1239	318	921	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	lawyer	Q3	all	0	0	2	11	13	0	13	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DIARRHOEA	other_unknown	Q3	all	0	0	1	10	11	0	11	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	CONSTIPATION	consumer	Q2	all	14	64	64	371	513	78	435	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	CONSTIPATION	known_hcp	Q2	all	0	7	8	434	449	7	442	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	CONSTIPATION	lawyer	Q2	all	0	0	12	17	29	0	29	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	CONSTIPATION	hp_unconfirmed	Q2	all	0	1	3	19	23	1	22	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	CONSTIPATION	other_unknown	Q2	all	62	446	706	7657	8871	508	8363	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	CONSTIPATION	consumer	Q3	all	168	1240	666	8556	10630	1408	9222	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	CONSTIPATION	known_hcp	Q3	all	2	10	8	428	448	12	436	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	CONSTIPATION	lawyer	Q3	all	0	0	4	9	13	0	13	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	CONSTIPATION	hp_unconfirmed	Q3	all	26	280	20	465	791	306	485	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	CONSTIPATION	other_unknown	Q3	all	0	0	0	11	11	0	11	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	consumer	Q2	all	14	64	64	371	513	78	435	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	known_hcp	Q2	all	0	8	11	453	472	8	464	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	lawyer	Q2	all	0	0	12	17	29	0	29	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	other_unknown	Q2	all	62	446	706	7657	8871	508	8363	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	consumer	Q3	all	168	1240	666	8556	10630	1408	9222	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	known_hcp	Q3	all	28	290	28	893	1239	318	921	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	lawyer	Q3	all	0	0	4	9	13	0	13	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	CONSTIPATION	other_unknown	Q3	all	0	0	0	11	11	0	11	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	DEHYDRATION	consumer	Q2	all	1	77	13	422	513	78	435	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	DEHYDRATION	known_hcp	Q2	all	1	6	11	431	449	7	442	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	DEHYDRATION	lawyer	Q2	all	0	0	1	28	29	0	29	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	DEHYDRATION	hp_unconfirmed	Q2	all	0	1	0	22	23	1	22	1	0	both_arm_no_events
+weight_management	frozen_reporter_quarter	tirzepatide	DEHYDRATION	other_unknown	Q2	all	2	506	147	8216	8871	508	8363	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	DEHYDRATION	consumer	Q3	all	12	1396	119	9103	10630	1408	9222	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	DEHYDRATION	known_hcp	Q3	all	0	12	11	425	448	12	436	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	DEHYDRATION	lawyer	Q3	all	0	0	1	12	13	0	13	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	DEHYDRATION	hp_unconfirmed	Q3	all	1	305	5	480	791	306	485	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	DEHYDRATION	other_unknown	Q3	all	0	0	1	10	11	0	11	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	consumer	Q2	all	1	77	13	422	513	78	435	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	known_hcp	Q2	all	1	7	11	453	472	8	464	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	lawyer	Q2	all	0	0	1	28	29	0	29	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	other_unknown	Q2	all	2	506	147	8216	8871	508	8363	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	consumer	Q3	all	12	1396	119	9103	10630	1408	9222	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	known_hcp	Q3	all	1	317	16	905	1239	318	921	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	lawyer	Q3	all	0	0	1	12	13	0	13	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	DEHYDRATION	other_unknown	Q3	all	0	0	1	10	11	0	11	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	78	1	434	513	78	435	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	7	8	434	449	7	442	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	0	29	29	0	29	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	hp_unconfirmed	Q2	all	0	1	2	20	23	1	22	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	508	3	8360	8871	508	8363	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1408	3	9219	10630	1408	9222	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	10	5	431	448	12	436	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	1	12	13	0	13	0	0	empty_target_arm
+weight_management	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	hp_unconfirmed	Q3	all	0	306	4	481	791	306	485	1	1	event_informative
+weight_management	frozen_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	0	1	10	11	0	11	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	consumer	Q2	all	0	78	1	434	513	78	435	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	known_hcp	Q2	all	0	8	10	454	472	8	464	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	lawyer	Q2	all	0	0	0	29	29	0	29	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	other_unknown	Q2	all	0	508	3	8360	8871	508	8363	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	consumer	Q3	all	0	1408	3	9219	10630	1408	9222	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	known_hcp	Q3	all	2	316	9	912	1239	318	921	1	1	event_informative
+weight_management	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	lawyer	Q3	all	0	0	1	12	13	0	13	0	0	empty_target_arm
+weight_management	HP_corrected_reporter_quarter	tirzepatide	ACUTE KIDNEY INJURY	other_unknown	Q3	all	0	0	1	10	11	0	11	0	0	empty_target_arm

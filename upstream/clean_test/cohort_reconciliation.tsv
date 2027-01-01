@@ -1,0 +1,97 @@
+analysis	comparator	event	cell_rows	support_fields	max_abs_error	check
+original_spontaneous_ps	semaglutide	NAUSEA	8	15	0.0	PASS
+original_spontaneous_ps	semaglutide	VOMITING	8	15	0.0	PASS
+original_spontaneous_ps	semaglutide	DIARRHOEA	8	15	0.0	PASS
+original_spontaneous_ps	semaglutide	CONSTIPATION	8	15	0.0	PASS
+original_spontaneous_ps	semaglutide	DEHYDRATION	8	15	0.0	PASS
+original_spontaneous_ps	semaglutide	ACUTE KIDNEY INJURY	8	15	0.0	PASS
+original_spontaneous_ps	tirzepatide	NAUSEA	8	15	0.0	PASS
+original_spontaneous_ps	tirzepatide	VOMITING	8	15	0.0	PASS
+original_spontaneous_ps	tirzepatide	DIARRHOEA	8	15	0.0	PASS
+original_spontaneous_ps	tirzepatide	CONSTIPATION	8	15	0.0	PASS
+original_spontaneous_ps	tirzepatide	DEHYDRATION	8	15	0.0	PASS
+original_spontaneous_ps	tirzepatide	ACUTE KIDNEY INJURY	8	15	0.0	PASS
+weight_management	semaglutide	NAUSEA	8	15	0.0	PASS
+weight_management	semaglutide	VOMITING	8	15	0.0	PASS
+weight_management	semaglutide	DIARRHOEA	8	15	0.0	PASS
+weight_management	semaglutide	CONSTIPATION	8	15	0.0	PASS
+weight_management	semaglutide	DEHYDRATION	8	15	0.0	PASS
+weight_management	semaglutide	ACUTE KIDNEY INJURY	8	15	0.0	PASS
+weight_management	tirzepatide	NAUSEA	8	15	0.0	PASS
+weight_management	tirzepatide	VOMITING	8	15	0.0	PASS
+weight_management	tirzepatide	DIARRHOEA	8	15	0.0	PASS
+weight_management	tirzepatide	CONSTIPATION	8	15	0.0	PASS
+weight_management	tirzepatide	DEHYDRATION	8	15	0.0	PASS
+weight_management	tirzepatide	ACUTE KIDNEY INJURY	8	15	0.0	PASS
+US_ALL_SEMA	semaglutide	NAUSEA	8	15	0.0	PASS
+US_ALL_SEMA	semaglutide	VOMITING	8	15	0.0	PASS
+US_ALL_SEMA	semaglutide	DIARRHOEA	8	15	0.0	PASS
+US_ALL_SEMA	semaglutide	CONSTIPATION	8	15	0.0	PASS
+US_ALL_SEMA	semaglutide	DEHYDRATION	8	15	0.0	PASS
+US_ALL_SEMA	semaglutide	ACUTE KIDNEY INJURY	8	15	0.0	PASS
+US_ALL_TIRZ	tirzepatide	NAUSEA	8	15	0.0	PASS
+US_ALL_TIRZ	tirzepatide	VOMITING	8	15	0.0	PASS
+US_ALL_TIRZ	tirzepatide	DIARRHOEA	8	15	0.0	PASS
+US_ALL_TIRZ	tirzepatide	CONSTIPATION	8	15	0.0	PASS
+US_ALL_TIRZ	tirzepatide	DEHYDRATION	8	15	0.0	PASS
+US_ALL_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	8	15	0.0	PASS
+ROUTE_ALL_ORAL	semaglutide	NAUSEA	8	15	0.0	PASS
+ROUTE_ALL_ORAL	semaglutide	VOMITING	8	15	0.0	PASS
+ROUTE_ALL_ORAL	semaglutide	DIARRHOEA	8	15	0.0	PASS
+ROUTE_ALL_ORAL	semaglutide	CONSTIPATION	8	15	0.0	PASS
+ROUTE_ALL_ORAL	semaglutide	DEHYDRATION	8	15	0.0	PASS
+ROUTE_ALL_ORAL	semaglutide	ACUTE KIDNEY INJURY	8	15	0.0	PASS
+ROUTE_ALL_INJECTABLE	semaglutide	NAUSEA	8	15	0.0	PASS
+ROUTE_ALL_INJECTABLE	semaglutide	VOMITING	8	15	0.0	PASS
+ROUTE_ALL_INJECTABLE	semaglutide	DIARRHOEA	8	15	0.0	PASS
+ROUTE_ALL_INJECTABLE	semaglutide	CONSTIPATION	8	15	0.0	PASS
+ROUTE_ALL_INJECTABLE	semaglutide	DEHYDRATION	8	15	0.0	PASS
+ROUTE_ALL_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	8	15	0.0	PASS
+US_WM_SEMA	semaglutide	NAUSEA	8	15	0.0	PASS
+US_WM_SEMA	semaglutide	VOMITING	8	15	0.0	PASS
+US_WM_SEMA	semaglutide	DIARRHOEA	8	15	0.0	PASS
+US_WM_SEMA	semaglutide	CONSTIPATION	8	15	0.0	PASS
+US_WM_SEMA	semaglutide	DEHYDRATION	8	15	0.0	PASS
+US_WM_SEMA	semaglutide	ACUTE KIDNEY INJURY	8	15	0.0	PASS
+US_WM_TIRZ	tirzepatide	NAUSEA	8	15	0.0	PASS
+US_WM_TIRZ	tirzepatide	VOMITING	8	15	0.0	PASS
+US_WM_TIRZ	tirzepatide	DIARRHOEA	8	15	0.0	PASS
+US_WM_TIRZ	tirzepatide	CONSTIPATION	8	15	0.0	PASS
+US_WM_TIRZ	tirzepatide	DEHYDRATION	8	15	0.0	PASS
+US_WM_TIRZ	tirzepatide	ACUTE KIDNEY INJURY	8	15	0.0	PASS
+ROUTE_WM_ORAL	semaglutide	NAUSEA	8	15	0.0	PASS
+ROUTE_WM_ORAL	semaglutide	VOMITING	8	15	0.0	PASS
+ROUTE_WM_ORAL	semaglutide	DIARRHOEA	8	15	0.0	PASS
+ROUTE_WM_ORAL	semaglutide	CONSTIPATION	8	15	0.0	PASS
+ROUTE_WM_ORAL	semaglutide	DEHYDRATION	8	15	0.0	PASS
+ROUTE_WM_ORAL	semaglutide	ACUTE KIDNEY INJURY	8	15	0.0	PASS
+ROUTE_WM_INJECTABLE	semaglutide	NAUSEA	8	15	0.0	PASS
+ROUTE_WM_INJECTABLE	semaglutide	VOMITING	8	15	0.0	PASS
+ROUTE_WM_INJECTABLE	semaglutide	DIARRHOEA	8	15	0.0	PASS
+ROUTE_WM_INJECTABLE	semaglutide	CONSTIPATION	8	15	0.0	PASS
+ROUTE_WM_INJECTABLE	semaglutide	DEHYDRATION	8	15	0.0	PASS
+ROUTE_WM_INJECTABLE	semaglutide	ACUTE KIDNEY INJURY	8	15	0.0	PASS
+2026-04-30	semaglutide	NAUSEA	8	15	0.0	PASS
+2026-04-30	semaglutide	CONSTIPATION	8	15	0.0	PASS
+2026-04-30	tirzepatide	NAUSEA	8	15	0.0	PASS
+2026-04-30	tirzepatide	CONSTIPATION	8	15	0.0	PASS
+2026-05-31	semaglutide	NAUSEA	8	15	0.0	PASS
+2026-05-31	semaglutide	CONSTIPATION	8	15	0.0	PASS
+2026-05-31	tirzepatide	NAUSEA	8	15	0.0	PASS
+2026-05-31	tirzepatide	CONSTIPATION	8	15	0.0	PASS
+2026-06-30	semaglutide	NAUSEA	8	15	0.0	PASS
+2026-06-30	semaglutide	CONSTIPATION	8	15	0.0	PASS
+2026-06-30	tirzepatide	NAUSEA	8	15	0.0	PASS
+2026-06-30	tirzepatide	CONSTIPATION	8	15	0.0	PASS
+2026-07-31	semaglutide	NAUSEA	8	15	0.0	PASS
+2026-07-31	semaglutide	CONSTIPATION	8	15	0.0	PASS
+2026-07-31	tirzepatide	NAUSEA	8	15	0.0	PASS
+2026-07-31	tirzepatide	CONSTIPATION	8	15	0.0	PASS
+2026-08-31	semaglutide	NAUSEA	8	15	0.0	PASS
+2026-08-31	semaglutide	CONSTIPATION	8	15	0.0	PASS
+2026-08-31	tirzepatide	NAUSEA	8	15	0.0	PASS
+2026-08-31	tirzepatide	CONSTIPATION	8	15	0.0	PASS
+2026-09-30	semaglutide	NAUSEA	8	15	0.0	PASS
+2026-09-30	semaglutide	CONSTIPATION	8	15	0.0	PASS
+2026-09-30	tirzepatide	NAUSEA	8	15	0.0	PASS
+2026-09-30	tirzepatide	CONSTIPATION	8	15	0.0	PASS

@@ -1,0 +1,5 @@
+run_utc	relative_path	status	bytes	sha256	source_url	note
+2026-11-18T04:01:37Z	data/raw/ascii/faers_ascii_2026q2.zip	DOWNLOADED_VALIDATED	63223614	90213500721ecaf976ee45d8ad04aa2dbb80861d93c87fef67ccaf515919bf2a	https://fis.fda.gov/content/Exports/faers_ascii_2026q2.zip	HTTPS transfer and integrity checks passed.
+2026-11-18T04:01:37Z	data/raw/ascii/faers_ascii_2026q3.zip	DOWNLOADED_VALIDATED	62624514	8e08c7280389f3b18497646f267c0d1c74127cc19e0e2922be4808ef700b9d33	https://fis.fda.gov/content/Exports/faers_ascii_2026q3.zip	HTTPS transfer and integrity checks passed.
+2026-11-18T04:01:37Z	data/raw/xml/faers_xml_2026q2.zip	DOWNLOADED_VALIDATED	107655590	9ae78a46300d1e2c34b5529ddac33244b53ff784cd8a0ef8899ac7fbc1e24225	https://fis.fda.gov/content/Exports/faers_xml_2026q2.zip	HTTPS transfer and integrity checks passed.
+2026-11-18T04:01:37Z	data/raw/xml/faers_xml_2026q3.zip	DOWNLOADED_VALIDATED	106876987	657e14c6309ddc837a28d4b4225eb550bf28ed9ad452246a85cfefb2193df08e	https://fis.fda.gov/content/Exports/faers_xml_2026q3.zip	HTTPS transfer and integrity checks passed.

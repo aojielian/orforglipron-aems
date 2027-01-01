@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174mm" height="176.7402mm" viewBox="0 0 1270 1290">
+<title>Reporter categories and missing occupation codes</title>
+<desc>Within each comparison, paired bars show original and XML-supplemented reporter categories. The table separates first receipt from the archive containing the retained version.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g id="Fig_S8_a">
+<text x="16" y="39" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#006C70" style="font-variant-numeric:tabular-nums">a</text>
+<text x="50" y="39" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Reporter categories by quarter of first FDA receipt</text>
+<line x1="16" y1="56" x2="1254" y2="56" stroke="#162F44" stroke-width="2"/>
+<text x="16" y="91" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#466073" style="font-variant-numeric:tabular-nums">Each bar represents 100% of reports in that row. Counts below the bars follow the category order.</text>
+<text x="441.0" y="136" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">Original classification</text>
+<line x1="240" y1="149" x2="642" y2="149" stroke="#D6E1E6" stroke-width="1.4"/>
+<rect x="240.000000" y="166" width="16.000000" height="16" fill="#254860"/>
+<text x="262" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Consumer</text>
+<rect x="379.000000" y="166" width="16.000000" height="16" fill="#81ACBB"/>
+<text x="401" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">HCP</text>
+<rect x="460.000000" y="166" width="16.000000" height="16" fill="#A04B18"/>
+<text x="482" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Lawyer</text>
+<rect x="563.000000" y="166" width="16.000000" height="16" fill="#E1E9ED"/>
+<text x="585" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Other</text>
+<text x="871.0" y="136" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">With XML supplementation</text>
+<line x1="670" y1="149" x2="1072" y2="149" stroke="#D6E1E6" stroke-width="1.4"/>
+<rect x="670.000000" y="166" width="16.000000" height="16" fill="#254860"/>
+<text x="692" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Consumer</text>
+<rect x="809.000000" y="166" width="16.000000" height="16" fill="#81ACBB"/>
+<text x="831" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">HCP</text>
+<rect x="890.000000" y="166" width="16.000000" height="16" fill="#A04B18"/>
+<text x="912" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Lawyer</text>
+<rect x="993.000000" y="166" width="16.000000" height="16" fill="#E1E9ED"/>
+<text x="1015" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Other</text>
+<text x="16" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Drug</text>
+<text x="182" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">Receipt</text>
+<text x="1254" y="136" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">Original blanks</text>
+<text x="1254" y="182" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">n/N</text>
+<line x1="16" y1="199" x2="1254" y2="199" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="16" y="234" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Semaglutide comparison</text>
+<text x="16" y="312" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Orforglipron</text>
+<g id="S8_a_ALL_SEMA_target_Q2_All">
+<text x="182" y="283" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">Q2</text>
+<rect x="240.000000" y="254" width="48.088710" height="18" fill="#254860"/>
+<text x="301" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">89</text>
+<rect x="288.088710" y="254" width="5.943548" height="18" fill="#81ACBB"/>
+<text x="411" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">11</text>
+<rect x="294.032258" y="254" width="0.000000" height="18" fill="#A04B18"/>
+<text x="506" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">0</text>
+<rect x="294.032258" y="254" width="347.967742" height="18" fill="#E1E9ED"/>
+<text x="601" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">644</text>
+<rect x="670.000000" y="254" width="332.838710" height="18" fill="#254860"/>
+<text x="731" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">616</text>
+<rect x="1002.838710" y="254" width="69.161290" height="18" fill="#81ACBB"/>
+<text x="841" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">128</text>
+<rect x="1072.000000" y="254" width="0.000000" height="18" fill="#A04B18"/>
+<text x="936" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">0</text>
+<rect x="1072.000000" y="254" width="0.000000" height="18" fill="#E1E9ED"/>
+<text x="1031" y="298" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">0</text>
+<text x="1254" y="283" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">644/744</text>
+</g>
+<g id="S8_a_ALL_SEMA_target_Q3_All">
+<text x="182" y="343" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">Q3</text>
+<rect x="240.000000" y="314" width="325.337098" height="18" fill="#254860"/>
+<text x="301" y="358" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">1,863</text>
+<rect x="565.337098" y="314" width="75.964379" height="18" fill="#81ACBB"/>
+<text x="411" y="358" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">435</text>
+<rect x="641.301477" y="314" width="0.000000" height="18" fill="#A04B18"/>
+<text x="506" y="358" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">0</text>
+<rect x="641.301477" y="314" width="0.698523" height="18" fill="#E1E9ED"/>
+<text x="601" y="358" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">4</text>
+<rect x="670.000000" y="314" width="325.337098" height="18" fill="#254860"/>
+<text x="731" y="358" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">1,863</text>
+<rect x="995.337098" y="314" width="75.964379" height="18" fill="#81ACBB"/>
+<text x="841" y="358" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">435</text>
+<rect x="1071.301477" y="314" width="0.000000" height="18" fill="#A04B18"/>
+<text x="936" y="358" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">0</text>
+<rect x="1071.301477" y="314" width="0.698523" height="18" fill="#E1E9ED"/>
+<text x="1031" y="358" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">4</text>
+<text x="1254" y="343" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">4/2,302</text>
+</g>
+<line x1="16" y1="373" x2="1254" y2="373" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="16" y="440" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Semaglutide</text>
+<g id="S8_a_ALL_SEMA_comparator_Q2_All">
+<text x="182" y="411" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">Q2</text>
+<rect x="240.000000" y="382" width="21.694129" height="18" fill="#254860"/>
+<text x="301" y="426" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">807</text>
+<rect x="261.694129" y="382" width="42.312960" height="18" fill="#81ACBB"/>
+<text x="411" y="426" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">1,574</text>
+<rect x="304.007088" y="382" width="0.268824" height="18" fill="#A04B18"/>
+<text x="506" y="426" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">10</text>
+<rect x="304.275913" y="382" width="337.724087" height="18" fill="#E1E9ED"/>
+<text x="601" y="426" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">12,563</text>
+<rect x="670.000000" y="382" width="331.917480" height="18" fill="#254860"/>
+<text x="731" y="426" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">12,347</text>
+<rect x="1001.917480" y="382" width="69.168517" height="18" fill="#81ACBB"/>
+<text x="841" y="426" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">2,573</text>
+<rect x="1071.085997" y="382" width="0.268824" height="18" fill="#A04B18"/>
+<text x="936" y="426" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">10</text>
+<rect x="1071.354821" y="382" width="0.645179" height="18" fill="#E1E9ED"/>
+<text x="1031" y="426" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">24</text>
+<text x="1254" y="411" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">12,563/14,954</text>
+</g>
+<g id="S8_a_ALL_SEMA_comparator_Q3_All">
+<text x="182" y="471" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">Q3</text>
+<rect x="240.000000" y="442" width="309.524991" height="18" fill="#254860"/>
+<text x="301" y="486" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">6,393</text>
+<rect x="549.524991" y="442" width="89.473202" height="18" fill="#81ACBB"/>
+<text x="411" y="486" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">1,848</text>
+<rect x="638.998193" y="442" width="0.774660" height="18" fill="#A04B18"/>
+<text x="506" y="486" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">16</text>
+<rect x="639.772853" y="442" width="2.227147" height="18" fill="#E1E9ED"/>
+<text x="601" y="486" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">46</text>
+<rect x="670.000000" y="442" width="309.767072" height="18" fill="#254860"/>
+<text x="731" y="486" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">6,398</text>
+<rect x="979.767072" y="442" width="89.618451" height="18" fill="#81ACBB"/>
+<text x="841" y="486" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">1,851</text>
+<rect x="1069.385523" y="442" width="0.774660" height="18" fill="#A04B18"/>
+<text x="936" y="486" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">16</text>
+<rect x="1070.160183" y="442" width="1.839817" height="18" fill="#E1E9ED"/>
+<text x="1031" y="486" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">38</text>
+<text x="1254" y="471" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">46/8,303</text>
+</g>
+<line x1="16" y1="507" x2="1254" y2="507" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="16" y="544" font-family="Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Tirzepatide comparison</text>
+<text x="16" y="622" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Orforglipron</text>
+<g id="S8_a_ALL_TIRZ_target_Q2_All">
+<text x="182" y="593" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">Q2</text>
+<rect x="240.000000" y="564" width="48.088710" height="18" fill="#254860"/>
+<text x="301" y="608" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">89</text>
+<rect x="288.088710" y="564" width="5.943548" height="18" fill="#81ACBB"/>
+<text x="411" y="608" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">11</text>
+<rect x="294.032258" y="564" width="0.000000" height="18" fill="#A04B18"/>
+<text x="506" y="608" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">0</text>
+<rect x="294.032258" y="564" width="347.967742" height="18" fill="#E1E9ED"/>
+<text x="601" y="608" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">644</text>
+<rect x="670.000000" y="564" width="332.838710" height="18" fill="#254860"/>
+<text x="731" y="608" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">616</text>
+<rect x="1002.838710" y="564" width="69.161290" height="18" fill="#81ACBB"/>
+<text x="841" y="608" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">128</text>
+<rect x="1072.000000" y="564" width="0.000000" height="18" fill="#A04B18"/>
+<text x="936" y="608" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">0</text>
+<rect x="1072.000000" y="564" width="0.000000" height="18" fill="#E1E9ED"/>
+<text x="1031" y="608" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">0</text>
+<text x="1254" y="593" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">644/744</text>
+</g>
+<g id="S8_a_ALL_TIRZ_target_Q3_All">
+<text x="182" y="653" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">Q3</text>
+<rect x="240.000000" y="624" width="325.170222" height="18" fill="#254860"/>
+<text x="301" y="668" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">1,858</text>
+<rect x="565.170222" y="624" width="76.129734" height="18" fill="#81ACBB"/>
+<text x="411" y="668" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">435</text>
+<rect x="641.299956" y="624" width="0.000000" height="18" fill="#A04B18"/>
+<text x="506" y="668" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">0</text>
+<rect x="641.299956" y="624" width="0.700044" height="18" fill="#E1E9ED"/>
+<text x="601" y="668" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">4</text>
+<rect x="670.000000" y="624" width="325.170222" height="18" fill="#254860"/>
+<text x="731" y="668" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">1,858</text>
+<rect x="995.170222" y="624" width="76.129734" height="18" fill="#81ACBB"/>
+<text x="841" y="668" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">435</text>
+<rect x="1071.299956" y="624" width="0.000000" height="18" fill="#A04B18"/>
+<text x="936" y="668" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">0</text>
+<rect x="1071.299956" y="624" width="0.700044" height="18" fill="#E1E9ED"/>
+<text x="1031" y="668" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">4</text>
+<text x="1254" y="653" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">4/2,297</text>
+</g>
+<line x1="16" y1="683" x2="1254" y2="683" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="16" y="750" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Tirzepatide</text>
+<g id="S8_a_ALL_TIRZ_comparator_Q2_All">
+<text x="182" y="721" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">Q2</text>
+<rect x="240.000000" y="692" width="24.028442" height="18" fill="#254860"/>
+<text x="301" y="736" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">1,097</text>
+<rect x="264.028442" y="692" width="26.306435" height="18" fill="#81ACBB"/>
+<text x="411" y="736" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">1,201</text>
+<rect x="290.334877" y="692" width="3.395085" height="18" fill="#A04B18"/>
+<text x="506" y="736" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">155</text>
+<rect x="293.729962" y="692" width="348.270038" height="18" fill="#E1E9ED"/>
+<text x="601" y="736" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">15,900</text>
+<rect x="670.000000" y="692" width="337.230535" height="18" fill="#254860"/>
+<text x="731" y="736" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">15,396</text>
+<rect x="1007.230535" y="692" width="60.739171" height="18" fill="#81ACBB"/>
+<text x="841" y="736" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">2,773</text>
+<rect x="1067.969705" y="692" width="3.395085" height="18" fill="#A04B18"/>
+<text x="936" y="736" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">155</text>
+<rect x="1071.364790" y="692" width="0.635210" height="18" fill="#E1E9ED"/>
+<text x="1031" y="736" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">29</text>
+<text x="1254" y="721" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">15,900/18,353</text>
+</g>
+<g id="S8_a_ALL_TIRZ_comparator_Q3_All">
+<text x="182" y="781" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">Q3</text>
+<rect x="240.000000" y="752" width="345.247059" height="18" fill="#254860"/>
+<text x="301" y="796" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">15,841</text>
+<rect x="585.247059" y="752" width="51.936351" height="18" fill="#81ACBB"/>
+<text x="411" y="796" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">2,383</text>
+<rect x="637.183410" y="752" width="3.182001" height="18" fill="#A04B18"/>
+<text x="506" y="796" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">146</text>
+<rect x="640.365411" y="752" width="1.634589" height="18" fill="#E1E9ED"/>
+<text x="601" y="796" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">75</text>
+<rect x="670.000000" y="752" width="345.465004" height="18" fill="#254860"/>
+<text x="731" y="796" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">15,851</text>
+<rect x="1015.465004" y="752" width="52.110708" height="18" fill="#81ACBB"/>
+<text x="841" y="796" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">2,391</text>
+<rect x="1067.575712" y="752" width="3.182001" height="18" fill="#A04B18"/>
+<text x="936" y="796" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">146</text>
+<rect x="1070.757712" y="752" width="1.242288" height="18" fill="#E1E9ED"/>
+<text x="1031" y="796" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">57</text>
+<text x="1254" y="781" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">75/18,445</text>
+</g>
+<line x1="16" y1="817" x2="1254" y2="817" stroke="#D6E1E6" stroke-width="1.4"/>
+</g>
+<g id="Fig_S8_b">
+<text x="16" y="862" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#006C70" style="font-variant-numeric:tabular-nums">b</text>
+<text x="50" y="862" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Blank occupation codes by first receipt and retained archive</text>
+<line x1="16" y1="879" x2="1254" y2="879" stroke="#162F44" stroke-width="2"/>
+<text x="1254" y="862" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#466073" style="font-variant-numeric:tabular-nums">Original blanks, n/N (%)</text>
+<rect x="601.000000" y="881" width="324.000000" height="266" fill="#EFF4F6"/>
+<text x="16" y="912" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">First receipt</text>
+<text x="16" y="941" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#466073" style="font-variant-numeric:tabular-nums">Retained archive</text>
+<text x="438" y="912" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">Q2</text>
+<text x="438" y="941" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#466073" style="font-variant-numeric:tabular-nums">Q2</text>
+<text x="763" y="912" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">Q2</text>
+<text x="763" y="941" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#466073" style="font-variant-numeric:tabular-nums">Q3</text>
+<text x="1088" y="912" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">Q3</text>
+<text x="1088" y="941" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#466073" style="font-variant-numeric:tabular-nums">Q3</text>
+<line x1="16" y1="955" x2="1254" y2="955" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="16" y="986" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Semaglutide comparison</text>
+<text x="16" y="1014" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Orforglipron</text>
+<g id="S8_b_ALL_SEMA_target_Q2_2026Q2">
+<text x="438" y="1014" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">644/659 (97.7%)</text>
+</g>
+<g id="S8_b_ALL_SEMA_target_Q2_2026Q3">
+<text x="763" y="1014" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">0/85 (0.0%)</text>
+</g>
+<g id="S8_b_ALL_SEMA_target_Q3_2026Q3">
+<text x="1088" y="1014" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">4/2,302 (0.2%)</text>
+</g>
+<text x="16" y="1044" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Semaglutide</text>
+<g id="S8_b_ALL_SEMA_comparator_Q2_2026Q2">
+<text x="438" y="1044" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">12,563/14,048 (89.4%)</text>
+</g>
+<g id="S8_b_ALL_SEMA_comparator_Q2_2026Q3">
+<text x="763" y="1044" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">0/906 (0.0%)</text>
+</g>
+<g id="S8_b_ALL_SEMA_comparator_Q3_2026Q3">
+<text x="1088" y="1044" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">46/8,303 (0.6%)</text>
+</g>
+<text x="16" y="1083" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Tirzepatide comparison</text>
+<text x="16" y="1111" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Orforglipron</text>
+<g id="S8_b_ALL_TIRZ_target_Q2_2026Q2">
+<text x="438" y="1111" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">644/659 (97.7%)</text>
+</g>
+<g id="S8_b_ALL_TIRZ_target_Q2_2026Q3">
+<text x="763" y="1111" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">0/85 (0.0%)</text>
+</g>
+<g id="S8_b_ALL_TIRZ_target_Q3_2026Q3">
+<text x="1088" y="1111" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">4/2,297 (0.2%)</text>
+</g>
+<text x="16" y="1141" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Tirzepatide</text>
+<g id="S8_b_ALL_TIRZ_comparator_Q2_2026Q2">
+<text x="438" y="1141" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">15,900/17,726 (89.7%)</text>
+</g>
+<g id="S8_b_ALL_TIRZ_comparator_Q2_2026Q3">
+<text x="763" y="1141" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">0/627 (0.0%)</text>
+</g>
+<g id="S8_b_ALL_TIRZ_comparator_Q3_2026Q3">
+<text x="1088" y="1141" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">75/18,445 (0.4%)</text>
+</g>
+<line x1="16" y1="1155" x2="1254" y2="1155" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="16" y="1188" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">All raw DEMO rows before version selection and cohort restrictions</text>
+<g id="S8_raw_2026Q2">
+<text x="16" y="1221" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Q2 archive     304,677/422,459 blank (72.1%)</text>
+</g>
+<g id="S8_raw_2026Q3">
+<text x="670" y="1221" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Q3 archive     4,971/421,404 blank (1.2%)</text>
+</g>
+<line x1="16" y1="1239" x2="1254" y2="1239" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="16" y="1273" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#466073" style="font-variant-numeric:tabular-nums">Q2, April–June 2026. Q3, July–September 2026. The two comparisons share reports.</text>
+</g>
+</svg>

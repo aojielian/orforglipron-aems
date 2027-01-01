@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174mm" height="108.0992mm" viewBox="0 0 1270 789">
+<title>Serious outcome codes in orforglipron reports</title>
+<desc>The seven codes can overlap. The second panel counts each report once, according to whether it contains at least one serious outcome code.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g id="Fig_S4_a">
+<text x="16" y="39" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#006C70" style="font-variant-numeric:tabular-nums">a</text>
+<text x="50" y="39" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Individual serious outcome codes</text>
+<line x1="16" y1="56" x2="1254" y2="56" stroke="#162F44" stroke-width="2"/>
+<text x="1254" y="39" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#466073" style="font-variant-numeric:tabular-nums">A report may have more than one code.</text>
+<text x="16" y="93" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Outcome code</text>
+<text x="652.5" y="93" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">Reports (%)</text>
+<text x="1150" y="93" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">Reports, n/N</text>
+<text x="1254" y="93" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">%</text>
+<line x1="320.0" y1="110" x2="320.0" y2="439" stroke="#466073" stroke-width="1.4"/>
+<text x="320.0" y="467" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#466073" style="font-variant-numeric:tabular-nums">0</text>
+<line x1="453.0" y1="110" x2="453.0" y2="439" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="453.0" y="467" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#466073" style="font-variant-numeric:tabular-nums">0.5</text>
+<line x1="586.0" y1="110" x2="586.0" y2="439" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="586.0" y="467" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#466073" style="font-variant-numeric:tabular-nums">1</text>
+<line x1="719.0" y1="110" x2="719.0" y2="439" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="719.0" y="467" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#466073" style="font-variant-numeric:tabular-nums">1.5</text>
+<line x1="852.0" y1="110" x2="852.0" y2="439" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="852.0" y="467" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#466073" style="font-variant-numeric:tabular-nums">2</text>
+<line x1="985.0" y1="110" x2="985.0" y2="439" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="985.0" y="467" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#466073" style="font-variant-numeric:tabular-nums">2.5</text>
+<line x1="320" y1="439" x2="985" y2="439" stroke="#466073" stroke-width="1.6"/>
+<g id="S4_HO">
+<text x="16" y="140.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Hospitalization (HO)</text>
+<rect x="320.000000" y="122.5" width="506.334099" height="22" fill="#006C70"/>
+<text x="1150" y="140.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">58/3,047</text>
+<text x="1254" y="140.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">1.90</text>
+</g>
+<g id="S4_DE">
+<text x="16" y="187.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Death (DE)</text>
+<rect x="320.000000" y="169.5" width="34.919593" height="22" fill="#006C70"/>
+<text x="1150" y="187.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">4/3,047</text>
+<text x="1254" y="187.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">0.13</text>
+</g>
+<g id="S4_LT">
+<text x="16" y="234.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Life-threatening (LT)</text>
+<rect x="320.000000" y="216.5" width="26.189695" height="22" fill="#006C70"/>
+<text x="1150" y="234.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">3/3,047</text>
+<text x="1254" y="234.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">0.10</text>
+</g>
+<g id="S4_DS">
+<text x="16" y="281.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Disability (DS)</text>
+<rect x="320.000000" y="263.5" width="34.919593" height="22" fill="#006C70"/>
+<text x="1150" y="281.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">4/3,047</text>
+<text x="1254" y="281.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">0.13</text>
+</g>
+<g id="S4_CA">
+<text x="16" y="328.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Congenital anomaly (CA)</text>
+<rect x="320.000000" y="310.5" width="0.000000" height="22" fill="#006C70"/>
+<text x="1150" y="328.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">0/3,047</text>
+<text x="1254" y="328.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">0.00</text>
+</g>
+<g id="S4_RI">
+<text x="16" y="375.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Required intervention (RI)</text>
+<rect x="320.000000" y="357.5" width="34.919593" height="22" fill="#006C70"/>
+<text x="1150" y="375.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">4/3,047</text>
+<text x="1254" y="375.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">0.13</text>
+</g>
+<g id="S4_OT">
+<text x="16" y="422.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Other serious outcome (OT)</text>
+<rect x="320.000000" y="404.5" width="611.092878" height="22" fill="#006C70"/>
+<text x="1150" y="422.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">70/3,047</text>
+<text x="1254" y="422.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">2.30</text>
+</g>
+</g>
+<g id="Fig_S4_b">
+<text x="16" y="531" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#006C70" style="font-variant-numeric:tabular-nums">b</text>
+<text x="50" y="531" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Reports with and without serious codes</text>
+<line x1="16" y1="548" x2="1254" y2="548" stroke="#162F44" stroke-width="2"/>
+<text x="1254" y="531" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#466073" style="font-variant-numeric:tabular-nums">Each report is counted once.</text>
+<text x="16" y="585" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Report category</text>
+<text x="652.5" y="585" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#162F44" style="font-variant-numeric:tabular-nums">Reports (%)</text>
+<text x="1150" y="585" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">Reports, n/N</text>
+<text x="1254" y="585" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">%</text>
+<line x1="320.0" y1="602" x2="320.0" y2="696" stroke="#466073" stroke-width="1.4"/>
+<text x="320.0" y="724" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#466073" style="font-variant-numeric:tabular-nums">0</text>
+<line x1="486.25" y1="602" x2="486.25" y2="696" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="486.25" y="724" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#466073" style="font-variant-numeric:tabular-nums">25</text>
+<line x1="652.5" y1="602" x2="652.5" y2="696" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="652.5" y="724" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#466073" style="font-variant-numeric:tabular-nums">50</text>
+<line x1="818.75" y1="602" x2="818.75" y2="696" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="818.75" y="724" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#466073" style="font-variant-numeric:tabular-nums">75</text>
+<line x1="985.0" y1="602" x2="985.0" y2="696" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="985.0" y="724" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#466073" style="font-variant-numeric:tabular-nums">100</text>
+<line x1="320" y1="696" x2="985" y2="696" stroke="#466073" stroke-width="1.6"/>
+<g id="S4_ANY_SERIOUS">
+<text x="16" y="632.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">Any serious code</text>
+<rect x="320.000000" y="614.5" width="30.118149" height="22" fill="#006C70"/>
+<text x="1150" y="632.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">138/3,047</text>
+<text x="1254" y="632.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">4.53</text>
+</g>
+<g id="S4_NO_OUTCOME_CODE">
+<text x="16" y="679.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#162F44" style="font-variant-numeric:tabular-nums">No serious code</text>
+<rect x="320.000000" y="661.5" width="634.881851" height="22" fill="#81ACBB"/>
+<text x="1150" y="679.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">2,909/3,047</text>
+<text x="1254" y="679.5" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#162F44" style="font-variant-numeric:tabular-nums">95.47</text>
+</g>
+</g>
+<line x1="16" y1="742" x2="1254" y2="742" stroke="#D6E1E6" stroke-width="1.4"/>
+<text x="16" y="774" font-family="Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#466073" style="font-variant-numeric:tabular-nums">All 3,047 spontaneous reports listing orforglipron as a primary suspect. Percent scales differ between panels.</text>
+</svg>

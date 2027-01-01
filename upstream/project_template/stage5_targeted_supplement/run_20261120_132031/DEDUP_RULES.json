@@ -1,0 +1,33 @@
+{
+  "frozen_at": "2026-11-20T13:28:22.359926+08:00",
+  "status": "FEASIBLE_STRICT_FINGERPRINT",
+  "rule": {
+    "authority": "Stage 5 task §10 and ANALYSIS_SPEC_STAGE5.yaml",
+    "scope": "Union of the two frozen full-indication spontaneous PS pairwise comparison arms. Maintain the original any-role co-mention exclusions and verify constant pairwise arm membership within every strict cluster.",
+    "reason_for_rule": "Same-case FDA keys and source submission metadata do not establish a verified cross-case link. Repeated exact AUTH_NUM values in these archives include differing medication sets and arm memberships. Only strict content fingerprints govern possible duplicate groups.",
+    "fingerprint": [
+      "Exact finite nonnegative numeric case AGE and the same documented original AGE_COD.",
+      "Known F or M SEX.",
+      "Known two-letter OCCR_COUNTRY. Blank and UN, XX, ZZ are unavailable.",
+      "Same complete valid eight-digit EVENT_DT. FDA receipt date is never substituted.",
+      "Nonempty set of all reported drug rows, with role and normalized nonplaceholder product and/or ingredient identity. All rows need a documented role and a usable identity. Normalization is Unicode NFKC, uppercase and alphanumeric tokens. Names and ingredients remain separate fields when present. Multiple identical normalized entries collapse only within the set.",
+      "Nonempty full same-version REAC exact PT set. Use uppercase, trimmed strings and exclude reports with a blank PT record. One entry per exact PT, no synonyms."
+    ],
+    "clustering": "One exact equality class of the full fingerprint, with different CASEIDs. Groups are not linked via partial matches or transitivity across unequal fingerprints.",
+    "representative": "Keep the one report with latest valid FDA_DT. Sort invalid/missing FDA_DT last. Break ties by largest numeric PRIMARYID. PT values, event counts and estimates are never used in representative ranking. Use the retained record unchanged.",
+    "incomplete_reports": "Keep all non-evaluable reports in the sensitivity cohorts.",
+    "effect": "Full indication Nausea and Constipation per two comparators. Stage 4 corrected HP reporter × first-receipt quarter. MH common ROR, nominal 95% RBG, two-sided no-continuity CMH and fixed BH across 4 post-dedup estimates.",
+    "tested_family": "DEDUP_CORE_4",
+    "random_seed": "none (deterministic)",
+    "limitations": "Limited strictly evaluable population and residual missed or coincidental matches. The fingerprints flag possible duplicate reports, not confirmed patient identities.",
+    "database": "STAGE1_ANALYSIS/work/analysis.sqlite",
+    "database_sha256": "cfaeffa988e8f9c3c0c2d3fc92075f756b94ae5990561f6b56adbeb9585d3237",
+    "archive_sha256_from_download_manifest": {
+      "data/raw/ascii/faers_ascii_2026q2.zip": "90213500721ecaf976ee45d8ad04aa2dbb80861d93c87fef67ccaf515919bf2a",
+      "data/raw/ascii/faers_ascii_2026q3.zip": "8e08c7280389f3b18497646f267c0d1c74127cc19e0e2922be4808ef700b9d33"
+    },
+    "spec_source": "STAGE4_TARGETED_REVISION/provenance/source_metadata.json and DATABASE SHA-256"
+  },
+  "strict_joint_coverage_union": 13489,
+  "distinct_selected_reports_union": 63101
+}
